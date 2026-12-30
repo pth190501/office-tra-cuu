@@ -4,14 +4,24 @@ import MiniSearch from 'minisearch';
 export const fold = (s) =>
   s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 
+// "#N/A" bị bộ tách từ cắt thành "n", "a"; đổi mã lỗi thành một từ riêng trước khi tách.
+const CODE = /#{3,}|#?(?:n\/a|div\/0!?)|#(?:ref|value|name|num|null|spill|calc)[!?]?/gi;
+export const errorCodes = (text) =>
+  [...text.matchAll(CODE)].map(([m]) => (m.startsWith('##') ? 'loithang' : `loi${fold(m).replace(/[^a-z0-9]/g, '')}`));
+const withCodes = (text) => text.replace(CODE, (m) => ` ${errorCodes(m)[0]} `);
+
 // Từ đệm người dùng hay gõ kèm; chỉ bỏ khi tìm đủ mọi từ không ra.
 const FILLER = new Set(['ham', 'cach', 'lam', 'sao', 'de', 'trong', 'cho', 'excel', 'word', 'powerpoint', 'google']);
 
 export function createSearch(docs) {
   const index = new MiniSearch({
-    fields: ['title', 'keywords', 'category', 'summary'],
+    fields: ['title', 'keywords', 'category', 'summary', 'codes'],
     processTerm: (t) => fold(t),
-    extractField: (doc, field) => (field === 'keywords' ? doc.keywords.join(' ') : doc[field]),
+    extractField: (doc, field) => {
+      if (field === 'id') return doc.id;
+      const value = doc[field];
+      return withCodes(Array.isArray(value) ? value.join(' ') : (value ?? ''));
+    },
   });
   index.addAll(docs);
   const byId = new Map(docs.map((d) => [d.id, d]));
@@ -21,13 +31,19 @@ export function createSearch(docs) {
     fuzzy: (t) => (t.length > 3 ? 0.2 : false),
     boost: { title: 3, keywords: 2 },
     // Gõ đúng tên hàm (LEN, SUM) thì mục của hàm đó lên đầu, không lẫn với "lên".
-    boostDocument: (id, term) => (byId.get(id).title.split(/[^A-Za-z]+/).includes(term.toUpperCase()) ? 3 : 1),
+    boostDocument: (id, term) => {
+      const doc = byId.get(id);
+      const weight = doc.href ? 0.6 : 1; // phím tắt đứng sau bài hướng dẫn
+      return doc.title.split(/[^A-Za-z]+/).includes(term.toUpperCase()) ? 3 * weight : weight;
+    },
   };
 
   return (input, app = 'all', limit = 8) => {
-    const query = input.replace(/=/g, ' ');
+    // "lỗi ref" cũng hiểu là #REF!.
+    const query = withCodes(input.replace(/=/g, ' ')).replace(/l(?:ỗ|o)i\s+(ref|value|name|num|null|spill|calc)\b/gi, 'loi$1');
     if (!query.trim()) return [];
-    const filter = app === 'all' ? undefined : (r) => byId.get(r.id).app === app;
+    // Phím tắt dùng chung (app 'all') hiện ở mọi bộ lọc.
+    const filter = app === 'all' ? undefined : (r) => [app, 'all'].includes(byId.get(r.id).app);
     const all = (q) => index.search(q, { ...options, filter, combineWith: 'AND' });
     let hits = all(query);
     if (!hits.length) {
@@ -39,6 +55,10 @@ export function createSearch(docs) {
       const terms = query.trim().split(/\s+/).length;
       hits = index.search(query, { ...options, filter }).filter((h) => h.queryTerms.length > terms / 2);
     }
-    return hits.slice(0, limit).map((h) => byId.get(h.id));
+    // Mục có nguyên cụm vừa gõ (trong tên hoặc từ khoá) lên trước.
+    const phrase = fold(query).trim();
+    const has = (h) => [byId.get(h.id).title, ...byId.get(h.id).keywords].some((t) => fold(t).includes(phrase));
+    const exact = phrase.includes(' ') ? hits.filter(has) : [];
+    return [...exact, ...hits.filter((h) => !exact.includes(h))].slice(0, limit).map((h) => byId.get(h.id));
   };
 }

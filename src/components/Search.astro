@@ -1,7 +1,13 @@
 ---
 import { APPS, entries, url } from '../lib/data.js';
+import { errorCodes } from '../lib/search.js';
+import { shortcutDocs } from '../lib/shortcuts.js';
+import shortcuts from '../data/shortcuts.json';
 
-const docs = entries.map(({ id, app, title, category, summary, keywords }) => ({ id, app, title, category, summary, keywords }));
+const docs = entries.map(({ id, app, title, category, summary, keywords, errors = [] }) => ({
+  id, app, title, category, summary, keywords, codes: errorCodes(errors.map((x) => x.problem).join(' ')),
+}));
+docs.push(...shortcutDocs(shortcuts, url('phim-tat/')));
 const json = JSON.stringify({ base: url('muc/'), docs, apps: APPS }).replace(/</g, '\\u003c');
 ---
 <div class="search">
@@ -16,7 +22,7 @@ const json = JSON.stringify({ base: url('muc/'), docs, apps: APPS }).replace(/</
 
 <script type="application/json" id="index" set:html={json} />
 <script>
-  import { createSearch } from '../lib/search.js';
+  import { createSearch, errorCodes } from '../lib/search.js';
 
   const { base, docs, apps } = JSON.parse(document.getElementById('index').textContent);
   const search = createSearch(docs);
@@ -38,18 +44,22 @@ const json = JSON.stringify({ base: url('muc/'), docs, apps: APPS }).replace(/</
     // Trang chủ có nút lọc theo ứng dụng; trang khác tìm tất cả.
     const app = document.querySelector('[data-app][aria-pressed="true"]')?.dataset.app ?? 'all';
     const hits = search(query, app);
-    const google = document.documentElement.dataset.suite === 'google';
+    const suite = document.documentElement.dataset.suite;
+    const google = suite === 'google';
     list.replaceChildren(...hits.map((d, i) => {
       const li = document.createElement('li');
       li.id = `s${i}`;
       li.role = 'option';
       const a = document.createElement('a');
-      a.href = `${base}${d.id}/`;
+      // Gõ mã lỗi thì nhảy thẳng tới phần sửa lỗi.
+      a.href = d.href ?? `${base}${d.id}/${errorCodes(query).length ? '#loi' : ''}`;
       a.tabIndex = -1;
       const title = document.createElement('strong');
       title.textContent = d.title;
       const meta = document.createElement('small');
-      meta.textContent = `${apps[d.app][google ? 'google' : 'office']} · ${d.category}`;
+      meta.textContent = d.combo
+        ? `Phím tắt · ${d.combo[suite] || 'chưa xác minh cho bộ này'}`
+        : `${apps[d.app][google ? 'google' : 'office']} · ${d.category}`;
       a.append(title, meta);
       li.append(a);
       return li;

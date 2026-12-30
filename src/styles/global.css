@@ -133,3 +133,17 @@ figcaption { color: var(--muted); font-size: .85rem; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   @view-transition { navigation: none; }
 }
+
+.keys { width: 100%; border-collapse: collapse; background: var(--surface); font-size: .92rem; }
+.keys th, .keys td { border: 1px solid var(--line); padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.keys tbody th { font-weight: 600; }
+.keys tr:target { outline: 3px solid var(--accent); }
+html[data-suite='win'] .keys [data-col='win'],
+html[data-suite='mac'] .keys [data-col='mac'],
+html[data-suite='google'] .keys [data-col='google'] { background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 600; }
+/* Điện thoại: chỉ giữ cột của bộ đang chọn để khỏi phải vuốt ngang. */
+@media (max-width: 600px) {
+  html[data-suite='win'] .keys [data-col]:not([data-col='win']),
+  html[data-suite='mac'] .keys [data-col]:not([data-col='mac']),
+  html[data-suite='google'] .keys [data-col]:not([data-col='google']) { display: none; }
+}

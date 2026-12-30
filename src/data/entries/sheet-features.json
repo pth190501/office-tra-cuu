@@ -436,7 +436,8 @@
       "merge and center",
       "gộp ô",
       "trộn ô",
-      "tách ô"
+      "tách ô",
+      "merge cell"
     ],
     "win": {
       "steps": [
@@ -498,7 +499,8 @@
       "wrap text",
       "xuống dòng trong ô",
       "ngắt dòng",
-      "alt enter"
+      "alt enter",
+      "xuống hàng trong ô"
     ],
     "win": {
       "steps": [
@@ -755,7 +757,9 @@
       "dropdown list",
       "data validation",
       "danh sách thả xuống",
-      "list chọn trong ô"
+      "list chọn trong ô",
+      "xổ xuống",
+      "tạo danh sách chọn"
     ],
     "win": {
       "steps": [
@@ -933,7 +937,10 @@
       "freeze panes",
       "cố định dòng",
       "cố định cột",
-      "đóng băng tiêu đề"
+      "đóng băng tiêu đề",
+      "đóng băng dòng",
+      "đóng băng cột",
+      "freeze"
     ],
     "win": {
       "steps": [
@@ -1740,7 +1747,9 @@
       "protect sheet",
       "khóa sheet",
       "đặt mật khẩu sheet",
-      "chống sửa"
+      "chống sửa",
+      "khoá sheet",
+      "đặt pass sheet"
     ],
     "win": {
       "steps": [
@@ -1865,7 +1874,9 @@
       "fit to page",
       "scale to fit",
       "in vừa một trang",
-      "in excel bị tràn trang"
+      "in excel bị tràn trang",
+      "in ngang excel",
+      "in không bị tràn trang"
     ],
     "win": {
       "steps": [

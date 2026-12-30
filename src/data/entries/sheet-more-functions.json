@@ -1,0 +1,731 @@
+[
+  {
+    "id": "pmt-tinh-tien-tra-gop",
+    "app": "sheet",
+    "category": "Tài chính",
+    "title": "Tính tiền trả góp hằng tháng bằng PMT",
+    "summary": "Biết số tiền vay, lãi năm và số tháng, tính mỗi tháng phải trả bao nhiêu.",
+    "keywords": [
+      "pmt",
+      "trả góp",
+      "vay ngân hàng",
+      "lãi suất"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Số tiền vay",
+          100000000
+        ],
+        [
+          "Lãi suất năm",
+          0.12
+        ],
+        [
+          "Số tháng",
+          12
+        ]
+      ],
+      "target": "B5",
+      "formula": "=ROUND(PMT(B2/12,B3,-B1),0)",
+      "result": 8884879
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Lãi suất và số kỳ phải cùng đơn vị: trả theo tháng thì lấy lãi năm chia 12."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Lãi suất và số kỳ phải cùng đơn vị: trả theo tháng thì lấy lãi năm chia 12."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Lãi suất và số kỳ phải cùng đơn vị: trả theo tháng thì lấy lãi năm chia 12."
+    },
+    "errors": [
+      {
+        "problem": "Kết quả âm",
+        "fix": "PMT coi tiền trả ra là số âm; đặt dấu trừ trước số tiền vay để ra số dương."
+      },
+      {
+        "problem": "Số trả quá lớn",
+        "fix": "Đang dùng lãi năm cho kỳ tháng; chia lãi cho 12."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/pmt-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "fv-gui-tiet-kiem-dinh-ky",
+    "app": "sheet",
+    "category": "Tài chính",
+    "title": "Tính tiền tích luỹ khi gửi đều hằng tháng bằng FV",
+    "summary": "Gửi cố định mỗi tháng thì sau một thời gian có bao nhiêu.",
+    "keywords": [
+      "fv",
+      "tiết kiệm",
+      "lãi kép",
+      "giá trị tương lai"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Gửi mỗi tháng",
+          2000000
+        ],
+        [
+          "Lãi suất năm",
+          0.06
+        ],
+        [
+          "Số tháng",
+          24
+        ]
+      ],
+      "target": "B5",
+      "formula": "=ROUND(FV(B2/12,B3,-B1),0)",
+      "result": 50863910
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Tiền gửi vào là tiền chi ra nên ghi dấu trừ."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Tiền gửi vào là tiền chi ra nên ghi dấu trừ."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B5).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Tiền gửi vào là tiền chi ra nên ghi dấu trừ."
+    },
+    "errors": [
+      {
+        "problem": "Kết quả âm",
+        "fix": "Đặt dấu trừ trước số tiền gửi."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/fv-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "npv-gia-tri-hien-tai-rong",
+    "app": "sheet",
+    "category": "Tài chính",
+    "title": "Đánh giá dự án bằng NPV",
+    "summary": "Quy các dòng tiền tương lai về hiện tại rồi trừ vốn đầu tư.",
+    "keywords": [
+      "npv",
+      "giá trị hiện tại ròng",
+      "dự án đầu tư"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Lãi chiết khấu",
+          0.1
+        ],
+        [
+          "Vốn đầu tư",
+          1000
+        ],
+        [
+          "Năm 1",
+          500
+        ],
+        [
+          "Năm 2",
+          400
+        ],
+        [
+          "Năm 3",
+          300
+        ]
+      ],
+      "target": "B7",
+      "formula": "=ROUND(NPV(B1,B3:B5)-B2,2)",
+      "result": 10.52
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B7).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Vốn bỏ ra ở đầu kỳ đầu tiên thì trừ bên ngoài hàm NPV, không đưa vào trong."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B7).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Vốn bỏ ra ở đầu kỳ đầu tiên thì trừ bên ngoài hàm NPV, không đưa vào trong."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (B7).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Vốn bỏ ra ở đầu kỳ đầu tiên thì trừ bên ngoài hàm NPV, không đưa vào trong."
+    },
+    "errors": [
+      {
+        "problem": "Sai kết quả",
+        "fix": "Đã đưa vốn đầu tư ban đầu vào trong NPV nên bị chiết khấu thêm một kỳ."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/npv-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "irr-ty-suat-hoan-von",
+    "app": "sheet",
+    "category": "Tài chính",
+    "title": "Tính tỷ suất hoàn vốn nội bộ bằng IRR",
+    "summary": "Lãi suất làm NPV của chuỗi dòng tiền bằng 0.",
+    "keywords": [
+      "irr",
+      "tỷ suất hoàn vốn",
+      "dự án đầu tư"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Kỳ",
+          "Dòng tiền"
+        ],
+        [
+          0,
+          -1000
+        ],
+        [
+          1,
+          400
+        ],
+        [
+          2,
+          400
+        ],
+        [
+          3,
+          500
+        ]
+      ],
+      "target": "D2",
+      "formula": "=ROUND(IRR(B2:B5),4)",
+      "result": 0.1378
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Định dạng ô kết quả thành phần trăm để dễ đọc."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Định dạng ô kết quả thành phần trăm để dễ đọc."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Định dạng ô kết quả thành phần trăm để dễ đọc."
+    },
+    "errors": [
+      {
+        "problem": "#NUM!",
+        "fix": "Dòng tiền cần có ít nhất một số âm và một số dương."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/irr-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "let-dat-ten-trong-cong-thuc",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Đặt tên biến trong công thức bằng LET",
+    "summary": "Tính một giá trị một lần, đặt tên rồi dùng lại, công thức dễ đọc hơn.",
+    "keywords": [
+      "let",
+      "đặt tên biến",
+      "rút gọn công thức"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Sản phẩm",
+          "Số lượng",
+          "Đơn giá"
+        ],
+        [
+          "Ghế",
+          10,
+          150000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=LET(tong,B2*C2,IF(tong>=1000000,tong*0.9,tong))",
+      "result": 1350000
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (E2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Đối số cuối cùng phải là phép tính trả ra kết quả."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (E2).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Đối số cuối cùng phải là phép tính trả ra kết quả."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (E2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Đối số cuối cùng phải là phép tính trả ra kết quả."
+    },
+    "errors": [
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel cũ chưa có LET."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/let-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "xmatch-tim-vi-tri",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tìm vị trí của một giá trị bằng XMATCH",
+    "summary": "Trả về số thứ tự của giá trị trong một dãy.",
+    "keywords": [
+      "xmatch",
+      "tìm vị trí",
+      "match"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tháng"
+        ],
+        [
+          "Tháng 1"
+        ],
+        [
+          "Tháng 2"
+        ],
+        [
+          "Tháng 3"
+        ],
+        [
+          "Tháng 4"
+        ]
+      ],
+      "target": "C2",
+      "formula": "=XMATCH(\"Tháng 3\",A2:A5)",
+      "result": 3
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (C2).",
+        "Gõ công thức rồi nhấn Enter."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (C2).",
+        "Gõ công thức rồi nhấn Return."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (C2).",
+        "Gõ công thức rồi nhấn Enter."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Giá trị không có trong dãy; kiểm tra khoảng trắng và chính tả."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/xmatch-function",
+      "https://support.google.com/docs/answer/12406049"
+    ]
+  },
+  {
+    "id": "textsplit-tach-chuoi",
+    "app": "sheet",
+    "category": "Hàm văn bản",
+    "title": "Tách chuỗi thành nhiều ô bằng TEXTSPLIT",
+    "summary": "Tách một ô theo dấu phân cách, kết quả tự tràn sang các ô bên cạnh.",
+    "keywords": [
+      "textsplit",
+      "split",
+      "tách chuỗi",
+      "tách dấu phẩy"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Địa chỉ"
+        ],
+        [
+          "Hà Nội,Đống Đa,Láng Hạ"
+        ]
+      ],
+      "target": "A4",
+      "formula": "=TEXTSPLIT(A2,\",\")",
+      "result": "Hà Nội"
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Các ô bên phải phải đang trống thì kết quả mới tràn ra được."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Các ô bên phải phải đang trống thì kết quả mới tràn ra được."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Google Trang tính dùng hàm SPLIT: gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Các ô bên phải phải đang trống thì kết quả mới tràn ra được.",
+      "formula": "=SPLIT(A2,\",\")"
+    },
+    "errors": [
+      {
+        "problem": "#SPILL!",
+        "fix": "Ô bên cạnh đang có dữ liệu."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel cũ chưa có TEXTSPLIT; dùng Data › Text to Columns."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/textsplit-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "offset-vung-dong",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Lấy vùng dịch chuyển bằng OFFSET",
+    "summary": "Tạo vùng cách một ô gốc một số dòng, số cột, rồi tính trên vùng đó.",
+    "keywords": [
+      "offset",
+      "vùng động",
+      "tổng n tháng đầu"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tháng",
+          "Doanh thu"
+        ],
+        [
+          "T1",
+          100
+        ],
+        [
+          "T2",
+          120
+        ],
+        [
+          "T3",
+          90
+        ],
+        [
+          "T4",
+          150
+        ],
+        [
+          "Số tháng cộng",
+          3
+        ]
+      ],
+      "target": "D2",
+      "formula": "=SUM(OFFSET(B1,1,0,B6,1))",
+      "result": 310
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "OFFSET tính lại mỗi khi bảng thay đổi, dùng nhiều sẽ làm file chậm."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "OFFSET tính lại mỗi khi bảng thay đổi, dùng nhiều sẽ làm file chậm."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "OFFSET tính lại mỗi khi bảng thay đổi, dùng nhiều sẽ làm file chậm."
+    },
+    "errors": [
+      {
+        "problem": "#REF!",
+        "fix": "Vùng dịch ra ngoài mép trang tính."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/offset-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "indirect-tham-chieu-tu-chu",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Ghép địa chỉ ô từ chữ bằng INDIRECT",
+    "summary": "Biến một chuỗi như \"B3\" thành tham chiếu thật.",
+    "keywords": [
+      "indirect",
+      "tham chiếu động",
+      "ghép địa chỉ"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "An",
+          7
+        ],
+        [
+          "Bình",
+          9
+        ],
+        [
+          "Chi",
+          8
+        ],
+        [
+          "Dòng cần lấy",
+          3
+        ]
+      ],
+      "target": "D2",
+      "formula": "=INDIRECT(\"B\"&B5)",
+      "result": 9
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Return."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (D2).",
+        "Gõ công thức rồi nhấn Enter."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#REF!",
+        "fix": "Chuỗi ghép ra không phải địa chỉ hợp lệ, hoặc file được tham chiếu đang đóng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/indirect-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "transpose-xoay-bang-bang-cong-thuc",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Đổi hàng thành cột bằng TRANSPOSE",
+    "summary": "Xoay bảng bằng công thức; bảng xoay tự cập nhật khi bảng gốc đổi.",
+    "keywords": [
+      "transpose",
+      "xoay bảng",
+      "đổi hàng thành cột"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tháng",
+          "T1",
+          "T2"
+        ],
+        [
+          "Doanh thu",
+          100,
+          120
+        ]
+      ],
+      "target": "A4",
+      "formula": "=TRANSPOSE(A1:C2)",
+      "result": "Tháng"
+    },
+    "win": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Vùng đích phải trống. Excel bản cũ phải chọn sẵn vùng rồi nhấn Ctrl+Shift+Enter."
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Gõ công thức rồi nhấn Return."
+      ],
+      "note": "Vùng đích phải trống. Excel bản cũ phải chọn sẵn vùng rồi nhấn Ctrl+Shift+Enter."
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn hiện kết quả (A4).",
+        "Gõ công thức rồi nhấn Enter."
+      ],
+      "note": "Vùng đích phải trống. Excel bản cũ phải chọn sẵn vùng rồi nhấn Ctrl+Shift+Enter."
+    },
+    "errors": [
+      {
+        "problem": "#SPILL!",
+        "fix": "Vùng kết quả tràn ra đang có dữ liệu."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/transpose-function",
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "query-loc-du-lieu-kieu-sql",
+    "app": "sheet",
+    "category": "Google Trang tính",
+    "title": "Lọc và chọn cột bằng QUERY (Google)",
+    "summary": "Viết câu truy vấn kiểu SQL để lọc dữ liệu trong Google Trang tính.",
+    "keywords": [
+      "query",
+      "truy vấn",
+      "sql",
+      "lọc dữ liệu google"
+    ],
+    "win": {
+      "unsupported": "Excel không có hàm này.",
+      "alternative": "Dùng hàm FILTER để lọc dòng, hoặc Data › Get Data (Power Query)."
+    },
+    "mac": {
+      "unsupported": "Excel không có hàm này.",
+      "alternative": "Dùng hàm FILTER để lọc dòng, hoặc Data › Get Data (Power Query)."
+    },
+    "google": {
+      "steps": [
+        "Đặt bảng có dòng tiêu đề ở vùng A1:C10.",
+        "Bấm một ô trống và gõ công thức; số 1 cuối cho biết bảng có 1 dòng tiêu đề."
+      ],
+      "formula": "=QUERY(A1:C10,\"select A, C where B = 'KD'\",1)"
+    },
+    "errors": [
+      {
+        "problem": "#VALUE!",
+        "fix": "Kiểm tra câu truy vấn: tên cột viết A, B, C và chuỗi đặt trong nháy đơn."
+      }
+    ],
+    "sources": [
+      "https://support.google.com/docs/table/25273"
+    ]
+  },
+  {
+    "id": "importrange-lay-du-lieu-file-khac",
+    "app": "sheet",
+    "category": "Google Trang tính",
+    "title": "Lấy dữ liệu từ file khác bằng IMPORTRANGE (Google)",
+    "summary": "Kéo một vùng từ bảng tính Google khác về và tự cập nhật.",
+    "keywords": [
+      "importrange",
+      "liên kết file",
+      "lấy dữ liệu từ sheet khác"
+    ],
+    "win": {
+      "unsupported": "Excel không có hàm này.",
+      "alternative": "Dán liên kết (Paste Link) giữa hai file Excel, hoặc Data › Get Data (Power Query)."
+    },
+    "mac": {
+      "unsupported": "Excel không có hàm này.",
+      "alternative": "Dán liên kết (Paste Link) giữa hai file Excel, hoặc Data › Get Data (Power Query)."
+    },
+    "google": {
+      "steps": [
+        "Sao chép đường dẫn của bảng tính nguồn.",
+        "Gõ công thức, thay đường dẫn và tên vùng cần lấy.",
+        "Lần đầu, bấm vào ô báo #REF! rồi chọn Allow access."
+      ],
+      "formula": "=IMPORTRANGE(\"https://docs.google.com/spreadsheets/d/ID_FILE\",\"Sheet1!A1:C10\")"
+    },
+    "errors": [
+      {
+        "problem": "#REF!",
+        "fix": "Chưa bấm Allow access, hoặc không có quyền xem file nguồn."
+      }
+    ],
+    "sources": [
+      "https://support.google.com/docs/answer/3093340"
+    ]
+  }
+]

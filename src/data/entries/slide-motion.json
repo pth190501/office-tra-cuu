@@ -5,7 +5,15 @@
     "category": "Animation",
     "title": "Thêm hiệu ứng xuất hiện (Entrance) cho chữ, hình",
     "summary": "Cho đối tượng bay vào, mờ dần hiện ra hoặc phóng to khi trình chiếu.",
-    "keywords": ["entrance", "animation", "hiệu ứng xuất hiện", "hiệu ứng chữ bay vào", "fly in", "fade in", "appear"],
+    "keywords": [
+      "entrance",
+      "animation",
+      "hiệu ứng xuất hiện",
+      "hiệu ứng chữ bay vào",
+      "fly in",
+      "fade in",
+      "appear"
+    ],
     "win": {
       "steps": [
         "Chọn hộp chữ, hình hoặc ảnh cần tạo hiệu ứng.",
@@ -14,7 +22,10 @@
         "Bấm Effect Options nếu muốn đổi hướng hoặc kiểu xuất hiện.",
         "Bấm Preview để xem thử."
       ],
-      "menu": ["Animations", "Entrance"]
+      "menu": [
+        "Animations",
+        "Entrance"
+      ]
     },
     "mac": {
       "steps": [
@@ -23,7 +34,10 @@
         "Chọn một hiệu ứng trong nhóm Entrance, ví dụ Fade hoặc Fly In.",
         "Bấm Effect Options nếu muốn đổi hướng hoặc kiểu xuất hiện."
       ],
-      "menu": ["Animations", "Entrance"]
+      "menu": [
+        "Animations",
+        "Entrance"
+      ]
     },
     "google": {
       "steps": [
@@ -33,11 +47,17 @@
         "Chọn cách bắt đầu và kéo thanh tốc độ.",
         "Bấm Play để xem thử."
       ],
-      "menu": ["Insert", "Animation"],
+      "menu": [
+        "Insert",
+        "Animation"
+      ],
       "note": "Số hiệu ứng ít hơn PowerPoint."
     },
     "errors": [
-      { "problem": "Nút hiệu ứng bị mờ, không bấm được.", "fix": "Bạn chưa chọn đối tượng nào; bấm vào hộp chữ hoặc hình trước." }
+      {
+        "problem": "Nút hiệu ứng bị mờ, không bấm được.",
+        "fix": "Bạn chưa chọn đối tượng nào; bấm vào hộp chữ hoặc hình trước."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-au/office/animation-basics-for-your-presentation-4fbc7d35-3548-431a-a871-709945f9352c",
@@ -53,7 +73,14 @@
     "category": "Animation",
     "title": "Thêm hiệu ứng nhấn mạnh (Emphasis) và gắn nhiều hiệu ứng",
     "summary": "Làm đối tượng đang có trên slide phóng to, xoay, đổi màu để thu hút chú ý.",
-    "keywords": ["emphasis", "hiệu ứng nhấn mạnh", "spin", "pulse", "add animation", "nhiều hiệu ứng cho một đối tượng"],
+    "keywords": [
+      "emphasis",
+      "hiệu ứng nhấn mạnh",
+      "spin",
+      "pulse",
+      "add animation",
+      "nhiều hiệu ứng cho một đối tượng"
+    ],
     "win": {
       "steps": [
         "Chọn đối tượng cần nhấn mạnh.",
@@ -61,7 +88,10 @@
         "Chọn một hiệu ứng trong nhóm Emphasis (màu vàng), ví dụ Pulse hoặc Spin.",
         "Bấm Preview để xem thử."
       ],
-      "menu": ["Animations", "Add Animation"],
+      "menu": [
+        "Animations",
+        "Add Animation"
+      ],
       "note": "Dùng Add Animation để thêm hiệu ứng mới. Nếu chọn thẳng trong khung hiệu ứng, hiệu ứng cũ sẽ bị thay thế."
     },
     "mac": {
@@ -72,7 +102,10 @@
         "Muốn thêm hiệu ứng thứ hai, bấm ra chỗ trống, chọn lại đối tượng rồi áp hiệu ứng mới.",
         "Mở Animation Pane để chắc hiệu ứng cũ vẫn còn trong danh sách."
       ],
-      "menu": ["Animations", "Emphasis"]
+      "menu": [
+        "Animations",
+        "Emphasis"
+      ]
     },
     "google": {
       "steps": [
@@ -80,7 +113,10 @@
         "Trong danh sách hiệu ứng, chọn Spin.",
         "Chọn cách bắt đầu và tốc độ, sau đó bấm Play."
       ],
-      "menu": ["Insert", "Animation"],
+      "menu": [
+        "Insert",
+        "Animation"
+      ],
       "note": "Google Trang trình bày hầu như chỉ có Spin là hiệu ứng nhấn mạnh. Muốn thêm hiệu ứng khác cho cùng đối tượng, bấm Add animation."
     },
     "sources": [
@@ -94,7 +130,14 @@
     "category": "Animation",
     "title": "Thêm hiệu ứng biến mất (Exit)",
     "summary": "Cho đối tượng mờ dần hoặc bay ra khỏi slide sau khi nói xong.",
-    "keywords": ["exit", "hiệu ứng biến mất", "ẩn đối tượng khi trình chiếu", "fly out", "fade out", "disappear"],
+    "keywords": [
+      "exit",
+      "hiệu ứng biến mất",
+      "ẩn đối tượng khi trình chiếu",
+      "fly out",
+      "fade out",
+      "disappear"
+    ],
     "win": {
       "steps": [
         "Chọn đối tượng muốn cho biến mất.",
@@ -102,7 +145,10 @@
         "Chọn một hiệu ứng trong nhóm Exit (màu đỏ), ví dụ Fade hoặc Fly Out.",
         "Đặt Start là On Click hoặc After Previous tùy ý."
       ],
-      "menu": ["Animations", "Add Animation"],
+      "menu": [
+        "Animations",
+        "Add Animation"
+      ],
       "note": "Dùng Add Animation để giữ được hiệu ứng Entrance đã có."
     },
     "mac": {
@@ -112,7 +158,10 @@
         "Chọn một hiệu ứng trong nhóm Exit, ví dụ Fade hoặc Fly Out.",
         "Mở Animation Pane để chỉnh thời điểm chạy và chắc hiệu ứng cũ (nếu có) vẫn còn."
       ],
-      "menu": ["Animations", "Exit"]
+      "menu": [
+        "Animations",
+        "Exit"
+      ]
     },
     "google": {
       "steps": [
@@ -121,7 +170,10 @@
         "Chọn On click, With previous hoặc After previous.",
         "Bấm Play để xem thử."
       ],
-      "menu": ["Insert", "Animation"]
+      "menu": [
+        "Insert",
+        "Animation"
+      ]
     },
     "sources": [
       "https://support.microsoft.com/en-au/office/animation-basics-for-your-presentation-4fbc7d35-3548-431a-a871-709945f9352c",
@@ -135,7 +187,13 @@
     "category": "Animation",
     "title": "Cho đối tượng di chuyển theo đường vẽ (Motion Path)",
     "summary": "Chọn đường có sẵn hoặc tự vẽ đường để đối tượng chạy theo.",
-    "keywords": ["motion path", "đường chuyển động", "di chuyển hình", "custom path", "vẽ đường đi cho đối tượng"],
+    "keywords": [
+      "motion path",
+      "đường chuyển động",
+      "di chuyển hình",
+      "custom path",
+      "vẽ đường đi cho đối tượng"
+    ],
     "win": {
       "steps": [
         "Chọn đối tượng cần di chuyển.",
@@ -144,7 +202,10 @@
         "Với Custom Path: bấm để đặt từng điểm, bấm đúp hoặc nhấn Esc để kết thúc.",
         "Bấm Effect Options nếu muốn đổi hướng hoặc sửa điểm, rồi bấm Preview."
       ],
-      "menu": ["Animations", "Add Animation"],
+      "menu": [
+        "Animations",
+        "Add Animation"
+      ],
       "note": "Muốn bỏ đường đi, bấm vào đường nét đứt rồi nhấn Delete."
     },
     "mac": {
@@ -155,7 +216,10 @@
         "Kéo điểm cuối của đường để chỉnh đích đến.",
         "Bấm Effect Options và chọn Reverse Path Direction nếu muốn chạy ngược."
       ],
-      "menu": ["Animations", "Path Animation"]
+      "menu": [
+        "Animations",
+        "Path Animation"
+      ]
     },
     "google": {
       "unsupported": "Google Trang trình bày không có hiệu ứng di chuyển theo đường tự vẽ.",
@@ -172,7 +236,14 @@
     "category": "Animation",
     "title": "Đổi thứ tự hoặc xóa hiệu ứng trên slide",
     "summary": "Mở danh sách hiệu ứng để chọn cái nào chạy trước, cái nào chạy sau.",
-    "keywords": ["animation pane", "thứ tự hiệu ứng", "sắp xếp animation", "xóa hiệu ứng", "reorder animation", "move earlier"],
+    "keywords": [
+      "animation pane",
+      "thứ tự hiệu ứng",
+      "sắp xếp animation",
+      "xóa hiệu ứng",
+      "reorder animation",
+      "move earlier"
+    ],
     "win": {
       "steps": [
         "Mở slide, vào tab Animations và bấm Animation Pane.",
@@ -180,7 +251,10 @@
         "Bấm Move Earlier hoặc Move Later, hoặc kéo hiệu ứng lên xuống.",
         "Muốn xóa, bấm mũi tên bên cạnh hiệu ứng rồi chọn Remove."
       ],
-      "menu": ["Animations", "Animation Pane"]
+      "menu": [
+        "Animations",
+        "Animation Pane"
+      ]
     },
     "mac": {
       "steps": [
@@ -189,7 +263,10 @@
         "Dùng các nút mũi tên ở đầu bảng để đẩy lên hoặc xuống.",
         "Muốn xóa, chọn hiệu ứng rồi bấm dấu X màu đỏ."
       ],
-      "menu": ["Animations", "Animation Pane"]
+      "menu": [
+        "Animations",
+        "Animation Pane"
+      ]
     },
     "google": {
       "steps": [
@@ -197,7 +274,10 @@
         "Kéo từng hiệu ứng lên hoặc xuống trong danh sách để đổi thứ tự.",
         "Muốn xóa, mở hiệu ứng đó và bấm biểu tượng thùng rác."
       ],
-      "menu": ["View", "Motion"],
+      "menu": [
+        "View",
+        "Motion"
+      ],
       "shortcut": "Ctrl+Alt+Shift+B",
       "note": "Trên Mac dùng Cmd+Option+Shift+B."
     },
@@ -213,7 +293,16 @@
     "category": "Animation",
     "title": "Chỉnh thời điểm, tốc độ và độ trễ của hiệu ứng",
     "summary": "Cho hiệu ứng chạy khi bấm chuột, cùng lúc hoặc tự nối tiếp nhau.",
-    "keywords": ["timing", "duration", "delay", "after previous", "with previous", "on click", "tự động chạy hiệu ứng", "tốc độ animation"],
+    "keywords": [
+      "timing",
+      "duration",
+      "delay",
+      "after previous",
+      "with previous",
+      "on click",
+      "tự động chạy hiệu ứng",
+      "tốc độ animation"
+    ],
     "win": {
       "steps": [
         "Chọn đối tượng đã có hiệu ứng (hoặc chọn hiệu ứng trong Animation Pane).",
@@ -222,7 +311,10 @@
         "Nhập số giây vào Duration (độ dài hiệu ứng).",
         "Nhập số giây vào Delay (chờ trước khi chạy)."
       ],
-      "menu": ["Animations", "Start"]
+      "menu": [
+        "Animations",
+        "Start"
+      ]
     },
     "mac": {
       "steps": [
@@ -232,7 +324,10 @@
         "Ở Start chọn On Click, With Previous hoặc After Previous.",
         "Đặt Duration và Delay theo giây."
       ],
-      "menu": ["Animations", "Animation Pane"]
+      "menu": [
+        "Animations",
+        "Animation Pane"
+      ]
     },
     "google": {
       "steps": [
@@ -241,7 +336,10 @@
         "Kéo thanh trượt tốc độ về phía chậm hoặc nhanh.",
         "Bấm Play để xem thử."
       ],
-      "menu": ["View", "Motion"],
+      "menu": [
+        "View",
+        "Motion"
+      ],
       "note": "Không có ô Delay để nhập thời gian chờ."
     },
     "sources": [
@@ -256,7 +354,13 @@
     "category": "Animation",
     "title": "Cho gạch đầu dòng hiện lần lượt từng dòng",
     "summary": "Mỗi lần bấm chuột chỉ hiện thêm một ý trong danh sách.",
-    "keywords": ["by paragraph", "bullet từng dòng", "hiện từng ý", "animate bullets", "chữ xuất hiện từng dòng"],
+    "keywords": [
+      "by paragraph",
+      "bullet từng dòng",
+      "hiện từng ý",
+      "animate bullets",
+      "chữ xuất hiện từng dòng"
+    ],
     "win": {
       "steps": [
         "Chọn hộp chữ chứa danh sách gạch đầu dòng.",
@@ -264,7 +368,10 @@
         "Bấm Effect Options và chọn By Paragraph.",
         "Bấm Preview hoặc nhấn Shift+F5 để thử."
       ],
-      "menu": ["Animations", "Effect Options"]
+      "menu": [
+        "Animations",
+        "Effect Options"
+      ]
     },
     "mac": {
       "steps": [
@@ -273,7 +380,10 @@
         "Kiểm tra: mỗi dòng có một số thứ tự nhỏ bên trái. Nếu chưa, bấm Effect Options và chọn By Paragraph.",
         "Muốn các dòng tự hiện, mở Animation Pane, chọn từ hiệu ứng thứ hai trở đi, đặt Start là After Previous và nhập Delay."
       ],
-      "menu": ["Animations", "Effect Options"]
+      "menu": [
+        "Animations",
+        "Effect Options"
+      ]
     },
     "google": {
       "steps": [
@@ -283,10 +393,16 @@
         "Đánh dấu ô By paragraph.",
         "Bấm Play để xem thử."
       ],
-      "menu": ["Insert", "Animation"]
+      "menu": [
+        "Insert",
+        "Animation"
+      ]
     },
     "errors": [
-      { "problem": "Cả danh sách hiện cùng một lúc.", "fix": "Chọn By Paragraph, và để Start là On Click (không phải With Previous)." }
+      {
+        "problem": "Cả danh sách hiện cùng một lúc.",
+        "fix": "Chọn By Paragraph, và để Start là On Click (không phải With Previous)."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/animate-or-make-words-appear-one-line-at-a-time-in-powerpoint",
@@ -301,7 +417,13 @@
     "category": "Animation",
     "title": "Cho biểu đồ hiện dần theo từng chuỗi hoặc từng nhóm",
     "summary": "Hiện lần lượt từng series hoặc category để dễ thuyết minh số liệu.",
-    "keywords": ["animate chart", "hiệu ứng biểu đồ", "by series", "by category", "cột hiện lần lượt"],
+    "keywords": [
+      "animate chart",
+      "hiệu ứng biểu đồ",
+      "by series",
+      "by category",
+      "cột hiện lần lượt"
+    ],
     "win": {
       "steps": [
         "Bấm chọn biểu đồ trên slide.",
@@ -310,7 +432,10 @@
         "Chọn By Series, By Category, By Element in Series hoặc By Element in Category.",
         "Bấm Preview để kiểm tra."
       ],
-      "menu": ["Animations", "Effect Options"],
+      "menu": [
+        "Animations",
+        "Effect Options"
+      ],
       "note": "Chọn As One Object nếu muốn cả biểu đồ hiện một lần."
     },
     "mac": {
@@ -321,7 +446,10 @@
         "Chọn kiểu chia theo series hoặc category.",
         "Xem thử và kiểm tra thứ tự trong Animation Pane."
       ],
-      "menu": ["Animations", "Effect Options"],
+      "menu": [
+        "Animations",
+        "Effect Options"
+      ],
       "note": "Tên lựa chọn có thể khác nhau tùy loại biểu đồ và phiên bản."
     },
     "google": {
@@ -339,7 +467,13 @@
     "category": "Animation",
     "title": "Bấm vào một hình thì hiệu ứng mới chạy (Trigger)",
     "summary": "Tạo nút bấm trên slide để hiện đáp án, chú thích hoặc hình ảnh.",
-    "keywords": ["trigger", "on click of", "bấm vào hình hiện chữ", "nút hiện đáp án", "làm trò chơi powerpoint"],
+    "keywords": [
+      "trigger",
+      "on click of",
+      "bấm vào hình hiện chữ",
+      "nút hiện đáp án",
+      "làm trò chơi powerpoint"
+    ],
     "win": {
       "steps": [
         "Tạo hiệu ứng cho đối tượng sẽ hiện ra, ví dụ Appear.",
@@ -349,7 +483,10 @@
         "Chọn tên hình dùng làm nút bấm.",
         "Trình chiếu và bấm vào hình đó để thử."
       ],
-      "menu": ["Animations", "Trigger"]
+      "menu": [
+        "Animations",
+        "Trigger"
+      ]
     },
     "mac": {
       "steps": [
@@ -359,14 +496,20 @@
         "Trên tab Animations, bấm Trigger, trỏ tới On Click.",
         "Chọn hình dùng làm nút bấm rồi trình chiếu để thử."
       ],
-      "menu": ["Animations", "Trigger"]
+      "menu": [
+        "Animations",
+        "Trigger"
+      ]
     },
     "google": {
       "unsupported": "Google Trang trình bày không có Trigger cho hiệu ứng.",
       "alternative": "Nhân bản slide, thêm đáp án vào bản sao, rồi chọn hình làm nút và chèn liên kết (Insert > Link) tới slide đó."
     },
     "errors": [
-      { "problem": "Khó tìm đúng hình trong danh sách On Click of.", "fix": "Đặt tên cho hình trong Selection Pane để dễ nhận ra." }
+      {
+        "problem": "Khó tìm đúng hình trong danh sách On Click of.",
+        "fix": "Đặt tên cho hình trong Selection Pane để dễ nhận ra."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/trigger-an-animation-effect",
@@ -379,7 +522,13 @@
     "category": "Transition",
     "title": "Thêm hiệu ứng chuyển slide và áp dụng cho tất cả",
     "summary": "Đặt hiệu ứng khi sang slide mới, rồi dùng chung cho cả bài.",
-    "keywords": ["transition", "hiệu ứng chuyển trang", "chuyển cảnh slide", "apply to all", "xóa transition"],
+    "keywords": [
+      "transition",
+      "hiệu ứng chuyển trang",
+      "chuyển cảnh slide",
+      "apply to all",
+      "xóa transition"
+    ],
     "win": {
       "steps": [
         "Chọn một slide.",
@@ -388,7 +537,10 @@
         "Đặt thời lượng ở ô Duration.",
         "Bấm Apply To All để dùng cho mọi slide."
       ],
-      "menu": ["Transitions", "Apply To All"],
+      "menu": [
+        "Transitions",
+        "Apply To All"
+      ],
       "note": "Muốn bỏ hết: chọn None rồi bấm Apply To All."
     },
     "mac": {
@@ -399,7 +551,10 @@
         "Nhập thời lượng vào Duration.",
         "Bấm Apply To All."
       ],
-      "menu": ["Transitions", "Apply To All"]
+      "menu": [
+        "Transitions",
+        "Apply To All"
+      ]
     },
     "google": {
       "steps": [
@@ -409,7 +564,10 @@
         "Kéo thanh tốc độ.",
         "Bấm Apply to all slides."
       ],
-      "menu": ["Slide", "Transition"]
+      "menu": [
+        "Slide",
+        "Transition"
+      ]
     },
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/training/add-change-or-remove-transitions-between-slides",
@@ -422,7 +580,13 @@
     "category": "Transition",
     "title": "Tạo chuyển động mượt giữa hai slide bằng Morph",
     "summary": "PowerPoint tự làm đối tượng di chuyển, phóng to hoặc đổi vị trí giữa hai slide.",
-    "keywords": ["morph", "biến hình", "chuyển động mượt", "hiệu ứng morph", "zoom đối tượng giữa slide"],
+    "keywords": [
+      "morph",
+      "biến hình",
+      "chuyển động mượt",
+      "hiệu ứng morph",
+      "zoom đối tượng giữa slide"
+    ],
     "win": {
       "steps": [
         "Nhân bản slide đầu tiên.",
@@ -432,7 +596,10 @@
         "Bấm Effect Options để chọn Objects, Words hoặc Characters.",
         "Bấm Preview để xem."
       ],
-      "menu": ["Transitions", "Morph"],
+      "menu": [
+        "Transitions",
+        "Morph"
+      ],
       "note": "Cần Microsoft 365 hoặc PowerPoint 2019 trở lên để tạo Morph."
     },
     "mac": {
@@ -443,7 +610,10 @@
         "Vào tab Transitions và chọn Morph.",
         "Bấm Effect Options để chọn Objects, Words hoặc Characters."
       ],
-      "menu": ["Transitions", "Morph"],
+      "menu": [
+        "Transitions",
+        "Morph"
+      ],
       "note": "Cần PowerPoint cho Microsoft 365 hoặc PowerPoint 2021 for Mac trở lên để tạo Morph."
     },
     "google": {
@@ -451,7 +621,10 @@
       "alternative": "Nhân bản slide, dời đối tượng từng bước nhỏ qua nhiều slide rồi dùng Fade hoặc Dissolve."
     },
     "errors": [
-      { "problem": "Đối tượng chỉ mờ dần, không di chuyển.", "fix": "Hai slide phải có ít nhất một đối tượng chung; hãy nhân bản slide thay vì chèn lại đối tượng mới." }
+      {
+        "problem": "Đối tượng chỉ mờ dần, không di chuyển.",
+        "fix": "Hai slide phải có ít nhất một đối tượng chung; hãy nhân bản slide thay vì chèn lại đối tượng mới."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/training/use-the-morph-transition-in-powerpoint",
@@ -465,7 +638,13 @@
     "category": "Thiết kế slide",
     "title": "Sửa Slide Master để đổi giao diện cả bài",
     "summary": "Đổi phông chữ, màu, logo một lần và áp dụng cho mọi slide.",
-    "keywords": ["slide master", "theme builder", "chèn logo tất cả slide", "đổi font toàn bộ slide", "slide chủ"],
+    "keywords": [
+      "slide master",
+      "theme builder",
+      "chèn logo tất cả slide",
+      "đổi font toàn bộ slide",
+      "slide chủ"
+    ],
     "win": {
       "steps": [
         "Vào tab View và bấm Slide Master.",
@@ -473,7 +652,10 @@
         "Sửa phông, màu, nền hoặc chèn logo.",
         "Trên tab Slide Master, bấm Close Master View."
       ],
-      "menu": ["View", "Slide Master"]
+      "menu": [
+        "View",
+        "Slide Master"
+      ]
     },
     "mac": {
       "steps": [
@@ -482,7 +664,10 @@
         "Sửa phông, màu, nền hoặc chèn logo.",
         "Bấm Close Master."
       ],
-      "menu": ["View", "Slide Master"]
+      "menu": [
+        "View",
+        "Slide Master"
+      ]
     },
     "google": {
       "steps": [
@@ -491,11 +676,17 @@
         "Sửa phông, màu, nền hoặc chèn logo.",
         "Đóng Theme builder để trở lại bài."
       ],
-      "menu": ["View", "Theme builder"],
+      "menu": [
+        "View",
+        "Theme builder"
+      ],
       "note": "Cũng có thể đổi màu chủ đề qua Slide > Edit theme."
     },
     "errors": [
-      { "problem": "Một số slide không đổi theo master.", "fix": "Slide đó đã được định dạng tay; áp lại layout hoặc xóa định dạng riêng." }
+      {
+        "problem": "Một số slide không đổi theo master.",
+        "fix": "Slide đó đã được định dạng tay; áp lại layout hoặc xóa định dạng riêng."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/training/customize-a-slide-master",
@@ -509,7 +700,13 @@
     "category": "Thiết kế slide",
     "title": "Tạo layout riêng với khung nội dung đặt sẵn",
     "summary": "Thiết kế một bố cục có khung chữ, khung ảnh để dùng lại nhiều lần.",
-    "keywords": ["custom layout", "insert layout", "insert placeholder", "tạo bố cục slide", "mẫu slide riêng"],
+    "keywords": [
+      "custom layout",
+      "insert layout",
+      "insert placeholder",
+      "tạo bố cục slide",
+      "mẫu slide riêng"
+    ],
     "win": {
       "steps": [
         "Vào View > Slide Master.",
@@ -519,7 +716,10 @@
         "Bấm Rename để đặt tên layout.",
         "Bấm Close Master View, rồi vào Home > Layout để áp dụng."
       ],
-      "menu": ["View", "Slide Master"]
+      "menu": [
+        "View",
+        "Slide Master"
+      ]
     },
     "mac": {
       "steps": [
@@ -529,7 +729,10 @@
         "Kéo chuột để vẽ khung trên layout.",
         "Đóng chế độ Master, rồi vào Home > Layout để chọn layout mới."
       ],
-      "menu": ["View", "Slide Master"]
+      "menu": [
+        "View",
+        "Slide Master"
+      ]
     },
     "google": {
       "steps": [
@@ -539,7 +742,10 @@
         "Đóng Theme builder.",
         "Chọn slide, bấm Layout trên thanh công cụ và chọn layout vừa tạo."
       ],
-      "menu": ["View", "Theme builder"]
+      "menu": [
+        "View",
+        "Theme builder"
+      ]
     },
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/add-edit-or-remove-a-placeholder-on-a-slide-layout",
@@ -552,7 +758,14 @@
     "category": "Đa phương tiện",
     "title": "Chèn video vào slide và cho tự phát",
     "summary": "Thêm video từ máy hoặc Drive, chọn tự chạy hoặc bấm mới chạy.",
-    "keywords": ["chèn video", "insert video", "video tự phát", "autoplay video", "chèn phim vào powerpoint", "youtube"],
+    "keywords": [
+      "chèn video",
+      "insert video",
+      "video tự phát",
+      "autoplay video",
+      "chèn phim vào powerpoint",
+      "youtube"
+    ],
     "win": {
       "steps": [
         "Chọn slide cần chèn.",
@@ -562,7 +775,10 @@
         "Ở Start chọn Automatically hoặc When Clicked On.",
         "Đánh dấu Play Full Screen nếu muốn phát toàn màn hình."
       ],
-      "menu": ["Insert", "Video"],
+      "menu": [
+        "Insert",
+        "Video"
+      ],
       "note": "Nên dùng tệp .mp4 (video H.264, âm thanh AAC)."
     },
     "mac": {
@@ -573,7 +789,10 @@
         "Chọn video, mở tab Playback.",
         "Ở Start chọn Automatically hoặc When Clicked On."
       ],
-      "menu": ["Insert", "Video"]
+      "menu": [
+        "Insert",
+        "Video"
+      ]
     },
     "google": {
       "steps": [
@@ -583,10 +802,16 @@
         "Mở Video playback.",
         "Chọn Play (on click), Play (automatically) hoặc Play (manual)."
       ],
-      "menu": ["Insert", "Video"]
+      "menu": [
+        "Insert",
+        "Video"
+      ]
     },
     "errors": [
-      { "problem": "Người khác mở bài không phát được video từ Drive.", "fix": "Cấp quyền xem tệp video cho người đó khi chia sẻ." }
+      {
+        "problem": "Người khác mở bài không phát được video từ Drive.",
+        "fix": "Cấp quyền xem tệp video cho người đó khi chia sẻ."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/insert-and-play-a-video-file-from-your-computer",
@@ -601,7 +826,15 @@
     "category": "Đa phương tiện",
     "title": "Chèn âm thanh hoặc ghi âm vào slide",
     "summary": "Thêm tệp nhạc, lời đọc và chọn cách phát.",
-    "keywords": ["chèn âm thanh", "insert audio", "record audio", "ghi âm vào slide", "chèn mp3"],
+    "keywords": [
+      "chèn âm thanh",
+      "insert audio",
+      "record audio",
+      "ghi âm vào slide",
+      "chèn mp3",
+      "chèn nhạc",
+      "nhạc nền"
+    ],
     "win": {
       "steps": [
         "Chọn slide cần chèn.",
@@ -610,7 +843,10 @@
         "Chọn biểu tượng loa, mở tab Playback.",
         "Ở Start chọn Automatically hoặc When Clicked On."
       ],
-      "menu": ["Insert", "Audio"],
+      "menu": [
+        "Insert",
+        "Audio"
+      ],
       "note": "Đánh dấu Hide During Show để ẩn biểu tượng loa (chỉ nên dùng khi âm thanh tự phát)."
     },
     "mac": {
@@ -621,7 +857,10 @@
         "Chọn biểu tượng loa, mở tab Playback.",
         "Ở Start chọn Automatically nếu muốn tự phát."
       ],
-      "menu": ["Insert", "Audio"]
+      "menu": [
+        "Insert",
+        "Audio"
+      ]
     },
     "google": {
       "steps": [
@@ -631,7 +870,10 @@
         "Chọn biểu tượng loa và bấm Format options.",
         "Trong Audio playback, chọn phát tự động hoặc khi bấm."
       ],
-      "menu": ["Insert", "Audio"],
+      "menu": [
+        "Insert",
+        "Audio"
+      ],
       "note": "Chỉ chèn được tệp nằm trên Google Drive; không ghi âm trực tiếp bằng menu này."
     },
     "sources": [
@@ -645,7 +887,13 @@
     "category": "Đa phương tiện",
     "title": "Phát nhạc nền xuyên suốt nhiều slide",
     "summary": "Nhạc tự chạy từ slide đầu và không tắt khi chuyển slide.",
-    "keywords": ["nhạc nền", "play in background", "play across slides", "background music", "nhạc chạy hết bài"],
+    "keywords": [
+      "nhạc nền",
+      "play in background",
+      "play across slides",
+      "background music",
+      "nhạc chạy hết bài"
+    ],
     "win": {
       "steps": [
         "Chọn slide đầu tiên.",
@@ -653,7 +901,10 @@
         "Chọn biểu tượng loa, mở tab Playback.",
         "Bấm Play in Background."
       ],
-      "menu": ["Playback", "Play in Background"],
+      "menu": [
+        "Playback",
+        "Play in Background"
+      ],
       "note": "Muốn dừng sau vài slide: mở Animation Pane, bấm đúp mục âm thanh, tại Stop playing chọn After và nhập số slide."
     },
     "mac": {
@@ -663,7 +914,10 @@
         "Chọn biểu tượng loa, mở tab Playback.",
         "Bấm Play in Background."
       ],
-      "menu": ["Playback", "Play in Background"],
+      "menu": [
+        "Playback",
+        "Play in Background"
+      ],
       "note": "Muốn dừng sau vài slide: mở Animation Pane, chọn mục âm thanh, trong Media Options đặt Stop playing sau số slide mong muốn."
     },
     "google": {
@@ -674,10 +928,16 @@
         "Bỏ dấu ô Stop on slide change.",
         "Đánh dấu Loop audio nếu muốn lặp lại."
       ],
-      "menu": ["Insert", "Audio"]
+      "menu": [
+        "Insert",
+        "Audio"
+      ]
     },
     "errors": [
-      { "problem": "Nhạc tắt khi sang slide khác.", "fix": "PowerPoint: bật Play in Background. Google: bỏ dấu Stop on slide change." }
+      {
+        "problem": "Nhạc tắt khi sang slide khác.",
+        "fix": "PowerPoint: bật Play in Background. Google: bỏ dấu Stop on slide change."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/play-music-across-multiple-slides-in-your-slide-show-in-powerpoint",
@@ -690,7 +950,14 @@
     "category": "Trình chiếu",
     "title": "Cho bài trình chiếu tự chạy và lặp lại liên tục",
     "summary": "Phù hợp màn hình quầy, sự kiện: slide tự chuyển và quay lại từ đầu.",
-    "keywords": ["auto play", "loop", "lặp lại slide", "tự chuyển slide", "kiosk", "advance slide after"],
+    "keywords": [
+      "auto play",
+      "loop",
+      "lặp lại slide",
+      "tự chuyển slide",
+      "kiosk",
+      "advance slide after"
+    ],
     "win": {
       "steps": [
         "Vào tab Transitions, ở phần Advance Slide đánh dấu After và nhập số giây.",
@@ -699,7 +966,10 @@
         "Đánh dấu Loop continuously until 'Esc' (hoặc chọn Browsed at a kiosk).",
         "Bấm OK rồi nhấn F5 để chạy."
       ],
-      "menu": ["Slide Show", "Set Up Slide Show"]
+      "menu": [
+        "Slide Show",
+        "Set Up Slide Show"
+      ]
     },
     "mac": {
       "steps": [
@@ -709,7 +979,10 @@
         "Đánh dấu Loop continuously until 'Esc' (hoặc chọn Browsed at a kiosk).",
         "Bấm OK và bắt đầu trình chiếu."
       ],
-      "menu": ["Slide Show", "Set Up Slide Show"]
+      "menu": [
+        "Slide Show",
+        "Set Up Slide Show"
+      ]
     },
     "google": {
       "steps": [
@@ -719,11 +992,17 @@
         "Bật Loop để lặp lại.",
         "Bấm Play."
       ],
-      "menu": ["Slideshow", "Auto advance options"],
+      "menu": [
+        "Slideshow",
+        "Auto advance options"
+      ],
       "note": "Cũng có thể dùng File > Share > Publish to web để tạo liên kết tự chạy; ai có liên kết đều xem được nên không dùng cho nội dung nhạy cảm."
     },
     "errors": [
-      { "problem": "Bật Loop nhưng slide đứng yên.", "fix": "Phải đặt thời gian tự chuyển slide cho tất cả slide." }
+      {
+        "problem": "Bật Loop nhưng slide đứng yên.",
+        "fix": "Phải đặt thời gian tự chuyển slide cho tất cả slide."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/office/create-a-self-running-presentation-57fc41ae-f36a-4fb5-94a3-52d5bc466037",
@@ -739,7 +1018,13 @@
     "category": "Trình chiếu",
     "title": "Tập thuyết trình và ghi thời gian từng slide",
     "summary": "Đo xem bạn nói mỗi slide mất bao lâu và lưu lại để tự chuyển.",
-    "keywords": ["rehearse timings", "canh giờ thuyết trình", "tập dượt", "đếm thời gian", "timer"],
+    "keywords": [
+      "rehearse timings",
+      "canh giờ thuyết trình",
+      "tập dượt",
+      "đếm thời gian",
+      "timer"
+    ],
     "win": {
       "steps": [
         "Vào Slide Show > Rehearse Timings.",
@@ -748,7 +1033,10 @@
         "Khi xong, chọn Yes để lưu thời gian hoặc No để bỏ.",
         "Xem thời gian từng slide trong View > Slide Sorter."
       ],
-      "menu": ["Slide Show", "Rehearse Timings"],
+      "menu": [
+        "Slide Show",
+        "Rehearse Timings"
+      ],
       "note": "Không muốn slide tự chuyển theo giờ đã lưu: vào Set Up Slide Show, chọn Manually."
     },
     "mac": {
@@ -758,7 +1046,10 @@
         "Bấm Pause hoặc Repeat khi cần.",
         "Khi xong, chọn Yes để lưu thời gian."
       ],
-      "menu": ["Slide Show", "Rehearse Timings"]
+      "menu": [
+        "Slide Show",
+        "Rehearse Timings"
+      ]
     },
     "google": {
       "unsupported": "Google Trang trình bày không ghi và lưu thời gian cho từng slide.",
@@ -775,7 +1066,13 @@
     "category": "Trình chiếu",
     "title": "Quay lại bài thuyết trình kèm lời nói",
     "summary": "Ghi giọng, hình camera và thời gian chuyển slide ngay trong phần mềm.",
-    "keywords": ["record slide show", "ghi hình bài giảng", "quay slide", "thu giọng nói", "làm video bài giảng"],
+    "keywords": [
+      "record slide show",
+      "ghi hình bài giảng",
+      "quay slide",
+      "thu giọng nói",
+      "làm video bài giảng"
+    ],
     "win": {
       "steps": [
         "Mở tab Record (hoặc bấm nút Record ở góc trên).",
@@ -784,7 +1081,9 @@
         "Bấm Stop khi xong.",
         "Bấm Play để nghe lại, rồi lưu bài như bình thường."
       ],
-      "menu": ["Record"],
+      "menu": [
+        "Record"
+      ],
       "note": "Đợi hiệu ứng chuyển slide xong rồi mới nói vì phần đó không được thu."
     },
     "mac": {
@@ -795,7 +1094,10 @@
         "Nhấn Esc hoặc bấm End show để dừng.",
         "Xem lại bằng Preview Play."
       ],
-      "menu": ["Record", "From Beginning"]
+      "menu": [
+        "Record",
+        "From Beginning"
+      ]
     },
     "google": {
       "steps": [
@@ -805,7 +1107,10 @@
         "Bấm Next, chọn bài trình chiếu cần hiện rồi bấm Share.",
         "Ghi và trình bày; xong bấm Share & copy link nếu muốn gửi video."
       ],
-      "menu": ["Record", "Record video"],
+      "menu": [
+        "Record",
+        "Record video"
+      ],
       "note": "Tính năng có thể chỉ có ở một số tài khoản công ty hoặc trường học. Cách ghi cũ (nếu tài khoản còn) nằm ở View > Slides Recording."
     },
     "sources": [
@@ -822,7 +1127,13 @@
     "category": "Trình chiếu",
     "title": "Xuất bài trình chiếu thành video MP4",
     "summary": "Biến slide thành video để gửi hoặc đăng mạng.",
-    "keywords": ["export video", "create a video", "mp4", "chuyển powerpoint sang video", "convert to video"],
+    "keywords": [
+      "export video",
+      "create a video",
+      "mp4",
+      "chuyển powerpoint sang video",
+      "convert to video"
+    ],
     "win": {
       "steps": [
         "Vào File > Export > Create a Video.",
@@ -831,7 +1142,11 @@
         "Nếu không dùng, đặt số giây cho mỗi slide.",
         "Bấm Create Video và chọn định dạng MPEG-4 Video."
       ],
-      "menu": ["File", "Export", "Create a Video"],
+      "menu": [
+        "File",
+        "Export",
+        "Create a Video"
+      ],
       "note": "Bài dài có thể mất nhiều thời gian xuất."
     },
     "mac": {
@@ -842,7 +1157,10 @@
         "Chọn dùng thời gian đã ghi hoặc đặt số giây mỗi slide.",
         "Bấm Export."
       ],
-      "menu": ["File", "Export"],
+      "menu": [
+        "File",
+        "Export"
+      ],
       "note": "Nên xem lại video vì một số hiệu ứng hoặc tệp nhúng có thể không giống lúc trình chiếu."
     },
     "google": {
@@ -852,7 +1170,10 @@
         "Chỉnh thời lượng từng cảnh nếu cần.",
         "Trong Vids, vào File > Download > MP4 video (.mp4)."
       ],
-      "menu": ["File", "Convert to video"],
+      "menu": [
+        "File",
+        "Convert to video"
+      ],
       "note": "Cần tài khoản dùng được Google Vids. Video tối đa 10 phút; WordArt và tệp video trên slide không nhập được."
     },
     "sources": [
@@ -870,7 +1191,13 @@
     "category": "Trình chiếu",
     "title": "Dùng Presenter View để xem ghi chú khi trình chiếu",
     "summary": "Bạn thấy ghi chú, slide kế tiếp và đồng hồ; khán giả chỉ thấy slide.",
-    "keywords": ["presenter view", "chế độ diễn giả", "xem ghi chú khi chiếu", "speaker notes", "hai màn hình"],
+    "keywords": [
+      "presenter view",
+      "chế độ diễn giả",
+      "xem ghi chú khi chiếu",
+      "speaker notes",
+      "hai màn hình"
+    ],
     "win": {
       "steps": [
         "Cắm màn hình phụ hoặc máy chiếu.",
@@ -878,7 +1205,10 @@
         "Ở Monitor chọn màn hình dùng để trình chiếu.",
         "Nhấn F5 để bắt đầu."
       ],
-      "menu": ["Slide Show", "Use Presenter View"],
+      "menu": [
+        "Slide Show",
+        "Use Presenter View"
+      ],
       "shortcut": "Alt+F5",
       "note": "Alt+F5 mở Presenter View ngay cả khi chỉ có một màn hình."
     },
@@ -888,7 +1218,9 @@
         "Vào tab Slide Show.",
         "Bấm Presenter View, hoặc nhấn Option+Return."
       ],
-      "menu": ["Slide Show"],
+      "menu": [
+        "Slide Show"
+      ],
       "shortcut": "Option+Return"
     },
     "google": {
@@ -898,11 +1230,17 @@
         "Mở mục Speaker notes trong cửa sổ diễn giả.",
         "Kéo cửa sổ slide sang màn hình chiếu."
       ],
-      "menu": ["Slideshow", "Presenter view"],
+      "menu": [
+        "Slideshow",
+        "Presenter view"
+      ],
       "note": "Đang trình chiếu, nhấn phím s để mở ghi chú."
     },
     "errors": [
-      { "problem": "Khán giả nhìn thấy ghi chú.", "fix": "Đặt màn hình ở chế độ mở rộng (Extend), không dùng phản chiếu (Mirror); hoặc đổi màn hình trong Presenter View." }
+      {
+        "problem": "Khán giả nhìn thấy ghi chú.",
+        "fix": "Đặt màn hình ở chế độ mở rộng (Extend), không dùng phản chiếu (Mirror); hoặc đổi màn hình trong Presenter View."
+      }
     ],
     "sources": [
       "https://support.microsoft.com/en-us/powerpoint/training/use-presenter-view-in-powerpoint",
@@ -918,7 +1256,13 @@
     "category": "Trình chiếu",
     "title": "Phím tắt điều khiển khi đang trình chiếu",
     "summary": "Bắt đầu, chuyển slide, nhảy đến slide bất kỳ, làm đen màn hình.",
-    "keywords": ["phím tắt trình chiếu", "f5", "màn hình đen", "nhảy tới slide", "keyboard shortcuts slideshow"],
+    "keywords": [
+      "phím tắt trình chiếu",
+      "f5",
+      "màn hình đen",
+      "nhảy tới slide",
+      "keyboard shortcuts slideshow"
+    ],
     "win": {
       "steps": [
         "Nhấn F5 để chiếu từ đầu, Shift+F5 để chiếu từ slide hiện tại.",
@@ -961,7 +1305,14 @@
     "category": "Trình chiếu",
     "title": "Dùng con trỏ laser và bút vẽ khi trình chiếu",
     "summary": "Chỉ vào nội dung hoặc khoanh, gạch chân trực tiếp trên slide.",
-    "keywords": ["laser pointer", "bút vẽ", "pen", "highlighter", "khoanh tròn khi trình chiếu", "con trỏ chuột đỏ"],
+    "keywords": [
+      "laser pointer",
+      "bút vẽ",
+      "pen",
+      "highlighter",
+      "khoanh tròn khi trình chiếu",
+      "con trỏ chuột đỏ"
+    ],
     "win": {
       "steps": [
         "Bắt đầu trình chiếu.",
@@ -990,7 +1341,10 @@
         "Kéo chuột để vẽ; chọn Pen tool để đổi màu.",
         "Bấm Erase > Erase all để xóa."
       ],
-      "menu": ["Slideshow", "Options"],
+      "menu": [
+        "Slideshow",
+        "Options"
+      ],
       "shortcut": "L"
     },
     "sources": [
@@ -1006,7 +1360,13 @@
     "category": "Cộng tác",
     "title": "Thêm nhận xét (comment) vào slide",
     "summary": "Góp ý ngay trên chữ, hình hoặc slide và nhắc tên người cần xem.",
-    "keywords": ["comment", "nhận xét", "ghi chú góp ý", "mention", "bình luận slide"],
+    "keywords": [
+      "comment",
+      "nhận xét",
+      "ghi chú góp ý",
+      "mention",
+      "bình luận slide"
+    ],
     "win": {
       "steps": [
         "Chọn chữ, đối tượng hoặc slide cần góp ý.",
@@ -1014,7 +1374,10 @@
         "Gõ nội dung; dùng @ và tên để nhắc đồng nghiệp.",
         "Bấm Post hoặc nhấn Ctrl+Enter."
       ],
-      "menu": ["Review", "New Comment"],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
       "shortcut": "Ctrl+Alt+M",
       "note": "@ nhắc tên chỉ dành cho khách hàng doanh nghiệp (business, enterprise)."
     },
@@ -1025,7 +1388,10 @@
         "Gõ nội dung.",
         "Bấm Post hoặc nhấn Cmd+Enter."
       ],
-      "menu": ["Review", "New Comment"],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
       "shortcut": "Cmd+Shift+M"
     },
     "google": {
@@ -1035,7 +1401,10 @@
         "Gõ nội dung; dùng @ cùng tên hoặc email để nhắc người khác.",
         "Bấm Comment."
       ],
-      "menu": ["Insert", "Comment"],
+      "menu": [
+        "Insert",
+        "Comment"
+      ],
       "shortcut": "Ctrl+Alt+M",
       "note": "Trên Mac dùng Cmd+Option+M."
     },
@@ -1054,7 +1423,14 @@
     "category": "Cộng tác",
     "title": "Chia sẻ bài trình chiếu để nhiều người cùng sửa",
     "summary": "Mời người khác xem, nhận xét hoặc chỉnh sửa cùng lúc.",
-    "keywords": ["share", "chia sẻ", "cộng tác", "co-authoring", "làm việc nhóm", "cùng chỉnh sửa"],
+    "keywords": [
+      "share",
+      "chia sẻ",
+      "cộng tác",
+      "co-authoring",
+      "làm việc nhóm",
+      "cùng chỉnh sửa"
+    ],
     "win": {
       "steps": [
         "Lưu bài lên OneDrive hoặc SharePoint.",
@@ -1063,7 +1439,9 @@
         "Chọn cho phép chỉnh sửa hay chỉ xem.",
         "Bấm Send, hoặc sao chép liên kết để gửi."
       ],
-      "menu": ["Share"]
+      "menu": [
+        "Share"
+      ]
     },
     "mac": {
       "steps": [
@@ -1072,7 +1450,9 @@
         "Nhập email người nhận và chọn quyền.",
         "Bấm Send hoặc sao chép liên kết."
       ],
-      "menu": ["Share"]
+      "menu": [
+        "Share"
+      ]
     },
     "google": {
       "steps": [
@@ -1081,7 +1461,10 @@
         "Chọn quyền Viewer, Commenter hoặc Editor.",
         "Bấm Send, hoặc bấm Copy link."
       ],
-      "menu": ["File", "Share"],
+      "menu": [
+        "File",
+        "Share"
+      ],
       "note": "Nếu bài có video hoặc âm thanh, hãy cho phép người trình chiếu truy cập cả các tệp đó."
     },
     "sources": [
@@ -1097,7 +1480,12 @@
     "category": "Thiết kế slide",
     "title": "Nhúng phông chữ để mở máy khác không bị lỗi font",
     "summary": "Lưu phông chữ kèm trong tệp trình chiếu.",
-    "keywords": ["embed fonts", "nhúng font", "lỗi phông chữ", "mất font khi mở máy khác"],
+    "keywords": [
+      "embed fonts",
+      "nhúng font",
+      "lỗi phông chữ",
+      "mất font khi mở máy khác"
+    ],
     "win": {
       "steps": [
         "Vào File > Options.",
@@ -1106,7 +1494,11 @@
         "Chọn Embed all characters nếu người khác cần sửa bài.",
         "Bấm OK rồi lưu tệp."
       ],
-      "menu": ["File", "Options", "Save"],
+      "menu": [
+        "File",
+        "Options",
+        "Save"
+      ],
       "note": "Một số phông không cho phép nhúng. Nhúng phông làm tệp nặng hơn."
     },
     "mac": {
@@ -1116,7 +1508,11 @@
         "Ở Font Embedding, đánh dấu Embed fonts in the file.",
         "Lưu lại bài trình chiếu."
       ],
-      "menu": ["PowerPoint", "Preferences", "Save"],
+      "menu": [
+        "PowerPoint",
+        "Preferences",
+        "Save"
+      ],
       "note": "Cần Microsoft 365, hoặc PowerPoint 2019 for Mac (16.17) trở lên."
     },
     "google": {

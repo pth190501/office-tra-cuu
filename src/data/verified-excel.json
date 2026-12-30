@@ -18,5 +18,49 @@
  "xlookup-tra-cuu-co-ban": {
   "version": "16.118.1",
   "date": "2026-12-30"
+ },
+ "sum-tinh-tong-mot-cot": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "pmt-tinh-tien-tra-gop": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "fv-gui-tiet-kiem-dinh-ky": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "npv-gia-tri-hien-tai-rong": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "irr-ty-suat-hoan-von": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "let-dat-ten-trong-cong-thuc": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "xmatch-tim-vi-tri": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "textsplit-tach-chuoi": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "offset-vung-dong": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "indirect-tham-chieu-tu-chu": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
+ },
+ "transpose-xoay-bang-bang-cong-thuc": {
+  "version": "16.118.1",
+  "date": "2026-12-30"
  }
 }

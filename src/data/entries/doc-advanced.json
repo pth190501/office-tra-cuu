@@ -5,21 +5,55 @@
     "category": "Bảng",
     "title": "Chèn bảng và định dạng bảng trong văn bản",
     "summary": "Tạo bảng theo số hàng, số cột rồi chỉnh viền, màu nền và kích thước.",
-    "keywords": ["chèn bảng", "tạo bảng", "kẻ bảng", "insert table", "table design"],
+    "keywords": [
+      "chèn bảng",
+      "tạo bảng",
+      "kẻ bảng",
+      "insert table",
+      "table design"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ ở chỗ cần chèn bảng.", "Vào Insert > Table rồi rê chuột chọn số cột và số hàng.", "Bấm vào bảng, mở tab Table Design để chọn kiểu bảng, màu nền (Shading) và viền (Borders).", "Dùng tab Table Layout để thêm, xoá hàng cột, gộp ô (Merge Cells) hoặc chỉnh kích thước."],
-      "menu": ["Insert", "Table"]
+      "steps": [
+        "Đặt con trỏ ở chỗ cần chèn bảng.",
+        "Vào Insert > Table rồi rê chuột chọn số cột và số hàng.",
+        "Bấm vào bảng, mở tab Table Design để chọn kiểu bảng, màu nền (Shading) và viền (Borders).",
+        "Dùng tab Table Layout để thêm, xoá hàng cột, gộp ô (Merge Cells) hoặc chỉnh kích thước."
+      ],
+      "menu": [
+        "Insert",
+        "Table"
+      ]
     },
     "mac": {
-      "steps": ["Đặt con trỏ ở chỗ cần chèn bảng.", "Vào Insert > Table rồi chọn số cột và số hàng.", "Bấm vào bảng, mở tab Table Design để chọn kiểu bảng, màu nền và viền.", "Dùng tab Table Layout để thêm, xoá hàng cột hoặc gộp ô."],
-      "menu": ["Insert", "Table"],
+      "steps": [
+        "Đặt con trỏ ở chỗ cần chèn bảng.",
+        "Vào Insert > Table rồi chọn số cột và số hàng.",
+        "Bấm vào bảng, mở tab Table Design để chọn kiểu bảng, màu nền và viền.",
+        "Dùng tab Table Layout để thêm, xoá hàng cột hoặc gộp ô."
+      ],
+      "menu": [
+        "Insert",
+        "Table"
+      ],
       "note": "Một số bản Word cho Mac ghi tab Table Layout là Layout."
     },
     "google": {
-      "steps": ["Đặt con trỏ ở chỗ cần chèn bảng.", "Vào Insert > Table rồi chọn số cột và số hàng (tối đa 20 x 20 khi chèn).", "Bấm chuột phải vào bảng và chọn Table options, hoặc vào Format > Table > Table options.", "Chỉnh chiều cao hàng, độ rộng cột, căn lề ô và căn bảng trên trang."],
-      "menu": ["Insert", "Table"]
+      "steps": [
+        "Đặt con trỏ ở chỗ cần chèn bảng.",
+        "Vào Insert > Table rồi chọn số cột và số hàng (tối đa 20 x 20 khi chèn).",
+        "Bấm chuột phải vào bảng và chọn Table options, hoặc vào Format > Table > Table options.",
+        "Chỉnh chiều cao hàng, độ rộng cột, căn lề ô và căn bảng trên trang."
+      ],
+      "menu": [
+        "Insert",
+        "Table"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-a-table", "https://support.microsoft.com/en-us/office/insert-a-table-in-word-for-mac-4bebfe93-44cb-48ad-88b9-b759c9c7995c", "https://support.google.com/docs/answer/1696711"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-a-table",
+      "https://support.microsoft.com/en-us/office/insert-a-table-in-word-for-mac-4bebfe93-44cb-48ad-88b9-b759c9c7995c",
+      "https://support.google.com/docs/answer/1696711"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -28,23 +62,59 @@
     "category": "Bảng",
     "title": "Lặp lại dòng tiêu đề bảng ở mọi trang",
     "summary": "Bảng dài qua nhiều trang vẫn hiện dòng tiêu đề ở đầu mỗi trang.",
-    "keywords": ["lặp tiêu đề bảng", "repeat header rows", "pin header row", "tiêu đề bảng qua trang"],
+    "keywords": [
+      "lặp tiêu đề bảng",
+      "repeat header rows",
+      "pin header row",
+      "tiêu đề bảng qua trang"
+    ],
     "win": {
-      "steps": ["Bôi đen dòng tiêu đề (vùng chọn phải bắt đầu từ dòng đầu tiên của bảng).", "Mở tab Table Layout.", "Trong nhóm Data, bấm Repeat Header Rows."],
-      "menu": ["Table Layout", "Repeat Header Rows"],
+      "steps": [
+        "Bôi đen dòng tiêu đề (vùng chọn phải bắt đầu từ dòng đầu tiên của bảng).",
+        "Mở tab Table Layout.",
+        "Trong nhóm Data, bấm Repeat Header Rows."
+      ],
+      "menu": [
+        "Table Layout",
+        "Repeat Header Rows"
+      ],
       "note": "Chỉ thấy dòng lặp ở chế độ Print Layout hoặc khi in."
     },
     "mac": {
-      "steps": ["Bôi đen dòng tiêu đề, bắt đầu từ dòng đầu tiên của bảng.", "Mở tab Table Layout.", "Bấm Repeat Header Rows."],
-      "menu": ["Table Layout", "Repeat Header Rows"]
+      "steps": [
+        "Bôi đen dòng tiêu đề, bắt đầu từ dòng đầu tiên của bảng.",
+        "Mở tab Table Layout.",
+        "Bấm Repeat Header Rows."
+      ],
+      "menu": [
+        "Table Layout",
+        "Repeat Header Rows"
+      ]
     },
     "google": {
-      "steps": ["Bấm vào một ô trong bảng.", "Vào Format > Table > Table options.", "Trong mục Row, đánh dấu Pin header row(s) và nhập số dòng cần ghim.", "Bấm OK."],
-      "menu": ["Format", "Table", "Table options"],
+      "steps": [
+        "Bấm vào một ô trong bảng.",
+        "Vào Format > Table > Table options.",
+        "Trong mục Row, đánh dấu Pin header row(s) và nhập số dòng cần ghim.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Format",
+        "Table",
+        "Table options"
+      ],
       "note": "Ở chế độ Pageless, dòng ghim nằm cố định đầu cửa sổ thay vì lặp theo trang."
     },
-    "errors": [{ "problem": "Đã bật Repeat Header Rows nhưng tiêu đề không lặp", "fix": "Kiểm tra bảng không bị tách thành hai bảng riêng và thuộc tính Text wrapping của bảng đang là None." }],
-    "sources": ["https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages", "https://support.google.com/docs/answer/1696711"]
+    "errors": [
+      {
+        "problem": "Đã bật Repeat Header Rows nhưng tiêu đề không lặp",
+        "fix": "Kiểm tra bảng không bị tách thành hai bảng riêng và thuộc tính Text wrapping của bảng đang là None."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages",
+      "https://support.google.com/docs/answer/1696711"
+    ]
   },
   {
     "id": "tinh-tong-trong-bang-van-ban",
@@ -52,23 +122,52 @@
     "category": "Bảng",
     "title": "Tính tổng một cột hoặc hàng trong bảng văn bản",
     "summary": "Dùng công thức ngay trong bảng Word để cộng các số phía trên hoặc bên trái.",
-    "keywords": ["tính tổng trong bảng word", "sum above", "formula trong word", "cộng cột"],
+    "keywords": [
+      "tính tổng trong bảng word",
+      "sum above",
+      "formula trong word",
+      "cộng cột"
+    ],
     "win": {
-      "steps": ["Bấm vào ô muốn hiện tổng.", "Mở tab Table Layout, trong nhóm Data bấm Formula.", "Giữ =SUM(ABOVE) để cộng phía trên, hoặc đổi thành =SUM(LEFT) để cộng bên trái.", "Bấm OK.", "Khi số liệu thay đổi, chọn ô tổng rồi nhấn F9 để cập nhật."],
-      "menu": ["Table Layout", "Formula"],
+      "steps": [
+        "Bấm vào ô muốn hiện tổng.",
+        "Mở tab Table Layout, trong nhóm Data bấm Formula.",
+        "Giữ =SUM(ABOVE) để cộng phía trên, hoặc đổi thành =SUM(LEFT) để cộng bên trái.",
+        "Bấm OK.",
+        "Khi số liệu thay đổi, chọn ô tổng rồi nhấn F9 để cập nhật."
+      ],
+      "menu": [
+        "Table Layout",
+        "Formula"
+      ],
       "formula": "=SUM(ABOVE)"
     },
     "mac": {
-      "steps": ["Bấm vào ô muốn hiện tổng.", "Mở tab Table Layout và chọn Formula.", "Nhập =SUM(ABOVE) hoặc =SUM(LEFT) rồi bấm OK.", "Khi số liệu thay đổi, chọn ô tổng rồi nhấn F9 (có thể cần giữ thêm Fn)."],
-      "menu": ["Table Layout", "Formula"],
+      "steps": [
+        "Bấm vào ô muốn hiện tổng.",
+        "Mở tab Table Layout và chọn Formula.",
+        "Nhập =SUM(ABOVE) hoặc =SUM(LEFT) rồi bấm OK.",
+        "Khi số liệu thay đổi, chọn ô tổng rồi nhấn F9 (có thể cần giữ thêm Fn)."
+      ],
+      "menu": [
+        "Table Layout",
+        "Formula"
+      ],
       "formula": "=SUM(ABOVE)"
     },
     "google": {
       "unsupported": "Bảng trong Google Tài liệu không có công thức tính toán.",
       "alternative": "Tính trong Google Trang tính, sao chép vùng dữ liệu rồi dán vào Tài liệu và chọn liên kết với bảng tính (Link to spreadsheet) để cập nhật lại khi số thay đổi."
     },
-    "errors": [{ "problem": "Tổng bị thiếu số", "fix": "Ô trống trong cột có thể làm Word dừng cộng tại đó; điền số 0 vào ô trống rồi cập nhật lại bằng F9." }],
-    "sources": ["https://support.microsoft.com/en-us/word/sum-a-column-or-row-of-numbers-in-a-table-in-word"]
+    "errors": [
+      {
+        "problem": "Tổng bị thiếu số",
+        "fix": "Ô trống trong cột có thể làm Word dừng cộng tại đó; điền số 0 vào ô trống rồi cập nhật lại bằng F9."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/sum-a-column-or-row-of-numbers-in-a-table-in-word"
+    ]
   },
   {
     "id": "chen-anh-va-cho-chu-bao-quanh-anh",
@@ -76,22 +175,62 @@
     "category": "Hình ảnh và đồ hoạ",
     "title": "Chèn ảnh và cho chữ bao quanh ảnh",
     "summary": "Đưa ảnh vào văn bản rồi chọn cách chữ chạy quanh ảnh để dễ kéo đặt vị trí.",
-    "keywords": ["chèn ảnh", "wrap text", "chữ bao quanh hình", "insert picture", "di chuyển ảnh tự do"],
+    "keywords": [
+      "chèn ảnh",
+      "wrap text",
+      "chữ bao quanh hình",
+      "insert picture",
+      "di chuyển ảnh tự do"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ, vào Insert > Pictures > This Device rồi chọn ảnh.", "Bấm vào ảnh, mở tab Picture Format > Wrap Text.", "Chọn Square, Tight, Top and Bottom, Behind Text hoặc In Front of Text.", "Kéo ảnh đến vị trí mong muốn."],
-      "menu": ["Picture Format", "Wrap Text"]
+      "steps": [
+        "Đặt con trỏ, vào Insert > Pictures > This Device rồi chọn ảnh.",
+        "Bấm vào ảnh, mở tab Picture Format > Wrap Text.",
+        "Chọn Square, Tight, Top and Bottom, Behind Text hoặc In Front of Text.",
+        "Kéo ảnh đến vị trí mong muốn."
+      ],
+      "menu": [
+        "Picture Format",
+        "Wrap Text"
+      ]
     },
     "mac": {
-      "steps": ["Đặt con trỏ, vào Insert > Pictures > Picture from File rồi chọn ảnh.", "Bấm vào ảnh, mở tab Picture Format > Wrap Text.", "Chọn Square, Tight, Top and Bottom, Behind Text hoặc In Front of Text.", "Kéo ảnh đến vị trí mong muốn."],
-      "menu": ["Picture Format", "Wrap Text"]
+      "steps": [
+        "Đặt con trỏ, vào Insert > Pictures > Picture from File rồi chọn ảnh.",
+        "Bấm vào ảnh, mở tab Picture Format > Wrap Text.",
+        "Chọn Square, Tight, Top and Bottom, Behind Text hoặc In Front of Text.",
+        "Kéo ảnh đến vị trí mong muốn."
+      ],
+      "menu": [
+        "Picture Format",
+        "Wrap Text"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Image > Upload from computer rồi chọn ảnh.", "Bấm vào ảnh để hiện thanh tuỳ chọn bên dưới.", "Chọn Wrap text, Break text, Behind text hoặc In front of text.", "Kéo ảnh đến vị trí mong muốn."],
-      "menu": ["Insert", "Image", "Upload from computer"],
+      "steps": [
+        "Vào Insert > Image > Upload from computer rồi chọn ảnh.",
+        "Bấm vào ảnh để hiện thanh tuỳ chọn bên dưới.",
+        "Chọn Wrap text, Break text, Behind text hoặc In front of text.",
+        "Kéo ảnh đến vị trí mong muốn."
+      ],
+      "menu": [
+        "Insert",
+        "Image",
+        "Upload from computer"
+      ],
       "note": "Ở chế độ Pageless không dùng được tuỳ chọn bao chữ; chuyển sang chế độ Pages."
     },
-    "errors": [{ "problem": "Ảnh chỉ hiện một phần, bị cắt còn một dòng", "fix": "Trong Word, đặt Line Spacing của đoạn chứa ảnh khác Exactly hoặc đổi Wrap Text sang Square." }],
-    "sources": ["https://support.microsoft.com/en-us/word/training/wrap-text-around-a-picture-in-word", "https://support.microsoft.com/en-us/word/training/insert-pictures", "https://support.google.com/docs/answer/97447"],
+    "errors": [
+      {
+        "problem": "Ảnh chỉ hiện một phần, bị cắt còn một dòng",
+        "fix": "Trong Word, đặt Line Spacing của đoạn chứa ảnh khác Exactly hoặc đổi Wrap Text sang Square."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/wrap-text-around-a-picture-in-word",
+      "https://support.microsoft.com/en-us/word/training/insert-pictures",
+      "https://support.google.com/docs/answer/97447"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -100,21 +239,58 @@
     "category": "Hình ảnh và đồ hoạ",
     "title": "Chèn hộp chữ (Text Box) và hình khối vào văn bản",
     "summary": "Thêm khung chữ đặt tự do hoặc hình chữ nhật, mũi tên, bong bóng thoại.",
-    "keywords": ["text box", "hộp văn bản", "chèn hình khối", "shapes", "vẽ mũi tên trong word"],
+    "keywords": [
+      "text box",
+      "hộp văn bản",
+      "chèn hình khối",
+      "shapes",
+      "vẽ mũi tên trong word"
+    ],
     "win": {
-      "steps": ["Để tạo khung chữ: vào Insert > Text Box > Draw Text Box rồi kéo chuột vẽ khung.", "Gõ nội dung vào khung.", "Để chèn hình: vào Insert > Shapes, chọn hình rồi kéo chuột vẽ.", "Bấm chuột phải vào hình và chọn Add Text nếu muốn gõ chữ bên trong.", "Đổi màu nền và viền ở tab Shape Format."],
-      "menu": ["Insert", "Text Box", "Draw Text Box"]
+      "steps": [
+        "Để tạo khung chữ: vào Insert > Text Box > Draw Text Box rồi kéo chuột vẽ khung.",
+        "Gõ nội dung vào khung.",
+        "Để chèn hình: vào Insert > Shapes, chọn hình rồi kéo chuột vẽ.",
+        "Bấm chuột phải vào hình và chọn Add Text nếu muốn gõ chữ bên trong.",
+        "Đổi màu nền và viền ở tab Shape Format."
+      ],
+      "menu": [
+        "Insert",
+        "Text Box",
+        "Draw Text Box"
+      ]
     },
     "mac": {
-      "steps": ["Để tạo khung chữ: vào Insert > Text Box > Draw Text Box rồi kéo chuột vẽ khung.", "Gõ nội dung vào khung.", "Để chèn hình: vào Insert > Shapes, chọn hình rồi kéo chuột vẽ.", "Đổi màu nền và viền ở tab Shape Format."],
-      "menu": ["Insert", "Text Box", "Draw Text Box"]
+      "steps": [
+        "Để tạo khung chữ: vào Insert > Text Box > Draw Text Box rồi kéo chuột vẽ khung.",
+        "Gõ nội dung vào khung.",
+        "Để chèn hình: vào Insert > Shapes, chọn hình rồi kéo chuột vẽ.",
+        "Đổi màu nền và viền ở tab Shape Format."
+      ],
+      "menu": [
+        "Insert",
+        "Text Box",
+        "Draw Text Box"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Drawing > New.", "Bấm biểu tượng Text box để vẽ khung chữ, hoặc biểu tượng Shape để chọn hình.", "Gõ chữ, chỉnh màu nền và viền.", "Bấm Save and close để đưa hình vào tài liệu."],
-      "menu": ["Insert", "Drawing", "New"],
+      "steps": [
+        "Vào Insert > Drawing > New.",
+        "Bấm biểu tượng Text box để vẽ khung chữ, hoặc biểu tượng Shape để chọn hình.",
+        "Gõ chữ, chỉnh màu nền và viền.",
+        "Bấm Save and close để đưa hình vào tài liệu."
+      ],
+      "menu": [
+        "Insert",
+        "Drawing",
+        "New"
+      ],
       "note": "Muốn sửa lại, bấm vào hình rồi chọn Edit."
     },
-    "sources": ["https://support.microsoft.com/en-us/office/add-shapes-0e492bb4-3f91-43b5-803f-dd0998e0eb89", "https://support.google.com/docs/answer/179740"]
+    "sources": [
+      "https://support.microsoft.com/en-us/office/add-shapes-0e492bb4-3f91-43b5-803f-dd0998e0eb89",
+      "https://support.google.com/docs/answer/179740"
+    ]
   },
   {
     "id": "tao-so-do-smartart-trong-van-ban",
@@ -122,20 +298,45 @@
     "category": "Hình ảnh và đồ hoạ",
     "title": "Vẽ sơ đồ tổ chức, quy trình trong văn bản",
     "summary": "Dùng SmartArt của Word hoặc công cụ Drawing của Google để làm sơ đồ.",
-    "keywords": ["smartart", "sơ đồ tổ chức", "sơ đồ quy trình", "flowchart", "vẽ sơ đồ"],
+    "keywords": [
+      "smartart",
+      "sơ đồ tổ chức",
+      "sơ đồ quy trình",
+      "flowchart",
+      "vẽ sơ đồ"
+    ],
     "win": {
-      "steps": ["Vào Insert > SmartArt.", "Chọn nhóm (Process, Hierarchy, Cycle...) và một mẫu rồi bấm OK.", "Gõ nội dung vào khung Text pane bên cạnh sơ đồ.", "Nhấn Enter trong Text pane hoặc dùng SmartArt Design > Add Shape để thêm ô."],
-      "menu": ["Insert", "SmartArt"]
+      "steps": [
+        "Vào Insert > SmartArt.",
+        "Chọn nhóm (Process, Hierarchy, Cycle...) và một mẫu rồi bấm OK.",
+        "Gõ nội dung vào khung Text pane bên cạnh sơ đồ.",
+        "Nhấn Enter trong Text pane hoặc dùng SmartArt Design > Add Shape để thêm ô."
+      ],
+      "menu": [
+        "Insert",
+        "SmartArt"
+      ]
     },
     "mac": {
-      "steps": ["Vào Insert > SmartArt.", "Chọn nhóm sơ đồ và một mẫu.", "Gõ nội dung vào khung Text pane bên cạnh sơ đồ.", "Thêm ô hoặc đổi màu ở tab SmartArt Design."],
-      "menu": ["Insert", "SmartArt"]
+      "steps": [
+        "Vào Insert > SmartArt.",
+        "Chọn nhóm sơ đồ và một mẫu.",
+        "Gõ nội dung vào khung Text pane bên cạnh sơ đồ.",
+        "Thêm ô hoặc đổi màu ở tab SmartArt Design."
+      ],
+      "menu": [
+        "Insert",
+        "SmartArt"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có SmartArt.",
       "alternative": "Vào Insert > Drawing > New rồi tự vẽ các hình và đường nối, sau đó bấm Save and close."
     },
-    "sources": ["https://support.microsoft.com/en-us/office/graphics-visuals/create-a-smartart-graphic-from-scratch", "https://support.google.com/docs/answer/179740"]
+    "sources": [
+      "https://support.microsoft.com/en-us/office/graphics-visuals/create-a-smartart-graphic-from-scratch",
+      "https://support.google.com/docs/answer/179740"
+    ]
   },
   {
     "id": "mail-merge-tron-thu-hang-loat",
@@ -143,21 +344,55 @@
     "category": "Trộn thư và in ấn",
     "title": "Trộn thư (Mail Merge) từ danh sách Excel",
     "summary": "Soạn một mẫu thư rồi tự điền tên, địa chỉ của từng người từ bảng tính.",
-    "keywords": ["mail merge", "trộn thư", "giấy mời hàng loạt", "gửi thư hàng loạt"],
+    "keywords": [
+      "mail merge",
+      "trộn thư",
+      "giấy mời hàng loạt",
+      "gửi thư hàng loạt"
+    ],
     "win": {
-      "steps": ["Chuẩn bị file Excel có dòng đầu là tên cột (ví dụ HoTen, DiaChi).", "Trong Word, vào Mailings > Start Mail Merge > Letters và soạn thư.", "Vào Mailings > Select Recipients > Use an Existing List rồi chọn file Excel và sheet.", "Đặt con trỏ tại chỗ cần điền, bấm Insert Merge Field và chọn cột.", "Bấm Preview Results để kiểm tra từng người.", "Bấm Finish & Merge, chọn Edit Individual Documents hoặc Print Documents."],
-      "menu": ["Mailings", "Start Mail Merge"]
+      "steps": [
+        "Chuẩn bị file Excel có dòng đầu là tên cột (ví dụ HoTen, DiaChi).",
+        "Trong Word, vào Mailings > Start Mail Merge > Letters và soạn thư.",
+        "Vào Mailings > Select Recipients > Use an Existing List rồi chọn file Excel và sheet.",
+        "Đặt con trỏ tại chỗ cần điền, bấm Insert Merge Field và chọn cột.",
+        "Bấm Preview Results để kiểm tra từng người.",
+        "Bấm Finish & Merge, chọn Edit Individual Documents hoặc Print Documents."
+      ],
+      "menu": [
+        "Mailings",
+        "Start Mail Merge"
+      ]
     },
     "mac": {
-      "steps": ["Chuẩn bị file Excel có dòng đầu là tên cột.", "Vào Mailings > Start Mail Merge > Letters và soạn thư.", "Vào Mailings > Select Recipients > Use an Existing List rồi chọn file Excel và sheet.", "Bấm Insert Merge Field để chèn từng cột vào đúng chỗ.", "Bấm Preview Results để kiểm tra.", "Bấm Finish & Merge để tạo tài liệu mới hoặc in."],
-      "menu": ["Mailings", "Start Mail Merge"]
+      "steps": [
+        "Chuẩn bị file Excel có dòng đầu là tên cột.",
+        "Vào Mailings > Start Mail Merge > Letters và soạn thư.",
+        "Vào Mailings > Select Recipients > Use an Existing List rồi chọn file Excel và sheet.",
+        "Bấm Insert Merge Field để chèn từng cột vào đúng chỗ.",
+        "Bấm Preview Results để kiểm tra.",
+        "Bấm Finish & Merge để tạo tài liệu mới hoặc in."
+      ],
+      "menu": [
+        "Mailings",
+        "Start Mail Merge"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có sẵn tính năng trộn thư để tạo thư in hàng loạt.",
       "alternative": "Nếu gửi qua email, dùng Mail merge trong Gmail (chỉ có ở một số gói Google Workspace). Nếu cần in, cài tiện ích mail merge từ Extensions > Add-ons > Get add-ons."
     },
-    "errors": [{ "problem": "Số tiền hoặc ngày tháng hiện sai định dạng", "fix": "Định dạng cột thành Text trong Excel trước khi trộn, hoặc thêm mã định dạng vào merge field (nhấn Alt+F9 trên Windows để xem mã)." }],
-    "sources": ["https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters", "https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet", "https://support.google.com/mail/answer/12921167"]
+    "errors": [
+      {
+        "problem": "Số tiền hoặc ngày tháng hiện sai định dạng",
+        "fix": "Định dạng cột thành Text trong Excel trước khi trộn, hoặc thêm mã định dạng vào merge field (nhấn Alt+F9 trên Windows để xem mã)."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters",
+      "https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet",
+      "https://support.google.com/mail/answer/12921167"
+    ]
   },
   {
     "id": "theo-doi-thay-doi-track-changes",
@@ -165,24 +400,60 @@
     "category": "Cộng tác và rà soát",
     "title": "Bật theo dõi chỉnh sửa (Track Changes / Suggesting)",
     "summary": "Mọi chỗ thêm, xoá được đánh dấu để người khác duyệt trước khi áp dụng.",
-    "keywords": ["track changes", "theo dõi thay đổi", "chế độ đề xuất", "suggesting", "sửa có đánh dấu"],
+    "keywords": [
+      "track changes",
+      "theo dõi thay đổi",
+      "chế độ đề xuất",
+      "suggesting",
+      "sửa có đánh dấu"
+    ],
     "win": {
-      "steps": ["Mở tab Review.", "Bấm Track Changes để bật (nếu được hỏi, chọn For Everyone hoặc Just Mine).", "Chỉnh sửa như bình thường; phần thay đổi sẽ được đánh dấu.", "Bấm Track Changes lần nữa để tắt."],
-      "menu": ["Review", "Track Changes"],
+      "steps": [
+        "Mở tab Review.",
+        "Bấm Track Changes để bật (nếu được hỏi, chọn For Everyone hoặc Just Mine).",
+        "Chỉnh sửa như bình thường; phần thay đổi sẽ được đánh dấu.",
+        "Bấm Track Changes lần nữa để tắt."
+      ],
+      "menu": [
+        "Review",
+        "Track Changes"
+      ],
       "shortcut": "Ctrl+Shift+E"
     },
     "mac": {
-      "steps": ["Mở tab Review.", "Bật Track Changes (nếu được hỏi, chọn Just Mine hoặc For Everyone).", "Chỉnh sửa như bình thường; phần thay đổi sẽ được đánh dấu."],
-      "menu": ["Review", "Track Changes"],
+      "steps": [
+        "Mở tab Review.",
+        "Bật Track Changes (nếu được hỏi, chọn Just Mine hoặc For Everyone).",
+        "Chỉnh sửa như bình thường; phần thay đổi sẽ được đánh dấu."
+      ],
+      "menu": [
+        "Review",
+        "Track Changes"
+      ],
       "shortcut": "Cmd+Shift+E"
     },
     "google": {
-      "steps": ["Ở góc trên bên phải, bấm nút chế độ Editing (biểu tượng cây bút).", "Chọn Suggesting.", "Chỉnh sửa; mỗi thay đổi trở thành một đề xuất.", "Đổi lại Editing khi muốn sửa trực tiếp."],
-      "menu": ["View", "Mode", "Suggesting"],
+      "steps": [
+        "Ở góc trên bên phải, bấm nút chế độ Editing (biểu tượng cây bút).",
+        "Chọn Suggesting.",
+        "Chỉnh sửa; mỗi thay đổi trở thành một đề xuất.",
+        "Đổi lại Editing khi muốn sửa trực tiếp."
+      ],
+      "menu": [
+        "View",
+        "Mode",
+        "Suggesting"
+      ],
       "shortcut": "Ctrl+Alt+Shift+X",
       "note": "Trên Mac là Cmd+Option+Shift+X."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/track-changes-in-word", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/6033474", "https://support.google.com/docs/answer/179738", "https://support.google.com/docs/answer/6239410"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/track-changes-in-word",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/6033474",
+      "https://support.google.com/docs/answer/179738",
+      "https://support.google.com/docs/answer/6239410"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -191,21 +462,60 @@
     "category": "Cộng tác và rà soát",
     "title": "Chấp nhận hoặc từ chối các chỉnh sửa",
     "summary": "Duyệt từng thay đổi hoặc xử lý tất cả một lần để tài liệu sạch dấu.",
-    "keywords": ["accept all changes", "reject changes", "xoá dấu sửa màu đỏ", "duyệt chỉnh sửa"],
+    "keywords": [
+      "accept all changes",
+      "reject changes",
+      "xoá dấu sửa màu đỏ",
+      "duyệt chỉnh sửa"
+    ],
     "win": {
-      "steps": ["Mở tab Review.", "Bấm Next để đến từng thay đổi.", "Bấm Accept để giữ hoặc Reject để bỏ.", "Muốn xử lý hết, bấm mũi tên dưới Accept hoặc Reject và chọn Accept All Changes hoặc Reject All Changes."],
-      "menu": ["Review", "Accept", "Accept All Changes"]
+      "steps": [
+        "Mở tab Review.",
+        "Bấm Next để đến từng thay đổi.",
+        "Bấm Accept để giữ hoặc Reject để bỏ.",
+        "Muốn xử lý hết, bấm mũi tên dưới Accept hoặc Reject và chọn Accept All Changes hoặc Reject All Changes."
+      ],
+      "menu": [
+        "Review",
+        "Accept",
+        "Accept All Changes"
+      ]
     },
     "mac": {
-      "steps": ["Mở tab Review.", "Chọn một thay đổi trong văn bản.", "Bấm Accept để giữ hoặc Reject để bỏ.", "Muốn xử lý hết, mở mũi tên cạnh Accept hoặc Reject và chọn Accept All Changes hoặc Reject All Changes."],
-      "menu": ["Review", "Accept", "Accept All Changes"]
+      "steps": [
+        "Mở tab Review.",
+        "Chọn một thay đổi trong văn bản.",
+        "Bấm Accept để giữ hoặc Reject để bỏ.",
+        "Muốn xử lý hết, mở mũi tên cạnh Accept hoặc Reject và chọn Accept All Changes hoặc Reject All Changes."
+      ],
+      "menu": [
+        "Review",
+        "Accept",
+        "Accept All Changes"
+      ]
     },
     "google": {
-      "steps": ["Bấm vào một đề xuất rồi chọn dấu tích để chấp nhận hoặc dấu X để từ chối.", "Muốn xử lý hết, vào Tools > Review suggested edits.", "Bấm Accept all hoặc Reject all."],
-      "menu": ["Tools", "Review suggested edits"]
+      "steps": [
+        "Bấm vào một đề xuất rồi chọn dấu tích để chấp nhận hoặc dấu X để từ chối.",
+        "Muốn xử lý hết, vào Tools > Review suggested edits.",
+        "Bấm Accept all hoặc Reject all."
+      ],
+      "menu": [
+        "Tools",
+        "Review suggested edits"
+      ]
     },
-    "errors": [{ "problem": "Tắt hiển thị dấu sửa nhưng người nhận vẫn thấy", "fix": "Chọn No Markup chỉ ẩn dấu; phải Accept hoặc Reject hết thì thay đổi mới được xử lý thật." }],
-    "sources": ["https://support.microsoft.com/en-us/word/accept-or-reject-tracked-changes-in-word", "https://support.microsoft.com/en-us/word/training/track-changes-in-word", "https://support.google.com/docs/answer/6033474"],
+    "errors": [
+      {
+        "problem": "Tắt hiển thị dấu sửa nhưng người nhận vẫn thấy",
+        "fix": "Chọn No Markup chỉ ẩn dấu; phải Accept hoặc Reject hết thì thay đổi mới được xử lý thật."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/accept-or-reject-tracked-changes-in-word",
+      "https://support.microsoft.com/en-us/word/training/track-changes-in-word",
+      "https://support.google.com/docs/answer/6033474"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -214,25 +524,61 @@
     "category": "Cộng tác và rà soát",
     "title": "Thêm, trả lời và giải quyết nhận xét (Comment)",
     "summary": "Ghi chú bên lề để trao đổi mà không sửa vào nội dung.",
-    "keywords": ["comment", "nhận xét", "ghi chú bên lề", "resolve comment"],
+    "keywords": [
+      "comment",
+      "nhận xét",
+      "ghi chú bên lề",
+      "resolve comment"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn cần nhận xét.", "Vào Review > New Comment.", "Gõ nội dung rồi nhấn Ctrl+Enter để đăng.", "Bấm vào ô trả lời để Reply; khi xong, mở dấu ba chấm (…) trên nhận xét và chọn Resolve thread."],
-      "menu": ["Review", "New Comment"],
+      "steps": [
+        "Bôi đen đoạn cần nhận xét.",
+        "Vào Review > New Comment.",
+        "Gõ nội dung rồi nhấn Ctrl+Enter để đăng.",
+        "Bấm vào ô trả lời để Reply; khi xong, mở dấu ba chấm (…) trên nhận xét và chọn Resolve thread."
+      ],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
       "shortcut": "Ctrl+Alt+M"
     },
     "mac": {
-      "steps": ["Bôi đen đoạn cần nhận xét.", "Vào Review > New Comment.", "Gõ nội dung rồi nhấn Cmd+Return để đăng.", "Bấm vào ô trả lời để Reply; khi xong, mở dấu ba chấm (…) trên nhận xét và chọn Resolve thread."],
-      "menu": ["Review", "New Comment"],
+      "steps": [
+        "Bôi đen đoạn cần nhận xét.",
+        "Vào Review > New Comment.",
+        "Gõ nội dung rồi nhấn Cmd+Return để đăng.",
+        "Bấm vào ô trả lời để Reply; khi xong, mở dấu ba chấm (…) trên nhận xét và chọn Resolve thread."
+      ],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
       "shortcut": "Cmd+Option+A",
       "note": "Một số bản Word cho Mac dùng phím Cmd+Option+M."
     },
     "google": {
-      "steps": ["Bôi đen đoạn cần nhận xét.", "Bấm biểu tượng Add comment hoặc vào Insert > Comment.", "Gõ nội dung; muốn giao việc thì gõ @ kèm email và đánh dấu ô Assign to.", "Bấm Comment để đăng.", "Bấm Reply để trả lời, hoặc Resolve để đóng."],
-      "menu": ["Insert", "Comment"],
+      "steps": [
+        "Bôi đen đoạn cần nhận xét.",
+        "Bấm biểu tượng Add comment hoặc vào Insert > Comment.",
+        "Gõ nội dung; muốn giao việc thì gõ @ kèm email và đánh dấu ô Assign to.",
+        "Bấm Comment để đăng.",
+        "Bấm Reply để trả lời, hoặc Resolve để đóng."
+      ],
+      "menu": [
+        "Insert",
+        "Comment"
+      ],
       "shortcut": "Ctrl+Alt+M",
       "note": "Trên Mac là Cmd+Option+M."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/modern-comments-in-word", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/65129", "https://support.google.com/docs/answer/179738", "https://support.google.com/docs/answer/6239410"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/modern-comments-in-word",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/65129",
+      "https://support.google.com/docs/answer/179738",
+      "https://support.google.com/docs/answer/6239410"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -241,20 +587,54 @@
     "category": "Cộng tác và rà soát",
     "title": "So sánh hai bản tài liệu để tìm chỗ khác nhau",
     "summary": "Tạo một bản so sánh đánh dấu những gì đã thêm, xoá giữa bản cũ và bản mới.",
-    "keywords": ["compare documents", "so sánh văn bản", "so sánh 2 file word", "tìm điểm khác nhau"],
+    "keywords": [
+      "compare documents",
+      "so sánh văn bản",
+      "so sánh 2 file word",
+      "tìm điểm khác nhau"
+    ],
     "win": {
-      "steps": ["Vào Review > Compare > Compare Documents.", "Chọn bản gốc ở mục Original document.", "Chọn bản đã sửa ở mục Revised document.", "Bấm OK; Word tạo tài liệu mới hiện các điểm khác nhau."],
-      "menu": ["Review", "Compare", "Compare Documents"]
+      "steps": [
+        "Vào Review > Compare > Compare Documents.",
+        "Chọn bản gốc ở mục Original document.",
+        "Chọn bản đã sửa ở mục Revised document.",
+        "Bấm OK; Word tạo tài liệu mới hiện các điểm khác nhau."
+      ],
+      "menu": [
+        "Review",
+        "Compare",
+        "Compare Documents"
+      ]
     },
     "mac": {
-      "steps": ["Vào Review > Compare > Compare Documents.", "Chọn Original document và Revised document.", "Bấm OK và xem các dấu thay đổi trong tài liệu kết quả."],
-      "menu": ["Review", "Compare", "Compare Documents"]
+      "steps": [
+        "Vào Review > Compare > Compare Documents.",
+        "Chọn Original document và Revised document.",
+        "Bấm OK và xem các dấu thay đổi trong tài liệu kết quả."
+      ],
+      "menu": [
+        "Review",
+        "Compare",
+        "Compare Documents"
+      ]
     },
     "google": {
-      "steps": ["Mở bản gốc.", "Vào Tools > Compare documents.", "Chọn tài liệu thứ hai trên Drive (Google Tài liệu hoặc file .docx).", "Đặt tên người sửa ở mục Attribute differences to rồi bấm Compare.", "Mở tài liệu mới được tạo; khác biệt hiện dưới dạng đề xuất chỉnh sửa."],
-      "menu": ["Tools", "Compare documents"]
+      "steps": [
+        "Mở bản gốc.",
+        "Vào Tools > Compare documents.",
+        "Chọn tài liệu thứ hai trên Drive (Google Tài liệu hoặc file .docx).",
+        "Đặt tên người sửa ở mục Attribute differences to rồi bấm Compare.",
+        "Mở tài liệu mới được tạo; khác biệt hiện dưới dạng đề xuất chỉnh sửa."
+      ],
+      "menu": [
+        "Tools",
+        "Compare documents"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/compare-and-merge-two-versions-of-a-document", "https://support.google.com/docs/answer/18512262"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/compare-and-merge-two-versions-of-a-document",
+      "https://support.google.com/docs/answer/18512262"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -263,25 +643,63 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Chèn chú thích cuối trang (Footnote)",
     "summary": "Đánh số tự động và ghi chú thích ở chân trang có chứa số đó.",
-    "keywords": ["footnote", "chú thích chân trang", "cước chú", "ghi chú cuối trang"],
+    "keywords": [
+      "footnote",
+      "chú thích chân trang",
+      "cước chú",
+      "ghi chú cuối trang"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ ngay sau từ cần chú thích.", "Vào References > Insert Footnote.", "Gõ nội dung chú thích ở cuối trang."],
-      "menu": ["References", "Insert Footnote"],
+      "steps": [
+        "Đặt con trỏ ngay sau từ cần chú thích.",
+        "Vào References > Insert Footnote.",
+        "Gõ nội dung chú thích ở cuối trang."
+      ],
+      "menu": [
+        "References",
+        "Insert Footnote"
+      ],
       "shortcut": "Ctrl+Alt+F"
     },
     "mac": {
-      "steps": ["Đặt con trỏ ngay sau từ cần chú thích.", "Vào References > Insert Footnote.", "Gõ nội dung chú thích ở cuối trang."],
-      "menu": ["References", "Insert Footnote"],
+      "steps": [
+        "Đặt con trỏ ngay sau từ cần chú thích.",
+        "Vào References > Insert Footnote.",
+        "Gõ nội dung chú thích ở cuối trang."
+      ],
+      "menu": [
+        "References",
+        "Insert Footnote"
+      ],
       "shortcut": "Cmd+Option+F"
     },
     "google": {
-      "steps": ["Đặt con trỏ ngay sau từ cần chú thích.", "Vào Insert > Page elements > Footnote.", "Gõ nội dung chú thích ở cuối trang."],
-      "menu": ["Insert", "Page elements", "Footnote"],
+      "steps": [
+        "Đặt con trỏ ngay sau từ cần chú thích.",
+        "Vào Insert > Page elements > Footnote.",
+        "Gõ nội dung chú thích ở cuối trang."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Footnote"
+      ],
       "shortcut": "Ctrl+Alt+F",
       "note": "Trên Mac là Cmd+Option+F."
     },
-    "errors": [{ "problem": "Xoá nội dung chú thích mà số vẫn còn", "fix": "Xoá con số chú thích nằm trong phần thân văn bản." }],
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-footnotes-and-endnotes-in-word", "https://support.microsoft.com/en-us/word/add-footnotes-and-endnotes-in-word-for-mac", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/86629", "https://support.google.com/docs/answer/179738"],
+    "errors": [
+      {
+        "problem": "Xoá nội dung chú thích mà số vẫn còn",
+        "fix": "Xoá con số chú thích nằm trong phần thân văn bản."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-footnotes-and-endnotes-in-word",
+      "https://support.microsoft.com/en-us/word/add-footnotes-and-endnotes-in-word-for-mac",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/86629",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -290,22 +708,46 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Chèn chú thích cuối tài liệu (Endnote)",
     "summary": "Gom toàn bộ chú thích xuống cuối tài liệu thay vì cuối từng trang.",
-    "keywords": ["endnote", "chú thích cuối bài", "chú thích cuối văn bản", "insert endnote"],
+    "keywords": [
+      "endnote",
+      "chú thích cuối bài",
+      "chú thích cuối văn bản",
+      "insert endnote"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ ngay sau từ cần chú thích.", "Vào References > Insert Endnote.", "Gõ nội dung ở phần cuối tài liệu."],
-      "menu": ["References", "Insert Endnote"],
+      "steps": [
+        "Đặt con trỏ ngay sau từ cần chú thích.",
+        "Vào References > Insert Endnote.",
+        "Gõ nội dung ở phần cuối tài liệu."
+      ],
+      "menu": [
+        "References",
+        "Insert Endnote"
+      ],
       "shortcut": "Ctrl+Alt+D"
     },
     "mac": {
-      "steps": ["Đặt con trỏ ngay sau từ cần chú thích.", "Vào References > Insert Endnote.", "Gõ nội dung ở phần cuối tài liệu."],
-      "menu": ["References", "Insert Endnote"],
+      "steps": [
+        "Đặt con trỏ ngay sau từ cần chú thích.",
+        "Vào References > Insert Endnote.",
+        "Gõ nội dung ở phần cuối tài liệu."
+      ],
+      "menu": [
+        "References",
+        "Insert Endnote"
+      ],
       "shortcut": "Cmd+Option+E"
     },
     "google": {
       "unsupported": "Google Tài liệu chỉ có Footnote, không có Endnote.",
       "alternative": "Tự đánh số dạng chỉ số trên trong bài và lập danh sách chú thích ở cuối tài liệu; hoặc ở chế độ Pageless, các footnote sẽ được gom xuống cuối tài liệu."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-footnotes-and-endnotes-in-word", "https://support.microsoft.com/en-us/word/add-footnotes-and-endnotes-in-word-for-mac", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/86629"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-footnotes-and-endnotes-in-word",
+      "https://support.microsoft.com/en-us/word/add-footnotes-and-endnotes-in-word-for-mac",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/86629"
+    ]
   },
   {
     "id": "danh-so-caption-cho-hinh-va-bang",
@@ -313,21 +755,58 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Đặt chú thích tự đánh số cho hình và bảng (Caption)",
     "summary": "Thêm dòng như \"Figure 1\", \"Table 2\" và để phần mềm tự đánh số.",
-    "keywords": ["caption", "đánh số hình", "đánh số bảng", "chú thích hình ảnh", "insert caption"],
+    "keywords": [
+      "caption",
+      "đánh số hình",
+      "đánh số bảng",
+      "chú thích hình ảnh",
+      "insert caption"
+    ],
     "win": {
-      "steps": ["Bấm chọn hình hoặc bảng.", "Vào References > Insert Caption.", "Chọn Label (Figure, Table) hoặc bấm New Label để tạo nhãn như \"Hình\".", "Gõ phần mô tả và bấm OK.", "Sau khi di chuyển hình, nhấn Ctrl+A rồi F9 để đánh số lại."],
-      "menu": ["References", "Insert Caption"]
+      "steps": [
+        "Bấm chọn hình hoặc bảng.",
+        "Vào References > Insert Caption.",
+        "Chọn Label (Figure, Table) hoặc bấm New Label để tạo nhãn như \"Hình\".",
+        "Gõ phần mô tả và bấm OK.",
+        "Sau khi di chuyển hình, nhấn Ctrl+A rồi F9 để đánh số lại."
+      ],
+      "menu": [
+        "References",
+        "Insert Caption"
+      ]
     },
     "mac": {
-      "steps": ["Bấm chọn hình hoặc bảng.", "Vào References > Insert Caption.", "Chọn Label hoặc bấm New Label.", "Gõ mô tả và bấm OK.", "Để đánh số lại, chọn toàn bộ bằng Cmd+A rồi nhấn F9 (có thể cần Fn)."],
-      "menu": ["References", "Insert Caption"]
+      "steps": [
+        "Bấm chọn hình hoặc bảng.",
+        "Vào References > Insert Caption.",
+        "Chọn Label hoặc bấm New Label.",
+        "Gõ mô tả và bấm OK.",
+        "Để đánh số lại, chọn toàn bộ bằng Cmd+A rồi nhấn F9 (có thể cần Fn)."
+      ],
+      "menu": [
+        "References",
+        "Insert Caption"
+      ]
     },
     "google": {
-      "steps": ["Chọn hình, bảng, biểu đồ hoặc công thức.", "Vào Insert > Page elements > Inline caption.", "Trong bảng bên phải, gõ chú thích, chọn loại nhãn và kiểu đánh số.", "Đánh dấu Include label in the caption nếu muốn hiện nhãn.", "Bấm Insert."],
-      "menu": ["Insert", "Page elements", "Inline caption"],
+      "steps": [
+        "Chọn hình, bảng, biểu đồ hoặc công thức.",
+        "Vào Insert > Page elements > Inline caption.",
+        "Trong bảng bên phải, gõ chú thích, chọn loại nhãn và kiểu đánh số.",
+        "Đánh dấu Include label in the caption nếu muốn hiện nhãn.",
+        "Bấm Insert."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Inline caption"
+      ],
       "note": "Đây là tính năng mới; nếu chưa thấy trong menu thì tài khoản của bạn chưa được cập nhật."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/add-format-or-delete-captions-in-word", "https://support.google.com/docs/answer/18882431"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/add-format-or-delete-captions-in-word",
+      "https://support.google.com/docs/answer/18882431"
+    ]
   },
   {
     "id": "tao-danh-muc-hinh-anh-bang-bieu",
@@ -335,22 +814,63 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Tạo danh mục hình ảnh và bảng biểu tự động",
     "summary": "Liệt kê mọi caption kèm số trang, giống mục lục dành cho hình và bảng.",
-    "keywords": ["danh mục hình", "danh mục bảng", "table of figures", "mục lục hình ảnh"],
+    "keywords": [
+      "danh mục hình",
+      "danh mục bảng",
+      "table of figures",
+      "mục lục hình ảnh"
+    ],
     "win": {
-      "steps": ["Đặt caption cho các hình và bảng trước.", "Đặt con trỏ tại chỗ cần danh mục.", "Vào References > Insert Table of Figures.", "Chọn loại nhãn trong Caption label rồi bấm OK.", "Khi nội dung đổi, chọn danh mục, bấm Update Table và chọn Update entire table."],
-      "menu": ["References", "Insert Table of Figures"]
+      "steps": [
+        "Đặt caption cho các hình và bảng trước.",
+        "Đặt con trỏ tại chỗ cần danh mục.",
+        "Vào References > Insert Table of Figures.",
+        "Chọn loại nhãn trong Caption label rồi bấm OK.",
+        "Khi nội dung đổi, chọn danh mục, bấm Update Table và chọn Update entire table."
+      ],
+      "menu": [
+        "References",
+        "Insert Table of Figures"
+      ]
     },
     "mac": {
-      "steps": ["Đặt caption cho các hình và bảng trước.", "Đặt con trỏ tại chỗ cần danh mục.", "Vào References > Insert Table of Figures.", "Chọn loại nhãn rồi bấm OK.", "Để cập nhật, chọn danh mục rồi nhấn F9 (có thể cần Fn)."],
-      "menu": ["References", "Insert Table of Figures"]
+      "steps": [
+        "Đặt caption cho các hình và bảng trước.",
+        "Đặt con trỏ tại chỗ cần danh mục.",
+        "Vào References > Insert Table of Figures.",
+        "Chọn loại nhãn rồi bấm OK.",
+        "Để cập nhật, chọn danh mục rồi nhấn F9 (có thể cần Fn)."
+      ],
+      "menu": [
+        "References",
+        "Insert Table of Figures"
+      ]
     },
     "google": {
-      "steps": ["Thêm Inline caption cho các hình và bảng trước.", "Đặt con trỏ tại chỗ cần danh mục.", "Vào Insert > Page elements > Table of captions.", "Chọn loại nhãn rồi bấm Insert.", "Để cập nhật, chọn danh mục và bấm Update table of captions."],
-      "menu": ["Insert", "Page elements", "Table of captions"],
+      "steps": [
+        "Thêm Inline caption cho các hình và bảng trước.",
+        "Đặt con trỏ tại chỗ cần danh mục.",
+        "Vào Insert > Page elements > Table of captions.",
+        "Chọn loại nhãn rồi bấm Insert.",
+        "Để cập nhật, chọn danh mục và bấm Update table of captions."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Table of captions"
+      ],
       "note": "Chế độ Pageless ẩn số trang trong danh mục."
     },
-    "errors": [{ "problem": "Word báo No table of figures entries found", "fix": "Các chú thích được gõ tay; hãy chèn lại bằng Insert Caption." }],
-    "sources": ["https://support.microsoft.com/en-us/word/insert-a-table-of-figures", "https://support.google.com/docs/answer/18882431"]
+    "errors": [
+      {
+        "problem": "Word báo No table of figures entries found",
+        "fix": "Các chú thích được gõ tay; hãy chèn lại bằng Insert Caption."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/insert-a-table-of-figures",
+      "https://support.google.com/docs/answer/18882431"
+    ]
   },
   {
     "id": "tham-chieu-cheo-cross-reference",
@@ -358,22 +878,65 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Chèn tham chiếu chéo đến hình, bảng, tiêu đề",
     "summary": "Câu như \"xem Hình 3\" tự cập nhật khi số thứ tự thay đổi.",
-    "keywords": ["cross reference", "tham chiếu chéo", "xem hình", "dẫn chiếu mục"],
+    "keywords": [
+      "cross reference",
+      "tham chiếu chéo",
+      "xem hình",
+      "dẫn chiếu mục"
+    ],
     "win": {
-      "steps": ["Đảm bảo đích đã có caption hoặc dùng kiểu Heading.", "Đặt con trỏ tại chỗ cần dẫn chiếu.", "Vào Insert > Cross-reference.", "Chọn Reference type, nội dung cần chèn và mục cụ thể.", "Bấm Insert.", "Để cập nhật, nhấn Ctrl+A rồi F9."],
-      "menu": ["Insert", "Cross-reference"]
+      "steps": [
+        "Đảm bảo đích đã có caption hoặc dùng kiểu Heading.",
+        "Đặt con trỏ tại chỗ cần dẫn chiếu.",
+        "Vào Insert > Cross-reference.",
+        "Chọn Reference type, nội dung cần chèn và mục cụ thể.",
+        "Bấm Insert.",
+        "Để cập nhật, nhấn Ctrl+A rồi F9."
+      ],
+      "menu": [
+        "Insert",
+        "Cross-reference"
+      ]
     },
     "mac": {
-      "steps": ["Đảm bảo đích đã có caption hoặc dùng kiểu Heading.", "Đặt con trỏ tại chỗ cần dẫn chiếu.", "Vào Insert > Cross-reference.", "Chọn loại tham chiếu và mục cụ thể rồi bấm Insert.", "Để cập nhật, nhấn Cmd+A rồi F9 (có thể cần Fn)."],
-      "menu": ["Insert", "Cross-reference"]
+      "steps": [
+        "Đảm bảo đích đã có caption hoặc dùng kiểu Heading.",
+        "Đặt con trỏ tại chỗ cần dẫn chiếu.",
+        "Vào Insert > Cross-reference.",
+        "Chọn loại tham chiếu và mục cụ thể rồi bấm Insert.",
+        "Để cập nhật, nhấn Cmd+A rồi F9 (có thể cần Fn)."
+      ],
+      "menu": [
+        "Insert",
+        "Cross-reference"
+      ]
     },
     "google": {
-      "steps": ["Thêm ít nhất một Inline caption cho đối tượng cần dẫn chiếu.", "Đặt con trỏ tại chỗ cần dẫn chiếu.", "Vào Insert > Page elements > Cross reference > Insert cross reference.", "Chọn loại, chọn caption và kiểu hiển thị.", "Bấm Insert."],
-      "menu": ["Insert", "Page elements", "Cross reference", "Insert cross reference"],
+      "steps": [
+        "Thêm ít nhất một Inline caption cho đối tượng cần dẫn chiếu.",
+        "Đặt con trỏ tại chỗ cần dẫn chiếu.",
+        "Vào Insert > Page elements > Cross reference > Insert cross reference.",
+        "Chọn loại, chọn caption và kiểu hiển thị.",
+        "Bấm Insert."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Cross reference",
+        "Insert cross reference"
+      ],
       "note": "Cập nhật bằng Refresh all. Để dẫn đến tiêu đề, dùng Insert > Link và chọn Heading."
     },
-    "errors": [{ "problem": "Error! Reference source not found", "fix": "Đích đã bị xoá; chèn lại tham chiếu chéo đến mục còn tồn tại." }],
-    "sources": ["https://support.microsoft.com/en-us/word/create-a-cross-reference", "https://support.google.com/docs/answer/18882431"]
+    "errors": [
+      {
+        "problem": "Error! Reference source not found",
+        "fix": "Đích đã bị xoá; chèn lại tham chiếu chéo đến mục còn tồn tại."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-a-cross-reference",
+      "https://support.google.com/docs/answer/18882431"
+    ]
   },
   {
     "id": "chen-trich-dan-va-danh-muc-tai-lieu-tham-khao",
@@ -381,20 +944,55 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Chèn trích dẫn và danh mục tài liệu tham khảo",
     "summary": "Quản lý nguồn, chèn trích dẫn kiểu APA hoặc MLA và tạo danh sách tự động.",
-    "keywords": ["citation", "bibliography", "trích dẫn", "tài liệu tham khảo", "apa mla"],
+    "keywords": [
+      "citation",
+      "bibliography",
+      "trích dẫn",
+      "tài liệu tham khảo",
+      "apa mla"
+    ],
     "win": {
-      "steps": ["Vào References, chọn kiểu trong ô Style (APA, MLA...).", "Đặt con trỏ cuối câu, bấm Insert Citation > Add New Source.", "Điền thông tin nguồn rồi bấm OK.", "Đặt con trỏ cuối tài liệu, bấm References > Bibliography và chọn một mẫu."],
-      "menu": ["References", "Insert Citation"]
+      "steps": [
+        "Vào References, chọn kiểu trong ô Style (APA, MLA...).",
+        "Đặt con trỏ cuối câu, bấm Insert Citation > Add New Source.",
+        "Điền thông tin nguồn rồi bấm OK.",
+        "Đặt con trỏ cuối tài liệu, bấm References > Bibliography và chọn một mẫu."
+      ],
+      "menu": [
+        "References",
+        "Insert Citation"
+      ]
     },
     "mac": {
-      "steps": ["Mở tab References và chọn kiểu trích dẫn.", "Đặt con trỏ cuối câu, bấm Insert Citation để thêm nguồn mới.", "Điền thông tin nguồn và xác nhận.", "Đặt con trỏ cuối tài liệu, bấm Bibliography và chọn một mẫu."],
-      "menu": ["References", "Insert Citation"]
+      "steps": [
+        "Mở tab References và chọn kiểu trích dẫn.",
+        "Đặt con trỏ cuối câu, bấm Insert Citation để thêm nguồn mới.",
+        "Điền thông tin nguồn và xác nhận.",
+        "Đặt con trỏ cuối tài liệu, bấm Bibliography và chọn một mẫu."
+      ],
+      "menu": [
+        "References",
+        "Insert Citation"
+      ]
     },
     "google": {
-      "steps": ["Vào Tools > Citations.", "Chọn kiểu MLA, APA hoặc Chicago.", "Bấm Add citation source, chọn loại nguồn và điền thông tin.", "Đặt con trỏ, rê vào nguồn trong thanh bên và bấm Cite.", "Đặt con trỏ cuối tài liệu và bấm Insert bibliography."],
-      "menu": ["Tools", "Citations"]
+      "steps": [
+        "Vào Tools > Citations.",
+        "Chọn kiểu MLA, APA hoặc Chicago.",
+        "Bấm Add citation source, chọn loại nguồn và điền thông tin.",
+        "Đặt con trỏ, rê vào nguồn trong thanh bên và bấm Cite.",
+        "Đặt con trỏ cuối tài liệu và bấm Insert bibliography."
+      ],
+      "menu": [
+        "Tools",
+        "Citations"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/add-citations-in-a-word-document", "https://support.microsoft.com/en-us/word/add-or-change-sources-citations-and-bibliographies", "https://support.google.com/docs/answer/10090962"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/add-citations-in-a-word-document",
+      "https://support.microsoft.com/en-us/word/add-or-change-sources-citations-and-bibliographies",
+      "https://support.google.com/docs/answer/10090962"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -403,25 +1001,60 @@
     "category": "Tài liệu dài và học thuật",
     "title": "Tạo bookmark và liên kết nhảy đến vị trí trong tài liệu",
     "summary": "Đánh dấu một vị trí rồi tạo liên kết để bấm vào là đến đúng chỗ đó.",
-    "keywords": ["bookmark", "liên kết nội bộ", "hyperlink", "chèn link", "đánh dấu vị trí"],
+    "keywords": [
+      "bookmark",
+      "liên kết nội bộ",
+      "hyperlink",
+      "chèn link",
+      "đánh dấu vị trí"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ ở vị trí cần đánh dấu.", "Vào Insert > Bookmark, đặt tên không có khoảng trắng rồi bấm Add.", "Bôi đen chữ dùng làm liên kết và nhấn Ctrl+K.", "Chọn Place in This Document, chọn bookmark rồi bấm OK.", "Giữ Ctrl và bấm vào liên kết để đi đến."],
-      "menu": ["Insert", "Bookmark"],
+      "steps": [
+        "Đặt con trỏ ở vị trí cần đánh dấu.",
+        "Vào Insert > Bookmark, đặt tên không có khoảng trắng rồi bấm Add.",
+        "Bôi đen chữ dùng làm liên kết và nhấn Ctrl+K.",
+        "Chọn Place in This Document, chọn bookmark rồi bấm OK.",
+        "Giữ Ctrl và bấm vào liên kết để đi đến."
+      ],
+      "menu": [
+        "Insert",
+        "Bookmark"
+      ],
       "shortcut": "Ctrl+K",
       "note": "Ctrl+K cũng dùng để chèn link đến trang web."
     },
     "mac": {
-      "steps": ["Đặt con trỏ ở vị trí cần đánh dấu.", "Vào Insert > Bookmark, đặt tên không có khoảng trắng rồi bấm Add.", "Bôi đen chữ dùng làm liên kết và nhấn Cmd+K.", "Chọn This Document, chọn bookmark rồi bấm OK."],
-      "menu": ["Insert", "Bookmark"],
+      "steps": [
+        "Đặt con trỏ ở vị trí cần đánh dấu.",
+        "Vào Insert > Bookmark, đặt tên không có khoảng trắng rồi bấm Add.",
+        "Bôi đen chữ dùng làm liên kết và nhấn Cmd+K.",
+        "Chọn This Document, chọn bookmark rồi bấm OK."
+      ],
+      "menu": [
+        "Insert",
+        "Bookmark"
+      ],
       "shortcut": "Cmd+K"
     },
     "google": {
-      "steps": ["Đặt con trỏ ở vị trí cần đánh dấu.", "Vào Insert > Bookmark.", "Bôi đen chữ dùng làm liên kết rồi vào Insert > Link.", "Chọn bookmark trong danh sách và bấm Apply."],
-      "menu": ["Insert", "Bookmark"],
+      "steps": [
+        "Đặt con trỏ ở vị trí cần đánh dấu.",
+        "Vào Insert > Bookmark.",
+        "Bôi đen chữ dùng làm liên kết rồi vào Insert > Link.",
+        "Chọn bookmark trong danh sách và bấm Apply."
+      ],
+      "menu": [
+        "Insert",
+        "Bookmark"
+      ],
       "shortcut": "Ctrl+K",
       "note": "Ctrl+K (Mac: Cmd+K) dùng để chèn liên kết."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/add-hyperlinks-to-a-location-within-the-same-document", "https://support.microsoft.com/en-us/word/create-or-edit-a-hyperlink-in-office-for-mac", "https://support.google.com/docs/answer/45893"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/add-hyperlinks-to-a-location-within-the-same-document",
+      "https://support.microsoft.com/en-us/word/create-or-edit-a-hyperlink-in-office-for-mac",
+      "https://support.google.com/docs/answer/45893"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -430,22 +1063,58 @@
     "category": "Ký hiệu và công thức",
     "title": "Gõ công thức toán (Equation)",
     "summary": "Viết phân số, căn, số mũ, ký hiệu Hy Lạp đúng dạng toán học.",
-    "keywords": ["equation", "công thức toán", "gõ phân số", "căn bậc hai", "latex"],
+    "keywords": [
+      "equation",
+      "công thức toán",
+      "gõ phân số",
+      "căn bậc hai",
+      "latex"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ, nhấn Alt+= hoặc vào Insert > Equation.", "Chọn cấu trúc (Fraction, Radical, Script...) trên tab Equation.", "Hoặc gõ mã như \\alpha, \\sqrt rồi nhấn phím cách.", "Bấm ra ngoài khung để kết thúc."],
-      "menu": ["Insert", "Equation"],
+      "steps": [
+        "Đặt con trỏ, nhấn Alt+= hoặc vào Insert > Equation.",
+        "Chọn cấu trúc (Fraction, Radical, Script...) trên tab Equation.",
+        "Hoặc gõ mã như \\alpha, \\sqrt rồi nhấn phím cách.",
+        "Bấm ra ngoài khung để kết thúc."
+      ],
+      "menu": [
+        "Insert",
+        "Equation"
+      ],
       "shortcut": "Alt+="
     },
     "mac": {
-      "steps": ["Đặt con trỏ, nhấn Ctrl+= hoặc vào Insert > Equation.", "Chọn cấu trúc trên tab Equation.", "Gõ số và ký hiệu vào khung.", "Bấm ra ngoài khung để kết thúc."],
-      "menu": ["Insert", "Equation"],
+      "steps": [
+        "Đặt con trỏ, nhấn Ctrl+= hoặc vào Insert > Equation.",
+        "Chọn cấu trúc trên tab Equation.",
+        "Gõ số và ký hiệu vào khung.",
+        "Bấm ra ngoài khung để kết thúc."
+      ],
+      "menu": [
+        "Insert",
+        "Equation"
+      ],
       "shortcut": "Ctrl+="
     },
     "google": {
-      "steps": ["Vào Insert > Symbols > Equation.", "Chọn ký hiệu trên thanh công cụ công thức.", "Hoặc gõ \\ kèm tên ký hiệu (ví dụ \\alpha) rồi nhấn phím cách.", "Gõ \\ rồi Shift+6 để tạo số mũ, \\ rồi Shift+- để tạo chỉ số dưới.", "Bấm New equation để thêm công thức khác."],
-      "menu": ["Insert", "Symbols", "Equation"]
+      "steps": [
+        "Vào Insert > Symbols > Equation.",
+        "Chọn ký hiệu trên thanh công cụ công thức.",
+        "Hoặc gõ \\ kèm tên ký hiệu (ví dụ \\alpha) rồi nhấn phím cách.",
+        "Gõ \\ rồi Shift+6 để tạo số mũ, \\ rồi Shift+- để tạo chỉ số dưới.",
+        "Bấm New equation để thêm công thức khác."
+      ],
+      "menu": [
+        "Insert",
+        "Symbols",
+        "Equation"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/write-an-equation-or-formula", "https://support.microsoft.com/en-us/accessibility/office-accessibility/use-keyboard-to-work-with-equations", "https://support.google.com/docs/answer/160749"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/write-an-equation-or-formula",
+      "https://support.microsoft.com/en-us/accessibility/office-accessibility/use-keyboard-to-work-with-equations",
+      "https://support.google.com/docs/answer/160749"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -454,20 +1123,54 @@
     "category": "Ký hiệu và công thức",
     "title": "Chèn ký hiệu và ký tự đặc biệt",
     "summary": "Thêm dấu độ, mũi tên, dấu tích, ký hiệu tiền tệ không có trên bàn phím.",
-    "keywords": ["symbol", "ký tự đặc biệt", "special characters", "dấu độ", "mũi tên"],
+    "keywords": [
+      "symbol",
+      "ký tự đặc biệt",
+      "special characters",
+      "dấu độ",
+      "mũi tên"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ ở chỗ cần chèn.", "Vào Insert > Symbol > More Symbols.", "Chọn Font và Subset, bấm vào ký tự cần dùng.", "Bấm Insert rồi Close."],
-      "menu": ["Insert", "Symbol", "More Symbols"]
+      "steps": [
+        "Đặt con trỏ ở chỗ cần chèn.",
+        "Vào Insert > Symbol > More Symbols.",
+        "Chọn Font và Subset, bấm vào ký tự cần dùng.",
+        "Bấm Insert rồi Close."
+      ],
+      "menu": [
+        "Insert",
+        "Symbol",
+        "More Symbols"
+      ]
     },
     "mac": {
-      "steps": ["Đặt con trỏ ở chỗ cần chèn.", "Mở menu Insert và chọn Advanced Symbol (một số bản: Symbol > More Symbols).", "Ở tab Symbols, bấm vào ký tự cần dùng."],
-      "menu": ["Insert", "Advanced Symbol"]
+      "steps": [
+        "Đặt con trỏ ở chỗ cần chèn.",
+        "Mở menu Insert và chọn Advanced Symbol (một số bản: Symbol > More Symbols).",
+        "Ở tab Symbols, bấm vào ký tự cần dùng."
+      ],
+      "menu": [
+        "Insert",
+        "Advanced Symbol"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Symbols > Special characters.", "Gõ tên ký tự vào ô tìm kiếm (ví dụ degree, arrow) hoặc vẽ ký tự vào ô bên phải.", "Bấm vào ký tự để chèn."],
-      "menu": ["Insert", "Symbols", "Special characters"]
+      "steps": [
+        "Vào Insert > Symbols > Special characters.",
+        "Gõ tên ký tự vào ô tìm kiếm (ví dụ degree, arrow) hoặc vẽ ký tự vào ô bên phải.",
+        "Bấm vào ký tự để chèn."
+      ],
+      "menu": [
+        "Insert",
+        "Symbols",
+        "Special characters"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/insert-a-symbol-in-word", "https://support.microsoft.com/en-us/word/insert-a-symbol-1", "https://support.google.com/docs/answer/3371015"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/insert-a-symbol-in-word",
+      "https://support.microsoft.com/en-us/word/insert-a-symbol-1",
+      "https://support.google.com/docs/answer/3371015"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -476,22 +1179,53 @@
     "category": "Công cụ",
     "title": "Đếm số từ, số ký tự",
     "summary": "Xem số từ của cả tài liệu hoặc riêng đoạn đang bôi đen.",
-    "keywords": ["word count", "đếm từ", "đếm chữ", "đếm ký tự", "số trang số từ"],
+    "keywords": [
+      "word count",
+      "đếm từ",
+      "đếm chữ",
+      "đếm ký tự",
+      "số trang số từ"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).", "Xem số từ ở thanh trạng thái dưới cùng.", "Bấm vào số đó hoặc vào Review > Word Count để xem số ký tự, đoạn, dòng."],
-      "menu": ["Review", "Word Count"]
+      "steps": [
+        "Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).",
+        "Xem số từ ở thanh trạng thái dưới cùng.",
+        "Bấm vào số đó hoặc vào Review > Word Count để xem số ký tự, đoạn, dòng."
+      ],
+      "menu": [
+        "Review",
+        "Word Count"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).", "Bấm vào số từ ở thanh trạng thái, hoặc vào Tools > Word Count.", "Xem số từ, ký tự, đoạn và dòng trong hộp thoại."],
-      "menu": ["Tools", "Word Count"]
+      "steps": [
+        "Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).",
+        "Bấm vào số từ ở thanh trạng thái, hoặc vào Tools > Word Count.",
+        "Xem số từ, ký tự, đoạn và dòng trong hộp thoại."
+      ],
+      "menu": [
+        "Tools",
+        "Word Count"
+      ]
     },
     "google": {
-      "steps": ["Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).", "Vào Tools > Word count.", "Đánh dấu Display word count while typing nếu muốn luôn hiện số từ."],
-      "menu": ["Tools", "Word count"],
+      "steps": [
+        "Bôi đen đoạn cần đếm (bỏ qua nếu đếm cả tài liệu).",
+        "Vào Tools > Word count.",
+        "Đánh dấu Display word count while typing nếu muốn luôn hiện số từ."
+      ],
+      "menu": [
+        "Tools",
+        "Word count"
+      ],
       "shortcut": "Ctrl+Shift+C",
       "note": "Trên Mac là Cmd+Shift+C."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/show-word-count", "https://support.google.com/docs/answer/39003", "https://support.google.com/docs/answer/179738"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/show-word-count",
+      "https://support.google.com/docs/answer/39003",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -500,21 +1234,54 @@
     "category": "Lưu và xuất file",
     "title": "Xuất tài liệu thành file PDF",
     "summary": "Tạo bản PDF giữ nguyên bố cục để gửi hoặc in.",
-    "keywords": ["pdf", "export pdf", "lưu word thành pdf", "chuyển sang pdf"],
+    "keywords": [
+      "pdf",
+      "export pdf",
+      "lưu word thành pdf",
+      "chuyển sang pdf"
+    ],
     "win": {
-      "steps": ["Vào File > Export > Create PDF/XPS Document.", "Bấm Create PDF/XPS.", "Đặt tên, chọn nơi lưu và bấm Publish."],
-      "menu": ["File", "Export", "Create PDF/XPS Document"]
+      "steps": [
+        "Vào File > Export > Create PDF/XPS Document.",
+        "Bấm Create PDF/XPS.",
+        "Đặt tên, chọn nơi lưu và bấm Publish."
+      ],
+      "menu": [
+        "File",
+        "Export",
+        "Create PDF/XPS Document"
+      ]
     },
     "mac": {
-      "steps": ["Vào File > Save As.", "Đặt tên và chọn nơi lưu.", "Ở ô File Format, chọn PDF.", "Bấm Export."],
-      "menu": ["File", "Save As"],
+      "steps": [
+        "Vào File > Save As.",
+        "Đặt tên và chọn nơi lưu.",
+        "Ở ô File Format, chọn PDF.",
+        "Bấm Export."
+      ],
+      "menu": [
+        "File",
+        "Save As"
+      ],
       "shortcut": "Cmd+Shift+S"
     },
     "google": {
-      "steps": ["Mở tài liệu.", "Vào File > Download > PDF Document (.pdf).", "File PDF được lưu vào thư mục tải về của máy."],
-      "menu": ["File", "Download", "PDF Document (.pdf)"]
+      "steps": [
+        "Mở tài liệu.",
+        "Vào File > Download > PDF Document (.pdf).",
+        "File PDF được lưu vào thư mục tải về của máy."
+      ],
+      "menu": [
+        "File",
+        "Download",
+        "PDF Document (.pdf)"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps", "https://support.microsoft.com/en-us/word/save-or-convert-to-pdf-on-your-mac", "https://support.google.com/docs/answer/49114"],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+      "https://support.microsoft.com/en-us/word/save-or-convert-to-pdf-on-your-mac",
+      "https://support.google.com/docs/answer/49114"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -523,22 +1290,49 @@
     "category": "Lưu và xuất file",
     "title": "Đặt mật khẩu mở tài liệu",
     "summary": "Yêu cầu nhập mật khẩu khi mở file để bảo vệ nội dung.",
-    "keywords": ["đặt mật khẩu word", "password", "khoá file word", "encrypt document"],
+    "keywords": [
+      "đặt mật khẩu word",
+      "password",
+      "khoá file word",
+      "encrypt document",
+      "khoá file",
+      "đặt pass"
+    ],
     "win": {
-      "steps": ["Vào File > Info > Protect Document > Encrypt with Password.", "Nhập mật khẩu rồi bấm OK.", "Nhập lại mật khẩu để xác nhận.", "Lưu file để mật khẩu có hiệu lực."],
-      "menu": ["File", "Info", "Protect Document", "Encrypt with Password"],
+      "steps": [
+        "Vào File > Info > Protect Document > Encrypt with Password.",
+        "Nhập mật khẩu rồi bấm OK.",
+        "Nhập lại mật khẩu để xác nhận.",
+        "Lưu file để mật khẩu có hiệu lực."
+      ],
+      "menu": [
+        "File",
+        "Info",
+        "Protect Document",
+        "Encrypt with Password"
+      ],
       "note": "Quên mật khẩu thì Word không khôi phục được."
     },
     "mac": {
-      "steps": ["Vào Review > Protect Document.", "Trong phần Security, nhập mật khẩu để mở tài liệu.", "Bấm OK và nhập lại mật khẩu để xác nhận.", "Lưu file để mật khẩu có hiệu lực."],
-      "menu": ["Review", "Protect Document"],
+      "steps": [
+        "Vào Review > Protect Document.",
+        "Trong phần Security, nhập mật khẩu để mở tài liệu.",
+        "Bấm OK và nhập lại mật khẩu để xác nhận.",
+        "Lưu file để mật khẩu có hiệu lực."
+      ],
+      "menu": [
+        "Review",
+        "Protect Document"
+      ],
       "note": "Quên mật khẩu thì Word không khôi phục được."
     },
     "google": {
       "unsupported": "Google Tài liệu không cho đặt mật khẩu riêng cho từng file.",
       "alternative": "Giới hạn người được truy cập bằng nút Share (đặt General access là Restricted), hoặc tải về dạng .docx rồi đặt mật khẩu bằng Word."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/protect-a-word-document-with-a-password"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/protect-a-word-document-with-a-password"
+    ]
   },
   {
     "id": "tao-o-tich-checkbox-bieu-mau-van-ban",
@@ -546,23 +1340,59 @@
     "category": "Biểu mẫu và mẫu",
     "title": "Tạo ô tích (checkbox) bấm được trong biểu mẫu",
     "summary": "Chèn ô vuông để người điền bấm chọn trực tiếp trên tài liệu.",
-    "keywords": ["checkbox", "ô tích", "ô vuông đánh dấu", "biểu mẫu word", "checklist"],
+    "keywords": [
+      "checkbox",
+      "ô tích",
+      "ô vuông đánh dấu",
+      "biểu mẫu word",
+      "checklist"
+    ],
     "win": {
-      "steps": ["Bật tab Developer: File > Options > Customize Ribbon, đánh dấu Developer rồi OK.", "Đặt con trỏ ở chỗ cần ô tích.", "Vào Developer > Check Box Content Control.", "Bấm vào ô để tích hoặc bỏ tích."],
-      "menu": ["Developer", "Check Box Content Control"]
+      "steps": [
+        "Bật tab Developer: File > Options > Customize Ribbon, đánh dấu Developer rồi OK.",
+        "Đặt con trỏ ở chỗ cần ô tích.",
+        "Vào Developer > Check Box Content Control.",
+        "Bấm vào ô để tích hoặc bỏ tích."
+      ],
+      "menu": [
+        "Developer",
+        "Check Box Content Control"
+      ]
     },
     "mac": {
-      "steps": ["Bật tab Developer: menu Word > Settings (hoặc Preferences) > Ribbon & Toolbar, đánh dấu Developer rồi Save.", "Đặt con trỏ ở chỗ cần ô tích.", "Trên tab Developer, chọn Check Box.", "Bấm Developer > Protect Form để người dùng tích được.", "Bấm Protect Form lần nữa khi cần sửa tài liệu."],
-      "menu": ["Developer", "Check Box"],
+      "steps": [
+        "Bật tab Developer: menu Word > Settings (hoặc Preferences) > Ribbon & Toolbar, đánh dấu Developer rồi Save.",
+        "Đặt con trỏ ở chỗ cần ô tích.",
+        "Trên tab Developer, chọn Check Box.",
+        "Bấm Developer > Protect Form để người dùng tích được.",
+        "Bấm Protect Form lần nữa khi cần sửa tài liệu."
+      ],
+      "menu": [
+        "Developer",
+        "Check Box"
+      ],
       "note": "Một số bản ghi nút này là Check Box Content Control."
     },
     "google": {
-      "steps": ["Đặt con trỏ ở dòng cần ô tích.", "Vào Format > Bullets & numbering và chọn Checklist, hoặc bấm biểu tượng Checklist trên thanh công cụ.", "Gõ nội dung, nhấn Enter để thêm ô mới.", "Bấm vào ô vuông để đánh dấu."],
-      "menu": ["Format", "Bullets & numbering"],
+      "steps": [
+        "Đặt con trỏ ở dòng cần ô tích.",
+        "Vào Format > Bullets & numbering và chọn Checklist, hoặc bấm biểu tượng Checklist trên thanh công cụ.",
+        "Gõ nội dung, nhấn Enter để thêm ô mới.",
+        "Bấm vào ô vuông để đánh dấu."
+      ],
+      "menu": [
+        "Format",
+        "Bullets & numbering"
+      ],
       "shortcut": "Ctrl+Shift+9",
       "note": "Trên Mac là Cmd+Shift+9."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print", "https://support.microsoft.com/en-us/word/show-the-developer-tab-in-word", "https://support.google.com/docs/answer/3300615", "https://support.google.com/docs/answer/179738"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print",
+      "https://support.microsoft.com/en-us/word/show-the-developer-tab-in-word",
+      "https://support.google.com/docs/answer/3300615",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -571,20 +1401,44 @@
     "category": "Trộn thư và in ấn",
     "title": "Soạn và in phong bì",
     "summary": "Nhập địa chỉ người nhận, người gửi và in đúng khổ phong bì.",
-    "keywords": ["in phong bì", "envelope", "bìa thư", "in địa chỉ lên phong bì"],
+    "keywords": [
+      "in phong bì",
+      "envelope",
+      "bìa thư",
+      "in địa chỉ lên phong bì"
+    ],
     "win": {
-      "steps": ["Vào Mailings > Envelopes.", "Nhập Delivery address và Return address.", "Bấm Options để chọn khổ phong bì và kiểu nạp giấy.", "In thử trên giấy thường để kiểm tra chiều đặt.", "Bỏ phong bì vào máy in và bấm Print."],
-      "menu": ["Mailings", "Envelopes"]
+      "steps": [
+        "Vào Mailings > Envelopes.",
+        "Nhập Delivery address và Return address.",
+        "Bấm Options để chọn khổ phong bì và kiểu nạp giấy.",
+        "In thử trên giấy thường để kiểm tra chiều đặt.",
+        "Bỏ phong bì vào máy in và bấm Print."
+      ],
+      "menu": [
+        "Mailings",
+        "Envelopes"
+      ]
     },
     "mac": {
-      "steps": ["Vào Mailings > Envelopes.", "Nhập địa chỉ người nhận và người gửi.", "Chọn khổ phong bì phù hợp.", "In thử trên giấy thường rồi in lên phong bì."],
-      "menu": ["Mailings", "Envelopes"]
+      "steps": [
+        "Vào Mailings > Envelopes.",
+        "Nhập địa chỉ người nhận và người gửi.",
+        "Chọn khổ phong bì phù hợp.",
+        "In thử trên giấy thường rồi in lên phong bì."
+      ],
+      "menu": [
+        "Mailings",
+        "Envelopes"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có công cụ tạo phong bì.",
       "alternative": "Cài tiện ích in phong bì từ Extensions > Add-ons > Get add-ons, hoặc tải tài liệu dạng .docx và làm bằng Word."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/create-and-print-a-single-envelope-in-word"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-and-print-a-single-envelope-in-word"
+    ]
   },
   {
     "id": "in-nhan-dan-labels",
@@ -592,20 +1446,45 @@
     "category": "Trộn thư và in ấn",
     "title": "Tạo và in nhãn dán (Labels)",
     "summary": "Dàn địa chỉ hoặc tên sản phẩm đúng khuôn giấy nhãn để in.",
-    "keywords": ["labels", "in nhãn", "tem dán", "in decal", "avery"],
+    "keywords": [
+      "labels",
+      "in nhãn",
+      "tem dán",
+      "in decal",
+      "avery"
+    ],
     "win": {
-      "steps": ["Vào Mailings > Labels.", "Nhập nội dung vào ô Address.", "Bấm Options, chọn hãng giấy và mã sản phẩm ghi trên bao bì.", "Chọn in cả trang cùng một nhãn hoặc chỉ một nhãn.", "Bấm Print, hoặc New Document để xem và sửa trước."],
-      "menu": ["Mailings", "Labels"]
+      "steps": [
+        "Vào Mailings > Labels.",
+        "Nhập nội dung vào ô Address.",
+        "Bấm Options, chọn hãng giấy và mã sản phẩm ghi trên bao bì.",
+        "Chọn in cả trang cùng một nhãn hoặc chỉ một nhãn.",
+        "Bấm Print, hoặc New Document để xem và sửa trước."
+      ],
+      "menu": [
+        "Mailings",
+        "Labels"
+      ]
     },
     "mac": {
-      "steps": ["Vào Mailings > Labels.", "Nhập nội dung nhãn.", "Chọn hãng giấy và mã sản phẩm.", "In, hoặc tạo tài liệu mới để xem trước."],
-      "menu": ["Mailings", "Labels"]
+      "steps": [
+        "Vào Mailings > Labels.",
+        "Nhập nội dung nhãn.",
+        "Chọn hãng giấy và mã sản phẩm.",
+        "In, hoặc tạo tài liệu mới để xem trước."
+      ],
+      "menu": [
+        "Mailings",
+        "Labels"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có công cụ tạo nhãn theo khuôn giấy.",
       "alternative": "Cài tiện ích tạo nhãn từ Extensions > Add-ons > Get add-ons, hoặc chèn bảng có kích thước khớp với tờ nhãn rồi in thử."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/create-and-print-labels"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/create-and-print-labels"
+    ]
   },
   {
     "id": "luu-va-dung-mau-tai-lieu-template",
@@ -613,21 +1492,56 @@
     "category": "Biểu mẫu và mẫu",
     "title": "Lưu tài liệu thành mẫu (Template) để dùng lại",
     "summary": "Giữ sẵn bố cục, kiểu chữ, đầu trang để mỗi lần tạo bản mới không phải làm lại.",
-    "keywords": ["template", "mẫu văn bản", "dotx", "mẫu có sẵn", "new from template"],
+    "keywords": [
+      "template",
+      "mẫu văn bản",
+      "dotx",
+      "mẫu có sẵn",
+      "new from template"
+    ],
     "win": {
-      "steps": ["Soạn tài liệu mẫu hoàn chỉnh.", "Vào File > Save As > Browse.", "Ở ô Save as type, chọn Word Template (*.dotx) rồi bấm Save.", "Lần sau vào File > New > Personal (có bản ghi là Custom) và chọn mẫu."],
-      "menu": ["File", "Save As"]
+      "steps": [
+        "Soạn tài liệu mẫu hoàn chỉnh.",
+        "Vào File > Save As > Browse.",
+        "Ở ô Save as type, chọn Word Template (*.dotx) rồi bấm Save.",
+        "Lần sau vào File > New > Personal (có bản ghi là Custom) và chọn mẫu."
+      ],
+      "menu": [
+        "File",
+        "Save As"
+      ]
     },
     "mac": {
-      "steps": ["Soạn tài liệu mẫu hoàn chỉnh.", "Vào File > Save as Template.", "Đặt tên, chọn File Format là Microsoft Word Template (.dotx) rồi bấm Save.", "Lần sau vào File > New from Template và chọn mẫu."],
-      "menu": ["File", "Save as Template"]
+      "steps": [
+        "Soạn tài liệu mẫu hoàn chỉnh.",
+        "Vào File > Save as Template.",
+        "Đặt tên, chọn File Format là Microsoft Word Template (.dotx) rồi bấm Save.",
+        "Lần sau vào File > New from Template và chọn mẫu."
+      ],
+      "menu": [
+        "File",
+        "Save as Template"
+      ]
     },
     "google": {
-      "steps": ["Dùng mẫu có sẵn: vào File > New > From a template rồi chọn mẫu.", "Tự làm mẫu: soạn tài liệu và đặt tên dễ nhận biết.", "Mỗi lần cần, mở tài liệu mẫu và vào File > Make a copy."],
-      "menu": ["File", "New", "From a template"],
+      "steps": [
+        "Dùng mẫu có sẵn: vào File > New > From a template rồi chọn mẫu.",
+        "Tự làm mẫu: soạn tài liệu và đặt tên dễ nhận biết.",
+        "Mỗi lần cần, mở tài liệu mẫu và vào File > Make a copy."
+      ],
+      "menu": [
+        "File",
+        "New",
+        "From a template"
+      ],
       "note": "Chỉ tài khoản Google Workspace được quản trị viên cho phép mới gửi được mẫu riêng vào Template gallery của tổ chức."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/create-a-template", "https://support.microsoft.com/en-us/word/save-a-word-document-as-a-template", "https://support.google.com/docs/answer/148833", "https://support.google.com/a/users/answer/13003605"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-a-template",
+      "https://support.microsoft.com/en-us/word/save-a-word-document-as-a-template",
+      "https://support.google.com/docs/answer/148833",
+      "https://support.google.com/a/users/answer/13003605"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -636,27 +1550,68 @@
     "category": "Công cụ",
     "title": "Gõ văn bản bằng giọng nói",
     "summary": "Đọc vào micro và phần mềm chuyển lời nói thành chữ.",
-    "keywords": ["dictate", "voice typing", "nhập bằng giọng nói", "đọc ra chữ", "speech to text"],
+    "keywords": [
+      "dictate",
+      "voice typing",
+      "nhập bằng giọng nói",
+      "đọc ra chữ",
+      "speech to text"
+    ],
     "win": {
-      "steps": ["Đăng nhập Microsoft 365 và kiểm tra micro.", "Đặt con trỏ, vào Home > Dictate.", "Chờ biểu tượng micro bật rồi đọc nội dung.", "Kiểm tra ngôn ngữ trong phần cài đặt của thanh Dictate.", "Bấm Dictate lần nữa để dừng."],
-      "menu": ["Home", "Dictate"],
+      "steps": [
+        "Đăng nhập Microsoft 365 và kiểm tra micro.",
+        "Đặt con trỏ, vào Home > Dictate.",
+        "Chờ biểu tượng micro bật rồi đọc nội dung.",
+        "Kiểm tra ngôn ngữ trong phần cài đặt của thanh Dictate.",
+        "Bấm Dictate lần nữa để dừng."
+      ],
+      "menu": [
+        "Home",
+        "Dictate"
+      ],
       "shortcut": "Alt+`",
       "note": "Cần gói Microsoft 365 và kết nối mạng."
     },
     "mac": {
-      "steps": ["Đăng nhập Microsoft 365 và cấp quyền micro cho Word.", "Đặt con trỏ, vào Home > Dictate.", "Chờ biểu tượng micro bật rồi đọc nội dung.", "Bấm Dictate lần nữa để dừng."],
-      "menu": ["Home", "Dictate"],
+      "steps": [
+        "Đăng nhập Microsoft 365 và cấp quyền micro cho Word.",
+        "Đặt con trỏ, vào Home > Dictate.",
+        "Chờ biểu tượng micro bật rồi đọc nội dung.",
+        "Bấm Dictate lần nữa để dừng."
+      ],
+      "menu": [
+        "Home",
+        "Dictate"
+      ],
       "shortcut": "Option+F1",
       "note": "Cần gói Microsoft 365 và kết nối mạng."
     },
     "google": {
-      "steps": ["Mở tài liệu bằng Chrome, Edge hoặc Safari.", "Vào Tools > Voice typing.", "Chọn ngôn ngữ Tiếng Việt trong hộp micro.", "Bấm biểu tượng micro, cho phép truy cập micro rồi đọc.", "Bấm micro lần nữa để dừng."],
-      "menu": ["Tools", "Voice typing"],
+      "steps": [
+        "Mở tài liệu bằng Chrome, Edge hoặc Safari.",
+        "Vào Tools > Voice typing.",
+        "Chọn ngôn ngữ Tiếng Việt trong hộp micro.",
+        "Bấm biểu tượng micro, cho phép truy cập micro rồi đọc.",
+        "Bấm micro lần nữa để dừng."
+      ],
+      "menu": [
+        "Tools",
+        "Voice typing"
+      ],
       "shortcut": "Ctrl+Shift+S",
       "note": "Trên Mac là Cmd+Shift+S."
     },
-    "errors": [{ "problem": "Micro không nhận tiếng", "fix": "Cho phép quyền micro trong trình duyệt hoặc hệ điều hành và đóng ứng dụng khác đang dùng micro." }],
-    "sources": ["https://support.microsoft.com/en-us/word/dictate-your-documents-in-word", "https://support.google.com/docs/answer/4492226", "https://support.google.com/docs/answer/179738"],
+    "errors": [
+      {
+        "problem": "Micro không nhận tiếng",
+        "fix": "Cho phép quyền micro trong trình duyệt hoặc hệ điều hành và đóng ứng dụng khác đang dùng micro."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/dictate-your-documents-in-word",
+      "https://support.google.com/docs/answer/4492226",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -665,22 +1620,57 @@
     "category": "Lưu và xuất file",
     "title": "Xem và khôi phục phiên bản cũ của tài liệu",
     "summary": "Lấy lại nội dung trước đó khi lỡ sửa hoặc xoá nhầm.",
-    "keywords": ["version history", "lịch sử phiên bản", "khôi phục file cũ", "lấy lại bản trước"],
+    "keywords": [
+      "version history",
+      "lịch sử phiên bản",
+      "khôi phục file cũ",
+      "lấy lại bản trước"
+    ],
     "win": {
-      "steps": ["Đảm bảo file được lưu trên OneDrive hoặc SharePoint.", "Vào File > Info > Version History.", "Chọn một mốc thời gian để mở bản cũ.", "Bấm Restore nếu muốn lấy lại bản đó."],
-      "menu": ["File", "Info", "Version History"]
+      "steps": [
+        "Đảm bảo file được lưu trên OneDrive hoặc SharePoint.",
+        "Vào File > Info > Version History.",
+        "Chọn một mốc thời gian để mở bản cũ.",
+        "Bấm Restore nếu muốn lấy lại bản đó."
+      ],
+      "menu": [
+        "File",
+        "Info",
+        "Version History"
+      ]
     },
     "mac": {
-      "steps": ["Đảm bảo file được lưu trên OneDrive hoặc SharePoint.", "Bấm tên tài liệu trên thanh tiêu đề.", "Chọn Browse Version History.", "Mở bản cần xem rồi bấm Restore nếu muốn khôi phục."]
+      "steps": [
+        "Đảm bảo file được lưu trên OneDrive hoặc SharePoint.",
+        "Bấm tên tài liệu trên thanh tiêu đề.",
+        "Chọn Browse Version History.",
+        "Mở bản cần xem rồi bấm Restore nếu muốn khôi phục."
+      ]
     },
     "google": {
-      "steps": ["Vào File > Version history > See version history.", "Chọn một phiên bản ở thanh bên phải.", "Bấm Restore this version, hoặc mở menu ba chấm và chọn Make a copy."],
-      "menu": ["File", "Version history", "See version history"],
+      "steps": [
+        "Vào File > Version history > See version history.",
+        "Chọn một phiên bản ở thanh bên phải.",
+        "Bấm Restore this version, hoặc mở menu ba chấm và chọn Make a copy."
+      ],
+      "menu": [
+        "File",
+        "Version history",
+        "See version history"
+      ],
       "shortcut": "Ctrl+Alt+Shift+H",
       "note": "Trên Mac là Cmd+Option+Shift+H. Cần quyền chỉnh sửa tài liệu."
     },
-    "errors": [{ "problem": "Không thấy lịch sử phiên bản trong Word", "fix": "File đang lưu chỉ trên máy; lưu lên OneDrive để các phiên bản từ đó về sau được giữ lại." }],
-    "sources": ["https://support.microsoft.com/en-us/office/collab-files/view-previous-versions-of-office-files", "https://support.google.com/docs/answer/190843"],
+    "errors": [
+      {
+        "problem": "Không thấy lịch sử phiên bản trong Word",
+        "fix": "File đang lưu chỉ trên máy; lưu lên OneDrive để các phiên bản từ đó về sau được giữ lại."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/collab-files/view-previous-versions-of-office-files",
+      "https://support.google.com/docs/answer/190843"
+    ],
     "checked": "2026-12-30"
   }
 ]

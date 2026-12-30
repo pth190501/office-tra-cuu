@@ -89,7 +89,7 @@ const files = templates.filter((t) => t.entries.includes(entry.id));
 
     {entry.errors?.length > 0 && (
       <>
-        <h2>Lỗi hay gặp</h2>
+        <h2 id="loi">Lỗi hay gặp</h2>
         <dl class="errors">{entry.errors.map((x) => <><dt>{x.problem}</dt><dd>{x.fix}</dd></>)}</dl>
       </>
     )}

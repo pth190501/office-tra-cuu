@@ -5,25 +5,64 @@
     "category": "Kiểu và mục lục",
     "title": "Gán kiểu tiêu đề (Heading 1, 2, 3)",
     "summary": "Dùng Heading để tiêu đề đồng bộ, hiện trong khung điều hướng và tạo được mục lục tự động.",
-    "keywords": ["heading", "tiêu đề", "styles", "đề mục", "kiểu chữ tiêu đề"],
+    "keywords": [
+      "heading",
+      "tiêu đề",
+      "styles",
+      "đề mục",
+      "kiểu chữ tiêu đề"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ vào dòng tiêu đề.", "Vào tab Home, trong khung Styles bấm Heading 1.", "Với mục con, chọn Heading 2 hoặc Heading 3."],
-      "menu": ["Home", "Styles", "Heading 1"],
+      "steps": [
+        "Đặt con trỏ vào dòng tiêu đề.",
+        "Vào tab Home, trong khung Styles bấm Heading 1.",
+        "Với mục con, chọn Heading 2 hoặc Heading 3."
+      ],
+      "menu": [
+        "Home",
+        "Styles",
+        "Heading 1"
+      ],
       "shortcut": "Ctrl+Alt+1"
     },
     "mac": {
-      "steps": ["Đặt con trỏ vào dòng tiêu đề.", "Vào tab Home, trong khung Styles bấm Heading 1.", "Với mục con, chọn Heading 2 hoặc Heading 3."],
-      "menu": ["Home", "Styles", "Heading 1"],
+      "steps": [
+        "Đặt con trỏ vào dòng tiêu đề.",
+        "Vào tab Home, trong khung Styles bấm Heading 1.",
+        "Với mục con, chọn Heading 2 hoặc Heading 3."
+      ],
+      "menu": [
+        "Home",
+        "Styles",
+        "Heading 1"
+      ],
       "shortcut": "Cmd+Option+1"
     },
     "google": {
-      "steps": ["Đặt con trỏ vào dòng tiêu đề.", "Vào Format > Paragraph styles.", "Chọn Heading 1 (hoặc Heading 2, Heading 3) rồi bấm mục áp dụng kiểu đó."],
-      "menu": ["Format", "Paragraph styles", "Heading 1"],
+      "steps": [
+        "Đặt con trỏ vào dòng tiêu đề.",
+        "Vào Format > Paragraph styles.",
+        "Chọn Heading 1 (hoặc Heading 2, Heading 3) rồi bấm mục áp dụng kiểu đó."
+      ],
+      "menu": [
+        "Format",
+        "Paragraph styles",
+        "Heading 1"
+      ],
       "shortcut": "Ctrl+Alt+1",
       "note": "Trên Mac dùng Cmd+Option+1."
     },
-    "errors": [{ "problem": "Chỉ tô đậm, phóng to chữ nên mục lục không nhận tiêu đề.", "fix": "Gán đúng kiểu Heading cho dòng đó." }],
-    "sources": ["https://support.microsoft.com/en-us/word/add-a-heading-in-a-word-document", "https://support.google.com/docs/answer/116338", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"],
+    "errors": [
+      {
+        "problem": "Chỉ tô đậm, phóng to chữ nên mục lục không nhận tiêu đề.",
+        "fix": "Gán đúng kiểu Heading cho dòng đó."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/add-a-heading-in-a-word-document",
+      "https://support.google.com/docs/answer/116338",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -32,20 +71,56 @@
     "category": "Kiểu và mục lục",
     "title": "Đổi định dạng mọi tiêu đề cùng cấp một lần",
     "summary": "Chỉnh một tiêu đề rồi cập nhật kiểu Heading để các tiêu đề cùng cấp đổi theo.",
-    "keywords": ["update heading to match", "sửa style", "đổi font tiêu đề", "cập nhật kiểu"],
+    "keywords": [
+      "update heading to match",
+      "sửa style",
+      "đổi font tiêu đề",
+      "cập nhật kiểu"
+    ],
     "win": {
-      "steps": ["Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.", "Bôi đen tiêu đề đó.", "Ở tab Home, chuột phải vào Heading 1 trong khung Styles.", "Chọn Update Heading 1 to Match Selection."],
-      "menu": ["Home", "Styles", "Update Heading 1 to Match Selection"]
+      "steps": [
+        "Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.",
+        "Bôi đen tiêu đề đó.",
+        "Ở tab Home, chuột phải vào Heading 1 trong khung Styles.",
+        "Chọn Update Heading 1 to Match Selection."
+      ],
+      "menu": [
+        "Home",
+        "Styles",
+        "Update Heading 1 to Match Selection"
+      ]
     },
     "mac": {
-      "steps": ["Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.", "Bôi đen tiêu đề đó.", "Ở tab Home, Control-click (chuột phải) vào Heading 1 trong khung Styles.", "Chọn mục cập nhật kiểu theo vùng chọn (Update ... to Match Selection)."],
-      "menu": ["Home", "Styles"]
+      "steps": [
+        "Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.",
+        "Bôi đen tiêu đề đó.",
+        "Ở tab Home, Control-click (chuột phải) vào Heading 1 trong khung Styles.",
+        "Chọn mục cập nhật kiểu theo vùng chọn (Update ... to Match Selection)."
+      ],
+      "menu": [
+        "Home",
+        "Styles"
+      ]
     },
     "google": {
-      "steps": ["Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.", "Bôi đen tiêu đề đó.", "Vào Format > Paragraph styles > Heading 1.", "Chọn Update 'Heading 1' to match."],
-      "menu": ["Format", "Paragraph styles", "Heading 1", "Update 'Heading 1' to match"]
+      "steps": [
+        "Định dạng một tiêu đề đã gán Heading 1 theo ý muốn.",
+        "Bôi đen tiêu đề đó.",
+        "Vào Format > Paragraph styles > Heading 1.",
+        "Chọn Update 'Heading 1' to match."
+      ],
+      "menu": [
+        "Format",
+        "Paragraph styles",
+        "Heading 1",
+        "Update 'Heading 1' to match"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/add-a-heading-in-a-word-document", "https://support.google.com/docs/answer/116338", "https://support.microsoft.com/en-us/word/customize-or-create-new-styles"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/add-a-heading-in-a-word-document",
+      "https://support.google.com/docs/answer/116338",
+      "https://support.microsoft.com/en-us/word/customize-or-create-new-styles"
+    ]
   },
   {
     "id": "muc-luc-tu-dong-van-ban",
@@ -53,23 +128,61 @@
     "category": "Kiểu và mục lục",
     "title": "Tạo mục lục tự động",
     "summary": "Mục lục lấy từ các dòng đã gán Heading, không cần gõ tay.",
-    "keywords": ["mục lục", "table of contents", "toc", "mục lục tự động"],
+    "keywords": [
+      "mục lục",
+      "table of contents",
+      "toc",
+      "mục lục tự động"
+    ],
     "win": {
-      "steps": ["Gán Heading 1, 2, 3 cho các tiêu đề trong bài.", "Đặt con trỏ ở nơi muốn chèn mục lục.", "Vào References > Table of Contents.", "Chọn một mẫu Automatic Table."],
-      "menu": ["References", "Table of Contents"],
+      "steps": [
+        "Gán Heading 1, 2, 3 cho các tiêu đề trong bài.",
+        "Đặt con trỏ ở nơi muốn chèn mục lục.",
+        "Vào References > Table of Contents.",
+        "Chọn một mẫu Automatic Table."
+      ],
+      "menu": [
+        "References",
+        "Table of Contents"
+      ],
       "note": "Đừng chọn Manual Table vì loại này không tự lấy tiêu đề."
     },
     "mac": {
-      "steps": ["Gán Heading 1, 2, 3 cho các tiêu đề trong bài.", "Đặt con trỏ ở nơi muốn chèn mục lục.", "Vào References > Table of Contents.", "Chọn một mẫu mục lục tự động."],
-      "menu": ["References", "Table of Contents"]
+      "steps": [
+        "Gán Heading 1, 2, 3 cho các tiêu đề trong bài.",
+        "Đặt con trỏ ở nơi muốn chèn mục lục.",
+        "Vào References > Table of Contents.",
+        "Chọn một mẫu mục lục tự động."
+      ],
+      "menu": [
+        "References",
+        "Table of Contents"
+      ]
     },
     "google": {
-      "steps": ["Gán Heading cho các tiêu đề trong bài.", "Đặt con trỏ ở nơi muốn chèn mục lục.", "Vào Insert > Page elements > Table of contents.", "Chọn kiểu có số trang, đường chấm hoặc liên kết."],
-      "menu": ["Insert", "Page elements", "Table of contents"],
+      "steps": [
+        "Gán Heading cho các tiêu đề trong bài.",
+        "Đặt con trỏ ở nơi muốn chèn mục lục.",
+        "Vào Insert > Page elements > Table of contents.",
+        "Chọn kiểu có số trang, đường chấm hoặc liên kết."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Table of contents"
+      ],
       "note": "Ở chế độ Pageless không đổi được định dạng mục lục; cần đổi thì chuyển sang định dạng Pages."
     },
-    "errors": [{ "problem": "Mục lục báo không tìm thấy mục nào hoặc thiếu mục.", "fix": "Kiểm tra các tiêu đề đã gán đúng kiểu Heading rồi cập nhật lại mục lục." }],
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-a-table-of-contents", "https://support.google.com/docs/answer/116338"],
+    "errors": [
+      {
+        "problem": "Mục lục báo không tìm thấy mục nào hoặc thiếu mục.",
+        "fix": "Kiểm tra các tiêu đề đã gán đúng kiểu Heading rồi cập nhật lại mục lục."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-a-table-of-contents",
+      "https://support.google.com/docs/answer/116338"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -78,24 +191,54 @@
     "category": "Kiểu và mục lục",
     "title": "Cập nhật mục lục sau khi sửa bài",
     "summary": "Làm mới tên mục và số trang trong mục lục tự động.",
-    "keywords": ["cập nhật mục lục", "update table", "update toc", "mục lục sai số trang"],
+    "keywords": [
+      "cập nhật mục lục",
+      "update table",
+      "update toc",
+      "mục lục sai số trang"
+    ],
     "win": {
-      "steps": ["Bấm vào trong mục lục.", "Vào References > Update Table.", "Chọn Update entire table rồi bấm OK."],
-      "menu": ["References", "Update Table"],
+      "steps": [
+        "Bấm vào trong mục lục.",
+        "Vào References > Update Table.",
+        "Chọn Update entire table rồi bấm OK."
+      ],
+      "menu": [
+        "References",
+        "Update Table"
+      ],
       "shortcut": "F9",
       "note": "Chọn Update page numbers only nếu chỉ số trang thay đổi."
     },
     "mac": {
-      "steps": ["Bấm vào trong mục lục.", "Vào References > Update Table.", "Chọn Update entire table rồi bấm OK."],
-      "menu": ["References", "Update Table"],
+      "steps": [
+        "Bấm vào trong mục lục.",
+        "Vào References > Update Table.",
+        "Chọn Update entire table rồi bấm OK."
+      ],
+      "menu": [
+        "References",
+        "Update Table"
+      ],
       "shortcut": "F9",
       "note": "Trên một số bàn phím Mac cần nhấn Fn+F9."
     },
     "google": {
-      "steps": ["Bấm vào trong mục lục.", "Bấm biểu tượng Refresh (cập nhật) hiện cạnh mục lục."]
+      "steps": [
+        "Bấm vào trong mục lục.",
+        "Bấm biểu tượng Refresh (cập nhật) hiện cạnh mục lục."
+      ]
     },
-    "errors": [{ "problem": "Chữ sửa tay trong mục lục bị mất sau khi cập nhật.", "fix": "Sửa ở tiêu đề trong bài rồi mới cập nhật mục lục." }],
-    "sources": ["https://support.microsoft.com/en-us/word/update-a-table-of-contents", "https://support.google.com/docs/answer/116338"],
+    "errors": [
+      {
+        "problem": "Chữ sửa tay trong mục lục bị mất sau khi cập nhật.",
+        "fix": "Sửa ở tiêu đề trong bài rồi mới cập nhật mục lục."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/update-a-table-of-contents",
+      "https://support.google.com/docs/answer/116338"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -104,21 +247,51 @@
     "category": "Số trang và đầu, chân trang",
     "title": "Đánh số trang",
     "summary": "Chèn số trang tự động ở đầu hoặc cuối mỗi trang.",
-    "keywords": ["đánh số trang", "page number", "số trang", "đánh số trang word"],
+    "keywords": [
+      "đánh số trang",
+      "page number",
+      "số trang",
+      "đánh số trang word"
+    ],
     "win": {
-      "steps": ["Vào Insert > Page Number.", "Chọn vị trí, ví dụ Bottom of Page, rồi chọn một mẫu.", "Bấm Close Header and Footer."],
-      "menu": ["Insert", "Page Number"]
+      "steps": [
+        "Vào Insert > Page Number.",
+        "Chọn vị trí, ví dụ Bottom of Page, rồi chọn một mẫu.",
+        "Bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Insert",
+        "Page Number"
+      ]
     },
     "mac": {
-      "steps": ["Vào Insert > Page Number > Page Number.", "Chọn vị trí và cách canh lề cho số trang rồi bấm OK.", "Nếu đang ở chân trang, bấm Close Header and Footer để thoát."],
-      "menu": ["Insert", "Page Number", "Page Number"]
+      "steps": [
+        "Vào Insert > Page Number > Page Number.",
+        "Chọn vị trí và cách canh lề cho số trang rồi bấm OK.",
+        "Nếu đang ở chân trang, bấm Close Header and Footer để thoát."
+      ],
+      "menu": [
+        "Insert",
+        "Page Number",
+        "Page Number"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Page elements > Page number.", "Chọn Page number, hoặc More options để chọn vị trí đầu trang hay chân trang."],
-      "menu": ["Insert", "Page elements", "Page number"],
+      "steps": [
+        "Vào Insert > Page elements > Page number.",
+        "Chọn Page number, hoặc More options để chọn vị trí đầu trang hay chân trang."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Page number"
+      ],
       "note": "Số trang không dùng được ở chế độ Pageless."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-page-numbers", "https://support.google.com/docs/answer/86629"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-page-numbers",
+      "https://support.google.com/docs/answer/86629"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -127,21 +300,55 @@
     "category": "Số trang và đầu, chân trang",
     "title": "Đánh số trang từ trang 2 (bỏ trang bìa)",
     "summary": "Ẩn số trang ở trang bìa, bắt đầu hiện số từ trang thứ hai.",
-    "keywords": ["đánh số trang từ trang 2", "different first page", "bỏ số trang bìa", "không đánh số trang đầu"],
+    "keywords": [
+      "đánh số trang từ trang 2",
+      "different first page",
+      "bỏ số trang bìa",
+      "không đánh số trang đầu"
+    ],
     "win": {
-      "steps": ["Chèn số trang bằng Insert > Page Number.", "Bấm đúp vào đầu hoặc chân trang của trang 1.", "Tích Different First Page và xoá số còn lại ở trang 1 nếu có.", "Muốn trang 2 mang số 1: vào Page Number > Format Page Numbers, đặt Start at là 0.", "Bấm Close Header and Footer."],
-      "menu": ["Header & Footer", "Different First Page"]
+      "steps": [
+        "Chèn số trang bằng Insert > Page Number.",
+        "Bấm đúp vào đầu hoặc chân trang của trang 1.",
+        "Tích Different First Page và xoá số còn lại ở trang 1 nếu có.",
+        "Muốn trang 2 mang số 1: vào Page Number > Format Page Numbers, đặt Start at là 0.",
+        "Bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Header & Footer",
+        "Different First Page"
+      ]
     },
     "mac": {
-      "steps": ["Chèn số trang bằng Insert > Page Number.", "Bấm đúp vào đầu hoặc chân trang của trang 1.", "Tích Different First Page và xoá số còn lại ở trang 1 nếu có.", "Muốn trang 2 mang số 1: vào Insert > Page Number > Format Page Numbers, đặt Start at là 0.", "Bấm Close Header and Footer."],
-      "menu": ["Header & Footer", "Different First Page"]
+      "steps": [
+        "Chèn số trang bằng Insert > Page Number.",
+        "Bấm đúp vào đầu hoặc chân trang của trang 1.",
+        "Tích Different First Page và xoá số còn lại ở trang 1 nếu có.",
+        "Muốn trang 2 mang số 1: vào Insert > Page Number > Format Page Numbers, đặt Start at là 0.",
+        "Bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Header & Footer",
+        "Different First Page"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Page elements > Page number > Page number để chèn số trang.", "Bấm vào đầu hoặc chân trang của trang 1 và tích Different first page.", "Để trống phần đầu, chân trang của trang 1."],
-      "menu": ["Insert", "Page elements", "Page number"],
+      "steps": [
+        "Vào Insert > Page elements > Page number > Page number để chèn số trang.",
+        "Bấm vào đầu hoặc chân trang của trang 1 và tích Different first page.",
+        "Để trống phần đầu, chân trang của trang 1."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Page number"
+      ],
       "note": "Cách này trang 2 hiện số 2. Muốn trang 2 là số 1, hãy ngắt section sau trang bìa và đánh số lại từ 1."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/start-page-numbering-later-in-your-document", "https://support.google.com/docs/answer/86629"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/start-page-numbering-later-in-your-document",
+      "https://support.google.com/docs/answer/86629"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -150,21 +357,69 @@
     "category": "Số trang và đầu, chân trang",
     "title": "Bắt đầu đánh số 1 từ giữa tài liệu",
     "summary": "Tách phần bìa, mục lục khỏi nội dung chính bằng section để đánh số lại từ 1.",
-    "keywords": ["đánh số trang từ trang 3", "section break số trang", "link to previous", "start at 1", "đánh số trang sau mục lục"],
+    "keywords": [
+      "đánh số trang từ trang 3",
+      "section break số trang",
+      "link to previous",
+      "start at 1",
+      "đánh số trang sau mục lục"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ đầu trang muốn bắt đầu số 1, vào Layout > Breaks > Next Page.", "Bấm đúp vào chân trang của section mới.", "Tắt Link to Previous.", "Vào Insert > Page Number, chọn vị trí nếu chưa có số.", "Vào Page Number > Format Page Numbers, chọn Start at 1.", "Xoá số trang ở section trước đó."],
-      "menu": ["Layout", "Breaks", "Next Page"]
+      "steps": [
+        "Đặt con trỏ đầu trang muốn bắt đầu số 1, vào Layout > Breaks > Next Page.",
+        "Bấm đúp vào chân trang của section mới.",
+        "Tắt Link to Previous.",
+        "Vào Insert > Page Number, chọn vị trí nếu chưa có số.",
+        "Vào Page Number > Format Page Numbers, chọn Start at 1.",
+        "Xoá số trang ở section trước đó."
+      ],
+      "menu": [
+        "Layout",
+        "Breaks",
+        "Next Page"
+      ]
     },
     "mac": {
-      "steps": ["Đặt con trỏ đầu trang muốn bắt đầu số 1, vào Layout > Breaks > Next Page.", "Bấm đúp vào chân trang của section mới.", "Tắt Link to Previous.", "Vào Insert > Page Number, chọn vị trí nếu chưa có số.", "Vào Insert > Page Number > Format Page Numbers, chọn Start at 1.", "Xoá số trang ở section trước đó."],
-      "menu": ["Layout", "Breaks", "Next Page"]
+      "steps": [
+        "Đặt con trỏ đầu trang muốn bắt đầu số 1, vào Layout > Breaks > Next Page.",
+        "Bấm đúp vào chân trang của section mới.",
+        "Tắt Link to Previous.",
+        "Vào Insert > Page Number, chọn vị trí nếu chưa có số.",
+        "Vào Insert > Page Number > Format Page Numbers, chọn Start at 1.",
+        "Xoá số trang ở section trước đó."
+      ],
+      "menu": [
+        "Layout",
+        "Breaks",
+        "Next Page"
+      ]
     },
     "google": {
-      "steps": ["Đặt con trỏ cuối trang trước, vào Insert > Break > Section break (next page).", "Bấm vào chân trang của section mới và bỏ tích Link to previous.", "Vào Insert > Page elements > Page number > More options.", "Ở Apply to chọn section này, đặt số bắt đầu là 1 rồi bấm Apply.", "Xoá số trang ở phần trước nếu không cần."],
-      "menu": ["Insert", "Break", "Section break (next page)"]
+      "steps": [
+        "Đặt con trỏ cuối trang trước, vào Insert > Break > Section break (next page).",
+        "Bấm vào chân trang của section mới và bỏ tích Link to previous.",
+        "Vào Insert > Page elements > Page number > More options.",
+        "Ở Apply to chọn section này, đặt số bắt đầu là 1 rồi bấm Apply.",
+        "Xoá số trang ở phần trước nếu không cần."
+      ],
+      "menu": [
+        "Insert",
+        "Break",
+        "Section break (next page)"
+      ]
     },
-    "errors": [{ "problem": "Xoá số ở phần đầu thì phần sau cũng mất.", "fix": "Tắt Link to Previous ở section sau trước khi xoá." }],
-    "sources": ["https://support.microsoft.com/en-us/word/customize-page-numbers-and-their-formats-in-different-word-document-sections", "https://support.google.com/docs/answer/86629", "https://workspaceupdates.googleblog.com/2019/11/custom-page-numbers-docs.html", "https://support.google.com/docs/answer/11526892"],
+    "errors": [
+      {
+        "problem": "Xoá số ở phần đầu thì phần sau cũng mất.",
+        "fix": "Tắt Link to Previous ở section sau trước khi xoá."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/customize-page-numbers-and-their-formats-in-different-word-document-sections",
+      "https://support.google.com/docs/answer/86629",
+      "https://workspaceupdates.googleblog.com/2019/11/custom-page-numbers-docs.html",
+      "https://support.google.com/docs/answer/11526892"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -173,21 +428,52 @@
     "category": "Số trang và đầu, chân trang",
     "title": "Thêm đầu trang và chân trang (header, footer)",
     "summary": "Nội dung đặt ở header hoặc footer sẽ lặp lại trên các trang.",
-    "keywords": ["header", "footer", "đầu trang", "chân trang", "tiêu đề lặp lại mỗi trang"],
+    "keywords": [
+      "header",
+      "footer",
+      "đầu trang",
+      "chân trang",
+      "tiêu đề lặp lại mỗi trang"
+    ],
     "win": {
-      "steps": ["Vào Insert > Header (hoặc Footer).", "Chọn một mẫu hoặc Edit Header.", "Gõ nội dung rồi bấm Close Header and Footer."],
-      "menu": ["Insert", "Header"]
+      "steps": [
+        "Vào Insert > Header (hoặc Footer).",
+        "Chọn một mẫu hoặc Edit Header.",
+        "Gõ nội dung rồi bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Insert",
+        "Header"
+      ]
     },
     "mac": {
-      "steps": ["Vào Insert > Header (hoặc Footer).", "Chọn một mẫu hoặc Edit Header.", "Gõ nội dung rồi bấm Close Header and Footer."],
-      "menu": ["Insert", "Header"]
+      "steps": [
+        "Vào Insert > Header (hoặc Footer).",
+        "Chọn một mẫu hoặc Edit Header.",
+        "Gõ nội dung rồi bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Insert",
+        "Header"
+      ]
     },
     "google": {
-      "steps": ["Vào Insert > Page elements > Header (hoặc Footer).", "Gõ nội dung.", "Bấm vào thân văn bản để tiếp tục soạn."],
-      "menu": ["Insert", "Page elements", "Header"],
+      "steps": [
+        "Vào Insert > Page elements > Header (hoặc Footer).",
+        "Gõ nội dung.",
+        "Bấm vào thân văn bản để tiếp tục soạn."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Header"
+      ],
       "note": "Không dùng được ở chế độ Pageless."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-a-header-or-footer", "https://support.google.com/docs/answer/86629"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-a-header-or-footer",
+      "https://support.google.com/docs/answer/86629"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -196,19 +482,47 @@
     "category": "Số trang và đầu, chân trang",
     "title": "Trang đầu có header khác các trang còn lại",
     "summary": "Bật Different First Page để trang bìa có đầu, chân trang riêng hoặc để trống.",
-    "keywords": ["different first page", "trang đầu khác", "bỏ header trang bìa"],
+    "keywords": [
+      "different first page",
+      "trang đầu khác",
+      "bỏ header trang bìa"
+    ],
     "win": {
-      "steps": ["Bấm đúp vào đầu trang của trang 1.", "Tích Different First Page.", "Để trống hoặc gõ nội dung riêng cho trang 1.", "Gõ nội dung chung ở trang 2 rồi bấm Close Header and Footer."],
-      "menu": ["Header & Footer", "Different First Page"]
+      "steps": [
+        "Bấm đúp vào đầu trang của trang 1.",
+        "Tích Different First Page.",
+        "Để trống hoặc gõ nội dung riêng cho trang 1.",
+        "Gõ nội dung chung ở trang 2 rồi bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Header & Footer",
+        "Different First Page"
+      ]
     },
     "mac": {
-      "steps": ["Bấm đúp vào đầu trang của trang 1.", "Tích Different First Page.", "Để trống hoặc gõ nội dung riêng cho trang 1.", "Gõ nội dung chung ở trang 2 rồi bấm Close Header and Footer."],
-      "menu": ["Header & Footer", "Different First Page"]
+      "steps": [
+        "Bấm đúp vào đầu trang của trang 1.",
+        "Tích Different First Page.",
+        "Để trống hoặc gõ nội dung riêng cho trang 1.",
+        "Gõ nội dung chung ở trang 2 rồi bấm Close Header and Footer."
+      ],
+      "menu": [
+        "Header & Footer",
+        "Different First Page"
+      ]
     },
     "google": {
-      "steps": ["Bấm đúp vào đầu trang của trang 1.", "Tích Different first page.", "Để trống hoặc gõ nội dung riêng cho trang 1.", "Gõ nội dung chung ở header của trang 2."]
+      "steps": [
+        "Bấm đúp vào đầu trang của trang 1.",
+        "Tích Different first page.",
+        "Để trống hoặc gõ nội dung riêng cho trang 1.",
+        "Gõ nội dung chung ở header của trang 2."
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-a-header-or-footer", "https://support.google.com/docs/answer/86629"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-a-header-or-footer",
+      "https://support.google.com/docs/answer/86629"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -217,22 +531,54 @@
     "category": "Trang giấy",
     "title": "Chỉnh lề trang (margins)",
     "summary": "Đặt khoảng trắng trên, dưới, trái, phải của trang.",
-    "keywords": ["căn lề", "margins", "lề trang", "canh lề giấy"],
+    "keywords": [
+      "căn lề",
+      "margins",
+      "lề trang",
+      "canh lề giấy"
+    ],
     "win": {
-      "steps": ["Vào Layout > Margins.", "Chọn mẫu có sẵn hoặc Custom Margins.", "Nhập Top, Bottom, Left, Right rồi bấm OK."],
-      "menu": ["Layout", "Margins", "Custom Margins"],
+      "steps": [
+        "Vào Layout > Margins.",
+        "Chọn mẫu có sẵn hoặc Custom Margins.",
+        "Nhập Top, Bottom, Left, Right rồi bấm OK."
+      ],
+      "menu": [
+        "Layout",
+        "Margins",
+        "Custom Margins"
+      ],
       "note": "Tài liệu nhiều section: kiểm tra mục Apply to."
     },
     "mac": {
-      "steps": ["Vào Layout > Margins.", "Chọn mẫu có sẵn hoặc Custom Margins.", "Nhập Top, Bottom, Left, Right rồi bấm OK."],
-      "menu": ["Layout", "Margins", "Custom Margins"]
+      "steps": [
+        "Vào Layout > Margins.",
+        "Chọn mẫu có sẵn hoặc Custom Margins.",
+        "Nhập Top, Bottom, Left, Right rồi bấm OK."
+      ],
+      "menu": [
+        "Layout",
+        "Margins",
+        "Custom Margins"
+      ]
     },
     "google": {
-      "steps": ["Vào File > Page setup.", "Ở tab Pages, nhập các giá trị Margins.", "Bấm OK."],
-      "menu": ["File", "Page setup"],
+      "steps": [
+        "Vào File > Page setup.",
+        "Ở tab Pages, nhập các giá trị Margins.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "File",
+        "Page setup"
+      ],
       "note": "Không chỉnh được lề khi tài liệu ở chế độ Pageless."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/change-margins", "https://support.google.com/docs/answer/10296604", "https://support.microsoft.com/en-us/word/create-custom-margins"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/change-margins",
+      "https://support.google.com/docs/answer/10296604",
+      "https://support.microsoft.com/en-us/word/create-custom-margins"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -241,21 +587,51 @@
     "category": "Trang giấy",
     "title": "Đổi giấy sang ngang hoặc dọc",
     "summary": "Đổi hướng giấy Portrait hoặc Landscape cho tài liệu.",
-    "keywords": ["giấy ngang", "landscape", "portrait", "orientation", "xoay trang"],
+    "keywords": [
+      "giấy ngang",
+      "landscape",
+      "portrait",
+      "orientation",
+      "xoay trang",
+      "in ngang",
+      "trang ngang"
+    ],
     "win": {
-      "steps": ["Vào Layout > Orientation.", "Chọn Landscape (ngang) hoặc Portrait (dọc)."],
-      "menu": ["Layout", "Orientation"],
+      "steps": [
+        "Vào Layout > Orientation.",
+        "Chọn Landscape (ngang) hoặc Portrait (dọc)."
+      ],
+      "menu": [
+        "Layout",
+        "Orientation"
+      ],
       "note": "Nếu tài liệu đã chia section, mở Page Setup và chọn Apply to: Whole document."
     },
     "mac": {
-      "steps": ["Vào Layout > Orientation.", "Chọn Landscape (ngang) hoặc Portrait (dọc)."],
-      "menu": ["Layout", "Orientation"]
+      "steps": [
+        "Vào Layout > Orientation.",
+        "Chọn Landscape (ngang) hoặc Portrait (dọc)."
+      ],
+      "menu": [
+        "Layout",
+        "Orientation"
+      ]
     },
     "google": {
-      "steps": ["Vào File > Page setup.", "Ở tab Pages, chọn Portrait hoặc Landscape.", "Bấm OK."],
-      "menu": ["File", "Page setup"]
+      "steps": [
+        "Vào File > Page setup.",
+        "Ở tab Pages, chọn Portrait hoặc Landscape.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "File",
+        "Page setup"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/print-with-landscape-orientation-in-word", "https://support.google.com/docs/answer/10296604"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/print-with-landscape-orientation-in-word",
+      "https://support.google.com/docs/answer/10296604"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -264,22 +640,57 @@
     "category": "Trang giấy",
     "title": "Xoay ngang một trang giữa tài liệu dọc",
     "summary": "Cho một trang chứa bảng rộng nằm ngang, các trang khác vẫn dọc.",
-    "keywords": ["một trang ngang", "landscape one page", "xoay một trang", "trang ngang trang dọc"],
+    "keywords": [
+      "một trang ngang",
+      "landscape one page",
+      "xoay một trang",
+      "trang ngang trang dọc",
+      "in ngang một trang"
+    ],
     "win": {
-      "steps": ["Bôi đen toàn bộ nội dung cần nằm ngang.", "Vào tab Layout, bấm mũi tên nhỏ ở góc nhóm Page Setup.", "Ở Orientation chọn Landscape.", "Ở Apply to chọn Selected text rồi bấm OK."],
-      "menu": ["Layout", "Page Setup"],
+      "steps": [
+        "Bôi đen toàn bộ nội dung cần nằm ngang.",
+        "Vào tab Layout, bấm mũi tên nhỏ ở góc nhóm Page Setup.",
+        "Ở Orientation chọn Landscape.",
+        "Ở Apply to chọn Selected text rồi bấm OK."
+      ],
+      "menu": [
+        "Layout",
+        "Page Setup"
+      ],
       "note": "Word tự thêm section break trước và sau phần đã chọn."
     },
     "mac": {
-      "steps": ["Bôi đen toàn bộ nội dung cần nằm ngang.", "Vào Format > Document, bấm Page Setup.", "Chọn hướng Landscape rồi bấm OK.", "Ở Apply to chọn Selected text rồi bấm OK."],
-      "menu": ["Format", "Document", "Page Setup"]
+      "steps": [
+        "Bôi đen toàn bộ nội dung cần nằm ngang.",
+        "Vào Format > Document, bấm Page Setup.",
+        "Chọn hướng Landscape rồi bấm OK.",
+        "Ở Apply to chọn Selected text rồi bấm OK."
+      ],
+      "menu": [
+        "Format",
+        "Document",
+        "Page Setup"
+      ]
     },
     "google": {
-      "steps": ["Bôi đen đoạn hoặc hình cần nằm ngang.", "Bấm chuột phải vào phần đã chọn.", "Chọn Change page to landscape."],
+      "steps": [
+        "Bôi đen đoạn hoặc hình cần nằm ngang.",
+        "Bấm chuột phải vào phần đã chọn.",
+        "Chọn Change page to landscape."
+      ],
       "note": "Cách khác: chèn Section break, rồi vào File > Page setup và đặt Apply to là This section."
     },
-    "errors": [{ "problem": "Nhiều trang bị xoay ngang cùng lúc.", "fix": "Kiểm tra vị trí section break và mục Apply to." }],
-    "sources": ["https://support.microsoft.com/en-us/word/print-with-landscape-orientation-in-word", "https://support.google.com/docs/answer/10296604"],
+    "errors": [
+      {
+        "problem": "Nhiều trang bị xoay ngang cùng lúc.",
+        "fix": "Kiểm tra vị trí section break và mục Apply to."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/print-with-landscape-orientation-in-word",
+      "https://support.google.com/docs/answer/10296604"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -288,21 +699,51 @@
     "category": "Trang giấy",
     "title": "Đổi khổ giấy (A4, Letter)",
     "summary": "Đặt đúng khổ giấy trước khi trình bày và in.",
-    "keywords": ["khổ giấy", "paper size", "a4", "letter", "a5"],
+    "keywords": [
+      "khổ giấy",
+      "paper size",
+      "a4",
+      "letter",
+      "a5"
+    ],
     "win": {
-      "steps": ["Vào Layout > Size.", "Chọn A4 hoặc khổ khác.", "Cần kích thước riêng thì chọn More Paper Sizes."],
-      "menu": ["Layout", "Size"]
+      "steps": [
+        "Vào Layout > Size.",
+        "Chọn A4 hoặc khổ khác.",
+        "Cần kích thước riêng thì chọn More Paper Sizes."
+      ],
+      "menu": [
+        "Layout",
+        "Size"
+      ]
     },
     "mac": {
-      "steps": ["Vào Layout > Size.", "Chọn A4 hoặc khổ khác trong danh sách."],
-      "menu": ["Layout", "Size"],
+      "steps": [
+        "Vào Layout > Size.",
+        "Chọn A4 hoặc khổ khác trong danh sách."
+      ],
+      "menu": [
+        "Layout",
+        "Size"
+      ],
       "note": "Danh sách khổ giấy phụ thuộc máy in đang chọn. Khổ tự đặt: File > Page Setup > Paper Size > Manage Custom Sizes."
     },
     "google": {
-      "steps": ["Vào File > Page setup.", "Ở mục Paper size, chọn A4 hoặc khổ khác.", "Bấm OK."],
-      "menu": ["File", "Page setup"]
+      "steps": [
+        "Vào File > Page setup.",
+        "Ở mục Paper size, chọn A4 hoặc khổ khác.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "File",
+        "Page setup"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/a2-envelope-size-is-unavailable-for-some-printers-in-word", "https://support.microsoft.com/en-us/word/print-a-document-in-word-for-mac", "https://support.google.com/docs/answer/10296604"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/a2-envelope-size-is-unavailable-for-some-printers-in-word",
+      "https://support.microsoft.com/en-us/word/print-a-document-in-word-for-mac",
+      "https://support.google.com/docs/answer/10296604"
+    ]
   },
   {
     "id": "gian-dong-van-ban",
@@ -310,24 +751,54 @@
     "category": "Đoạn văn",
     "title": "Giãn dòng (1.15, 1.5, đôi)",
     "summary": "Chỉnh khoảng cách giữa các dòng trong đoạn.",
-    "keywords": ["giãn dòng", "line spacing", "cách dòng 1.5", "khoảng cách dòng"],
+    "keywords": [
+      "giãn dòng",
+      "line spacing",
+      "cách dòng 1.5",
+      "khoảng cách dòng"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Home > Line and Paragraph Spacing.", "Chọn 1.0, 1.15, 1.5, 2.0 hoặc Line Spacing Options để nhập số khác."],
-      "menu": ["Home", "Line and Paragraph Spacing"],
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Home > Line and Paragraph Spacing.",
+        "Chọn 1.0, 1.15, 1.5, 2.0 hoặc Line Spacing Options để nhập số khác."
+      ],
+      "menu": [
+        "Home",
+        "Line and Paragraph Spacing"
+      ],
       "shortcut": "Ctrl+5",
       "note": "Ctrl+1 là dòng đơn, Ctrl+5 là 1.5, Ctrl+2 là dòng đôi."
     },
     "mac": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Home > Line and Paragraph Spacing.", "Chọn mức giãn hoặc Line Spacing Options để nhập số khác."],
-      "menu": ["Home", "Line and Paragraph Spacing"],
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Home > Line and Paragraph Spacing.",
+        "Chọn mức giãn hoặc Line Spacing Options để nhập số khác."
+      ],
+      "menu": [
+        "Home",
+        "Line and Paragraph Spacing"
+      ],
       "shortcut": "Cmd+5",
       "note": "Cmd+1 là dòng đơn, Cmd+5 là 1.5, Cmd+2 là dòng đôi."
     },
     "google": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Format > Line & paragraph spacing.", "Chọn Single, 1.15, 1.5, Double hoặc Custom spacing."],
-      "menu": ["Format", "Line & paragraph spacing"]
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Format > Line & paragraph spacing.",
+        "Chọn Single, 1.15, 1.5, Double hoặc Custom spacing."
+      ],
+      "menu": [
+        "Format",
+        "Line & paragraph spacing"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/change-the-line-spacing-in-word", "https://support.google.com/docs/answer/1663349", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/change-the-line-spacing-in-word",
+      "https://support.google.com/docs/answer/1663349",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -336,21 +807,55 @@
     "category": "Đoạn văn",
     "title": "Chỉnh khoảng cách giữa các đoạn",
     "summary": "Tăng hoặc bỏ khoảng trống trước và sau mỗi đoạn, không cần Enter thừa.",
-    "keywords": ["paragraph spacing", "khoảng cách đoạn", "before after", "bỏ khoảng trống sau enter"],
+    "keywords": [
+      "paragraph spacing",
+      "khoảng cách đoạn",
+      "before after",
+      "bỏ khoảng trống sau enter"
+    ],
     "win": {
-      "steps": ["Bôi đen các đoạn cần chỉnh.", "Vào Home > Line and Paragraph Spacing > Line Spacing Options.", "Nhập số ở ô Before và After (đơn vị pt), đặt 0 để bỏ khoảng trống.", "Bấm OK."],
-      "menu": ["Home", "Line and Paragraph Spacing", "Line Spacing Options"]
+      "steps": [
+        "Bôi đen các đoạn cần chỉnh.",
+        "Vào Home > Line and Paragraph Spacing > Line Spacing Options.",
+        "Nhập số ở ô Before và After (đơn vị pt), đặt 0 để bỏ khoảng trống.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Line and Paragraph Spacing",
+        "Line Spacing Options"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen các đoạn cần chỉnh.", "Vào Format > Paragraph.", "Nhập số ở ô Before và After rồi bấm OK."],
-      "menu": ["Format", "Paragraph"]
+      "steps": [
+        "Bôi đen các đoạn cần chỉnh.",
+        "Vào Format > Paragraph.",
+        "Nhập số ở ô Before và After rồi bấm OK."
+      ],
+      "menu": [
+        "Format",
+        "Paragraph"
+      ]
     },
     "google": {
-      "steps": ["Bôi đen các đoạn cần chỉnh.", "Vào Format > Line & paragraph spacing > Custom spacing.", "Nhập khoảng cách trước và sau đoạn rồi bấm Apply."],
-      "menu": ["Format", "Line & paragraph spacing", "Custom spacing"],
+      "steps": [
+        "Bôi đen các đoạn cần chỉnh.",
+        "Vào Format > Line & paragraph spacing > Custom spacing.",
+        "Nhập khoảng cách trước và sau đoạn rồi bấm Apply."
+      ],
+      "menu": [
+        "Format",
+        "Line & paragraph spacing",
+        "Custom spacing"
+      ],
       "note": "Nhấn Shift+Enter để xuống dòng mà không tạo đoạn mới."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/adjust-indents-and-spacing-in-word", "https://support.google.com/docs/answer/1663349", "https://support.microsoft.com/en-us/word/change-the-line-spacing-in-word", "https://support.microsoft.com/en-us/word/create-a-hanging-indent-in-word"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/adjust-indents-and-spacing-in-word",
+      "https://support.google.com/docs/answer/1663349",
+      "https://support.microsoft.com/en-us/word/change-the-line-spacing-in-word",
+      "https://support.microsoft.com/en-us/word/create-a-hanging-indent-in-word"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -359,25 +864,67 @@
     "category": "Đoạn văn",
     "title": "Thụt đầu dòng và thụt treo (indent)",
     "summary": "Thụt dòng đầu của đoạn, hoặc thụt treo cho danh mục tài liệu tham khảo.",
-    "keywords": ["thụt đầu dòng", "indent", "first line", "hanging indent", "thụt treo"],
+    "keywords": [
+      "thụt đầu dòng",
+      "indent",
+      "first line",
+      "hanging indent",
+      "thụt treo"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Home, bấm mũi tên nhỏ ở góc nhóm Paragraph.", "Ở Special chọn First line hoặc Hanging.", "Nhập độ thụt ở ô By rồi bấm OK."],
-      "menu": ["Home", "Paragraph"],
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Home, bấm mũi tên nhỏ ở góc nhóm Paragraph.",
+        "Ở Special chọn First line hoặc Hanging.",
+        "Nhập độ thụt ở ô By rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Paragraph"
+      ],
       "shortcut": "Ctrl+T",
       "note": "Ctrl+T tạo thụt treo; Ctrl+M thụt cả đoạn."
     },
     "mac": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Format > Paragraph.", "Ở Special chọn First line hoặc Hanging.", "Nhập độ thụt ở ô By rồi bấm OK."],
-      "menu": ["Format", "Paragraph"],
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Format > Paragraph.",
+        "Ở Special chọn First line hoặc Hanging.",
+        "Nhập độ thụt ở ô By rồi bấm OK."
+      ],
+      "menu": [
+        "Format",
+        "Paragraph"
+      ],
       "shortcut": "Cmd+T",
       "note": "Cmd+T tạo thụt treo."
     },
     "google": {
-      "steps": ["Bôi đen đoạn cần chỉnh.", "Vào Format > Align & indent > Indentation options.", "Ở Special indent chọn First line hoặc Hanging và nhập độ thụt.", "Bấm Apply."],
-      "menu": ["Format", "Align & indent", "Indentation options"]
+      "steps": [
+        "Bôi đen đoạn cần chỉnh.",
+        "Vào Format > Align & indent > Indentation options.",
+        "Ở Special indent chọn First line hoặc Hanging và nhập độ thụt.",
+        "Bấm Apply."
+      ],
+      "menu": [
+        "Format",
+        "Align & indent",
+        "Indentation options"
+      ]
     },
-    "errors": [{ "problem": "Thụt đầu dòng bằng nhiều dấu cách làm lề không đều.", "fix": "Xoá dấu cách và dùng First line." }],
-    "sources": ["https://support.microsoft.com/en-us/word/create-a-hanging-indent-in-word", "https://support.google.com/docs/answer/1663349", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.microsoft.com/en-us/word/training/indent-the-first-line-of-a-paragraph", "https://support.google.com/docs/thread/6177910"]
+    "errors": [
+      {
+        "problem": "Thụt đầu dòng bằng nhiều dấu cách làm lề không đều.",
+        "fix": "Xoá dấu cách và dùng First line."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-a-hanging-indent-in-word",
+      "https://support.google.com/docs/answer/1663349",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.microsoft.com/en-us/word/training/indent-the-first-line-of-a-paragraph",
+      "https://support.google.com/docs/thread/6177910"
+    ]
   },
   {
     "id": "tab-stop-canh-cot-van-ban",
@@ -385,20 +932,56 @@
     "category": "Đoạn văn",
     "title": "Đặt tab stop để canh thẳng cột chữ",
     "summary": "Đặt điểm dừng Tab trái, giữa hoặc phải thay cho việc gõ nhiều dấu cách.",
-    "keywords": ["tab stop", "canh cột", "ruler", "thước kẻ", "tab phải"],
+    "keywords": [
+      "tab stop",
+      "canh cột",
+      "ruler",
+      "thước kẻ",
+      "tab phải"
+    ],
     "win": {
-      "steps": ["Bật thước ở View > Ruler.", "Bôi đen các dòng cần canh.", "Bấm ô chọn loại tab ở góc trái thước để đổi loại.", "Bấm lên thước tại vị trí muốn dừng.", "Đặt con trỏ trước phần chữ rồi nhấn Tab."],
-      "menu": ["View", "Ruler"]
+      "steps": [
+        "Bật thước ở View > Ruler.",
+        "Bôi đen các dòng cần canh.",
+        "Bấm ô chọn loại tab ở góc trái thước để đổi loại.",
+        "Bấm lên thước tại vị trí muốn dừng.",
+        "Đặt con trỏ trước phần chữ rồi nhấn Tab."
+      ],
+      "menu": [
+        "View",
+        "Ruler"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen các dòng cần canh.", "Vào Format > Tabs.", "Nhập vị trí, chọn kiểu canh, bấm nút thêm tab stop (+) rồi OK.", "Đặt con trỏ trước phần chữ rồi nhấn Tab."],
-      "menu": ["Format", "Tabs"]
+      "steps": [
+        "Bôi đen các dòng cần canh.",
+        "Vào Format > Tabs.",
+        "Nhập vị trí, chọn kiểu canh, bấm nút thêm tab stop (+) rồi OK.",
+        "Đặt con trỏ trước phần chữ rồi nhấn Tab."
+      ],
+      "menu": [
+        "Format",
+        "Tabs"
+      ]
     },
     "google": {
-      "steps": ["Bật thước ở View > Show ruler.", "Bôi đen các dòng cần canh.", "Bấm lên thước tại vị trí muốn dừng.", "Chọn Add left tab stop, center hoặc right tab stop.", "Đặt con trỏ trước phần chữ rồi nhấn Tab."],
-      "menu": ["View", "Show ruler"]
+      "steps": [
+        "Bật thước ở View > Show ruler.",
+        "Bôi đen các dòng cần canh.",
+        "Bấm lên thước tại vị trí muốn dừng.",
+        "Chọn Add left tab stop, center hoặc right tab stop.",
+        "Đặt con trỏ trước phần chữ rồi nhấn Tab."
+      ],
+      "menu": [
+        "View",
+        "Show ruler"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/insert-or-add-tab-stops", "https://support.google.com/docs/thread/6547457", "https://support.microsoft.com/en-us/word/using-the-ruler-in-word"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/insert-or-add-tab-stops",
+      "https://support.google.com/docs/thread/6547457",
+      "https://support.microsoft.com/en-us/word/using-the-ruler-in-word"
+    ]
   },
   {
     "id": "tab-leader-dong-cham",
@@ -406,20 +989,50 @@
     "category": "Đoạn văn",
     "title": "Tạo dòng chấm chấm bằng Tab (tab leader)",
     "summary": "Dấu chấm tự kéo dài tới điểm dừng Tab, dùng cho biểu mẫu, thực đơn, bảng giá.",
-    "keywords": ["dòng chấm", "tab leader", "dot leader", "chấm chấm", "kẻ dòng chấm trong word"],
+    "keywords": [
+      "dòng chấm",
+      "tab leader",
+      "dot leader",
+      "chấm chấm",
+      "kẻ dòng chấm trong word"
+    ],
     "win": {
-      "steps": ["Bôi đen các dòng cần tạo dòng chấm.", "Vào Layout, bấm mũi tên góc nhóm Paragraph, rồi bấm Tabs.", "Nhập vị trí tab và chọn kiểu canh.", "Ở Leader chọn kiểu dấu chấm, bấm Set rồi OK.", "Đặt con trỏ vào chỗ cần dòng chấm và nhấn Tab."],
-      "menu": ["Layout", "Paragraph", "Tabs"]
+      "steps": [
+        "Bôi đen các dòng cần tạo dòng chấm.",
+        "Vào Layout, bấm mũi tên góc nhóm Paragraph, rồi bấm Tabs.",
+        "Nhập vị trí tab và chọn kiểu canh.",
+        "Ở Leader chọn kiểu dấu chấm, bấm Set rồi OK.",
+        "Đặt con trỏ vào chỗ cần dòng chấm và nhấn Tab."
+      ],
+      "menu": [
+        "Layout",
+        "Paragraph",
+        "Tabs"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen các dòng cần tạo dòng chấm.", "Vào Format > Tabs.", "Nhập vị trí tab, chọn kiểu canh và chọn kiểu dấu chấm ở Leader.", "Bấm nút thêm tab stop (+) rồi OK.", "Đặt con trỏ vào chỗ cần dòng chấm và nhấn Tab."],
-      "menu": ["Format", "Tabs"]
+      "steps": [
+        "Bôi đen các dòng cần tạo dòng chấm.",
+        "Vào Format > Tabs.",
+        "Nhập vị trí tab, chọn kiểu canh và chọn kiểu dấu chấm ở Leader.",
+        "Bấm nút thêm tab stop (+) rồi OK.",
+        "Đặt con trỏ vào chỗ cần dòng chấm và nhấn Tab."
+      ],
+      "menu": [
+        "Format",
+        "Tabs"
+      ]
     },
     "google": {
       "unsupported": "Tab stop trong Google Tài liệu không có tuỳ chọn leader để tự điền dấu chấm.",
       "alternative": "Với mục lục, chèn Table of contents kiểu đường chấm. Với biểu mẫu, gõ dấu chấm thủ công hoặc dùng bảng rồi ẩn các viền không cần."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/show-dots-or-leaders-between-tabs", "https://support.google.com/docs/answer/116338", "https://support.microsoft.com/en-us/word/insert-or-add-tab-stops", "https://support.google.com/docs/thread/268876417"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/show-dots-or-leaders-between-tabs",
+      "https://support.google.com/docs/answer/116338",
+      "https://support.microsoft.com/en-us/word/insert-or-add-tab-stops",
+      "https://support.google.com/docs/thread/268876417"
+    ]
   },
   {
     "id": "danh-sach-gach-dau-dong",
@@ -427,23 +1040,50 @@
     "category": "Danh sách",
     "title": "Tạo danh sách gạch đầu dòng (bullet)",
     "summary": "Đánh dấu chấm hoặc ký hiệu cho các ý trong danh sách.",
-    "keywords": ["bullet", "gạch đầu dòng", "dấu chấm đầu dòng", "bulleted list"],
+    "keywords": [
+      "bullet",
+      "gạch đầu dòng",
+      "dấu chấm đầu dòng",
+      "bulleted list"
+    ],
     "win": {
-      "steps": ["Bôi đen các dòng.", "Vào Home > Bullets.", "Bấm mũi tên cạnh nút để đổi ký hiệu."],
-      "menu": ["Home", "Bullets"],
+      "steps": [
+        "Bôi đen các dòng.",
+        "Vào Home > Bullets.",
+        "Bấm mũi tên cạnh nút để đổi ký hiệu."
+      ],
+      "menu": [
+        "Home",
+        "Bullets"
+      ],
       "shortcut": "Ctrl+Shift+L"
     },
     "mac": {
-      "steps": ["Bôi đen các dòng.", "Vào Home > Bullets.", "Bấm mũi tên cạnh nút để đổi ký hiệu."],
-      "menu": ["Home", "Bullets"],
+      "steps": [
+        "Bôi đen các dòng.",
+        "Vào Home > Bullets.",
+        "Bấm mũi tên cạnh nút để đổi ký hiệu."
+      ],
+      "menu": [
+        "Home",
+        "Bullets"
+      ],
       "shortcut": "Cmd+Shift+L"
     },
     "google": {
-      "steps": ["Bôi đen các dòng.", "Bấm nút Bulleted list trên thanh công cụ.", "Muốn đổi ký hiệu, vào Format > Bullets & numbering."],
+      "steps": [
+        "Bôi đen các dòng.",
+        "Bấm nút Bulleted list trên thanh công cụ.",
+        "Muốn đổi ký hiệu, vào Format > Bullets & numbering."
+      ],
       "shortcut": "Ctrl+Shift+8",
       "note": "Trên Mac dùng Cmd+Shift+8."
     },
-    "sources": ["https://support.microsoft.com/en-us/office/add-bullets-or-numbers-to-text-a6f1b87e-fca8-47da-ade9-5d99b7f41f04", "https://support.google.com/docs/answer/3300615", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/add-bullets-or-numbers-to-text-a6f1b87e-fca8-47da-ade9-5d99b7f41f04",
+      "https://support.google.com/docs/answer/3300615",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -452,22 +1092,58 @@
     "category": "Danh sách",
     "title": "Đánh số danh sách và đánh lại từ 1",
     "summary": "Tạo danh sách số, cho bắt đầu lại hoặc nối tiếp số trước đó.",
-    "keywords": ["numbering", "đánh số thứ tự", "restart numbering", "đánh số lại từ 1", "numbered list"],
+    "keywords": [
+      "numbering",
+      "đánh số thứ tự",
+      "restart numbering",
+      "đánh số lại từ 1",
+      "numbered list"
+    ],
     "win": {
-      "steps": ["Bôi đen các dòng rồi vào Home > Numbering.", "Chuột phải vào số muốn chỉnh.", "Chọn Restart at 1 để đánh lại từ 1.", "Muốn nối tiếp số trước đó: chọn Set Numbering Value và nhập số ở ô Set value to."],
-      "menu": ["Home", "Numbering"]
+      "steps": [
+        "Bôi đen các dòng rồi vào Home > Numbering.",
+        "Chuột phải vào số muốn chỉnh.",
+        "Chọn Restart at 1 để đánh lại từ 1.",
+        "Muốn nối tiếp số trước đó: chọn Set Numbering Value và nhập số ở ô Set value to."
+      ],
+      "menu": [
+        "Home",
+        "Numbering"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen các dòng rồi vào Home > Numbering.", "Control-click (chuột phải) vào số muốn đánh lại và chọn Restart numbering.", "Muốn nối tiếp từ số khác: bấm mũi tên cạnh Numbering > Define New Number Format, nhập số ở ô Start at."],
-      "menu": ["Home", "Numbering"]
+      "steps": [
+        "Bôi đen các dòng rồi vào Home > Numbering.",
+        "Control-click (chuột phải) vào số muốn đánh lại và chọn Restart numbering.",
+        "Muốn nối tiếp từ số khác: bấm mũi tên cạnh Numbering > Define New Number Format, nhập số ở ô Start at."
+      ],
+      "menu": [
+        "Home",
+        "Numbering"
+      ]
     },
     "google": {
-      "steps": ["Bôi đen các dòng rồi bấm Numbered list.", "Bấm đúp vào số đầu của danh sách cần chỉnh.", "Vào Format > Bullets & numbering > List options.", "Chọn Restart numbering (nhập số bắt đầu rồi bấm OK) hoặc Continue previous numbering."],
-      "menu": ["Format", "Bullets & numbering", "List options"],
+      "steps": [
+        "Bôi đen các dòng rồi bấm Numbered list.",
+        "Bấm đúp vào số đầu của danh sách cần chỉnh.",
+        "Vào Format > Bullets & numbering > List options.",
+        "Chọn Restart numbering (nhập số bắt đầu rồi bấm OK) hoặc Continue previous numbering."
+      ],
+      "menu": [
+        "Format",
+        "Bullets & numbering",
+        "List options"
+      ],
       "shortcut": "Ctrl+Shift+7",
       "note": "Trên Mac dùng Cmd+Shift+7."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/create-a-bulleted-or-numbered-list-in-word-for-mac", "https://support.microsoft.com/en-us/office/add-bullets-or-numbers-to-text-a6f1b87e-fca8-47da-ade9-5d99b7f41f04", "https://support.google.com/docs/answer/3300615", "https://support.microsoft.com/en-us/word/change-the-numbering-in-a-numbered-list", "https://support.microsoft.com/en-us/word/format-a-bulleted-or-numbered-list-in-word-for-mac"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/create-a-bulleted-or-numbered-list-in-word-for-mac",
+      "https://support.microsoft.com/en-us/office/add-bullets-or-numbers-to-text-a6f1b87e-fca8-47da-ade9-5d99b7f41f04",
+      "https://support.google.com/docs/answer/3300615",
+      "https://support.microsoft.com/en-us/word/change-the-numbering-in-a-numbered-list",
+      "https://support.microsoft.com/en-us/word/format-a-bulleted-or-numbered-list-in-word-for-mac"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -476,21 +1152,56 @@
     "category": "Danh sách",
     "title": "Tạo danh sách nhiều cấp (1, 1.1, 1.1.1)",
     "summary": "Phân cấp các ý chính và ý con trong cùng một danh sách.",
-    "keywords": ["multilevel list", "danh sách nhiều cấp", "đánh số 1.1", "đánh số đề mục"],
+    "keywords": [
+      "multilevel list",
+      "danh sách nhiều cấp",
+      "đánh số 1.1",
+      "đánh số đề mục"
+    ],
     "win": {
-      "steps": ["Bôi đen các dòng.", "Vào Home > Multilevel List và chọn một kiểu.", "Nhấn Tab ở đầu dòng để xuống cấp con.", "Nhấn Alt+Shift+Mũi tên trái để lên lại cấp trên."],
-      "menu": ["Home", "Multilevel List"]
+      "steps": [
+        "Bôi đen các dòng.",
+        "Vào Home > Multilevel List và chọn một kiểu.",
+        "Nhấn Tab ở đầu dòng để xuống cấp con.",
+        "Nhấn Alt+Shift+Mũi tên trái để lên lại cấp trên."
+      ],
+      "menu": [
+        "Home",
+        "Multilevel List"
+      ]
     },
     "mac": {
-      "steps": ["Bôi đen các dòng.", "Vào Home > Multilevel List và chọn một kiểu.", "Nhấn Tab ở đầu dòng để xuống cấp con.", "Nhấn Control+Shift+Mũi tên trái để lên lại cấp trên."],
-      "menu": ["Home", "Multilevel List"]
+      "steps": [
+        "Bôi đen các dòng.",
+        "Vào Home > Multilevel List và chọn một kiểu.",
+        "Nhấn Tab ở đầu dòng để xuống cấp con.",
+        "Nhấn Control+Shift+Mũi tên trái để lên lại cấp trên."
+      ],
+      "menu": [
+        "Home",
+        "Multilevel List"
+      ]
     },
     "google": {
-      "steps": ["Bôi đen các dòng.", "Vào Format > Bullets & numbering và chọn kiểu danh sách đánh số.", "Nhấn Tab để xuống cấp con.", "Nhấn Ctrl+[ để lên lại cấp trên."],
-      "menu": ["Format", "Bullets & numbering"],
+      "steps": [
+        "Bôi đen các dòng.",
+        "Vào Format > Bullets & numbering và chọn kiểu danh sách đánh số.",
+        "Nhấn Tab để xuống cấp con.",
+        "Nhấn Ctrl+[ để lên lại cấp trên."
+      ],
+      "menu": [
+        "Format",
+        "Bullets & numbering"
+      ],
       "note": "Trên Mac dùng Cmd+[."
     },
-    "sources": ["https://support.microsoft.com/en-us/office/define-new-bullets-numbers-and-multilevel-lists-6c06ef65-27ad-4893-80c9-0b944cb81f5f", "https://support.google.com/docs/answer/3300615", "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-create-bulleted-or-numbered-lists-with-word", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/179738"],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/define-new-bullets-numbers-and-multilevel-lists-6c06ef65-27ad-4893-80c9-0b944cb81f5f",
+      "https://support.google.com/docs/answer/3300615",
+      "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-create-bulleted-or-numbered-lists-with-word",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -499,25 +1210,59 @@
     "category": "Ngắt trang và cột",
     "title": "Ngắt trang (page break)",
     "summary": "Đẩy nội dung sang trang mới mà không cần nhấn Enter nhiều lần.",
-    "keywords": ["ngắt trang", "page break", "sang trang mới", "xuống trang"],
+    "keywords": [
+      "ngắt trang",
+      "page break",
+      "sang trang mới",
+      "xuống trang"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ nơi muốn sang trang.", "Vào Insert > Page Break."],
-      "menu": ["Insert", "Page Break"],
+      "steps": [
+        "Đặt con trỏ nơi muốn sang trang.",
+        "Vào Insert > Page Break."
+      ],
+      "menu": [
+        "Insert",
+        "Page Break"
+      ],
       "shortcut": "Ctrl+Enter"
     },
     "mac": {
-      "steps": ["Đặt con trỏ nơi muốn sang trang.", "Vào Layout > Breaks > Page."],
-      "menu": ["Layout", "Breaks", "Page"],
+      "steps": [
+        "Đặt con trỏ nơi muốn sang trang.",
+        "Vào Layout > Breaks > Page."
+      ],
+      "menu": [
+        "Layout",
+        "Breaks",
+        "Page"
+      ],
       "shortcut": "Cmd+Return"
     },
     "google": {
-      "steps": ["Đặt con trỏ nơi muốn sang trang.", "Vào Insert > Break > Page break."],
-      "menu": ["Insert", "Break", "Page break"],
+      "steps": [
+        "Đặt con trỏ nơi muốn sang trang.",
+        "Vào Insert > Break > Page break."
+      ],
+      "menu": [
+        "Insert",
+        "Break",
+        "Page break"
+      ],
       "shortcut": "Ctrl+Enter",
       "note": "Trên Mac dùng Cmd+Enter."
     },
-    "errors": [{ "problem": "Xuất hiện trang trắng thừa.", "fix": "Bật hiển thị ký tự ẩn để tìm và xoá dấu ngắt trang thừa." }],
-    "sources": ["https://support.microsoft.com/en-us/word/insert-a-page-break-in-word", "https://support.google.com/docs/answer/11526892", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"],
+    "errors": [
+      {
+        "problem": "Xuất hiện trang trắng thừa.",
+        "fix": "Bật hiển thị ký tự ẩn để tìm và xoá dấu ngắt trang thừa."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/insert-a-page-break-in-word",
+      "https://support.google.com/docs/answer/11526892",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -526,23 +1271,58 @@
     "category": "Ngắt trang và cột",
     "title": "Ngắt section để mỗi phần có định dạng riêng",
     "summary": "Chia tài liệu thành các phần có lề, cột, hướng giấy hoặc số trang khác nhau.",
-    "keywords": ["section break", "ngắt phần", "ngắt section", "next page", "continuous"],
+    "keywords": [
+      "section break",
+      "ngắt phần",
+      "ngắt section",
+      "next page",
+      "continuous"
+    ],
     "win": {
-      "steps": ["Đặt con trỏ nơi bắt đầu phần mới.", "Vào Layout > Breaks.", "Chọn Next Page (sang trang mới) hoặc Continuous (ngay trên trang)."],
-      "menu": ["Layout", "Breaks"],
+      "steps": [
+        "Đặt con trỏ nơi bắt đầu phần mới.",
+        "Vào Layout > Breaks.",
+        "Chọn Next Page (sang trang mới) hoặc Continuous (ngay trên trang)."
+      ],
+      "menu": [
+        "Layout",
+        "Breaks"
+      ],
       "note": "Bật Home > Show/Hide để thấy dấu ngắt section."
     },
     "mac": {
-      "steps": ["Đặt con trỏ nơi bắt đầu phần mới.", "Vào Layout > Breaks.", "Chọn Next Page (sang trang mới) hoặc Continuous (ngay trên trang)."],
-      "menu": ["Layout", "Breaks"]
+      "steps": [
+        "Đặt con trỏ nơi bắt đầu phần mới.",
+        "Vào Layout > Breaks.",
+        "Chọn Next Page (sang trang mới) hoặc Continuous (ngay trên trang)."
+      ],
+      "menu": [
+        "Layout",
+        "Breaks"
+      ]
     },
     "google": {
-      "steps": ["Đặt con trỏ nơi bắt đầu phần mới.", "Vào Insert > Break.", "Chọn Section break (next page) hoặc Section break (continuous)."],
-      "menu": ["Insert", "Break"],
+      "steps": [
+        "Đặt con trỏ nơi bắt đầu phần mới.",
+        "Vào Insert > Break.",
+        "Chọn Section break (next page) hoặc Section break (continuous)."
+      ],
+      "menu": [
+        "Insert",
+        "Break"
+      ],
       "note": "Bật View > Show section breaks để thấy dấu ngắt."
     },
-    "errors": [{ "problem": "Xoá section break làm định dạng phần trước thay đổi.", "fix": "Hoàn tác, rồi đặt định dạng hai phần giống nhau trước khi xoá." }],
-    "sources": ["https://support.microsoft.com/en-us/word/insert-a-section-break", "https://support.google.com/docs/answer/11526892"],
+    "errors": [
+      {
+        "problem": "Xoá section break làm định dạng phần trước thay đổi.",
+        "fix": "Hoàn tác, rồi đặt định dạng hai phần giống nhau trước khi xoá."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/insert-a-section-break",
+      "https://support.google.com/docs/answer/11526892"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -551,23 +1331,57 @@
     "category": "Ngắt trang và cột",
     "title": "Chia cột như báo",
     "summary": "Chia toàn bài hoặc một đoạn thành hai, ba cột.",
-    "keywords": ["chia cột", "columns", "chia 2 cột", "cột báo"],
+    "keywords": [
+      "chia cột",
+      "columns",
+      "chia 2 cột",
+      "cột báo"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn cần chia (bỏ qua nếu chia cả tài liệu).", "Vào Layout > Columns.", "Chọn số cột, hoặc More Columns để bật Line between.", "Muốn đẩy chữ sang cột kế, vào Layout > Breaks > Column."],
-      "menu": ["Layout", "Columns"],
+      "steps": [
+        "Bôi đen đoạn cần chia (bỏ qua nếu chia cả tài liệu).",
+        "Vào Layout > Columns.",
+        "Chọn số cột, hoặc More Columns để bật Line between.",
+        "Muốn đẩy chữ sang cột kế, vào Layout > Breaks > Column."
+      ],
+      "menu": [
+        "Layout",
+        "Columns"
+      ],
       "note": "Phím tắt ngắt cột: Ctrl+Shift+Enter."
     },
     "mac": {
-      "steps": ["Bôi đen đoạn cần chia (bỏ qua nếu chia cả tài liệu).", "Vào Layout > Columns.", "Chọn số cột, hoặc More Columns để bật Line between.", "Muốn đẩy chữ sang cột kế, vào Layout > Breaks > Column."],
-      "menu": ["Layout", "Columns"],
+      "steps": [
+        "Bôi đen đoạn cần chia (bỏ qua nếu chia cả tài liệu).",
+        "Vào Layout > Columns.",
+        "Chọn số cột, hoặc More Columns để bật Line between.",
+        "Muốn đẩy chữ sang cột kế, vào Layout > Breaks > Column."
+      ],
+      "menu": [
+        "Layout",
+        "Columns"
+      ],
       "note": "Phím tắt ngắt cột: Cmd+Shift+Return."
     },
     "google": {
-      "steps": ["Bôi đen đoạn cần chia.", "Vào Format > Columns và chọn số cột.", "Chọn More options để chỉnh khoảng cách hoặc đường kẻ giữa cột.", "Muốn đẩy chữ sang cột kế, vào Insert > Break > Column break."],
-      "menu": ["Format", "Columns"],
+      "steps": [
+        "Bôi đen đoạn cần chia.",
+        "Vào Format > Columns và chọn số cột.",
+        "Chọn More options để chỉnh khoảng cách hoặc đường kẻ giữa cột.",
+        "Muốn đẩy chữ sang cột kế, vào Insert > Break > Column break."
+      ],
+      "menu": [
+        "Format",
+        "Columns"
+      ],
       "note": "Không dùng được ở chế độ Pageless."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/create-multiple-columns-in-word", "https://support.google.com/docs/answer/7029052", "https://support.microsoft.com/en-us/office/insert-a-column-break-fa34916a-d6ce-4c99-8646-0461a6030451", "https://support.microsoft.com/en-us/word/insert-a-line-between-columns-on-a-page"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/create-multiple-columns-in-word",
+      "https://support.google.com/docs/answer/7029052",
+      "https://support.microsoft.com/en-us/office/insert-a-column-break-fa34916a-d6ce-4c99-8646-0461a6030451",
+      "https://support.microsoft.com/en-us/word/insert-a-line-between-columns-on-a-page"
+    ]
   },
   {
     "id": "watermark-chu-chim-van-ban",
@@ -575,23 +1389,55 @@
     "category": "Trang trí",
     "title": "Chèn chữ chìm (watermark)",
     "summary": "Thêm chữ mờ như BẢN NHÁP hoặc MẬT phía sau nội dung.",
-    "keywords": ["watermark", "chữ chìm", "đóng dấu bản quyền", "chữ mờ nền"],
+    "keywords": [
+      "watermark",
+      "chữ chìm",
+      "đóng dấu bản quyền",
+      "chữ mờ nền"
+    ],
     "win": {
-      "steps": ["Vào Design > Watermark.", "Chọn mẫu có sẵn hoặc Custom Watermark.", "Chọn Text watermark, gõ nội dung rồi bấm OK."],
-      "menu": ["Design", "Watermark", "Custom Watermark"],
+      "steps": [
+        "Vào Design > Watermark.",
+        "Chọn mẫu có sẵn hoặc Custom Watermark.",
+        "Chọn Text watermark, gõ nội dung rồi bấm OK."
+      ],
+      "menu": [
+        "Design",
+        "Watermark",
+        "Custom Watermark"
+      ],
       "note": "Gỡ bằng Design > Watermark > Remove Watermark."
     },
     "mac": {
-      "steps": ["Vào Design > Watermark.", "Chọn Text và gõ nội dung.", "Chỉnh phông, màu, hướng chữ rồi bấm OK."],
-      "menu": ["Design", "Watermark"],
+      "steps": [
+        "Vào Design > Watermark.",
+        "Chọn Text và gõ nội dung.",
+        "Chỉnh phông, màu, hướng chữ rồi bấm OK."
+      ],
+      "menu": [
+        "Design",
+        "Watermark"
+      ],
       "note": "Gỡ bằng cách chọn No watermark."
     },
     "google": {
-      "steps": ["Vào Insert > Page elements > Watermark.", "Chọn thẻ Text.", "Gõ nội dung, chỉnh định dạng rồi bấm Done."],
-      "menu": ["Insert", "Page elements", "Watermark"],
+      "steps": [
+        "Vào Insert > Page elements > Watermark.",
+        "Chọn thẻ Text.",
+        "Gõ nội dung, chỉnh định dạng rồi bấm Done."
+      ],
+      "menu": [
+        "Insert",
+        "Page elements",
+        "Watermark"
+      ],
       "note": "Không dùng được ở chế độ Pageless."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/training/insert-a-watermark", "https://support.google.com/docs/answer/11560109", "https://support.microsoft.com/en-us/word/remove-a-watermark"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/insert-a-watermark",
+      "https://support.google.com/docs/answer/11560109",
+      "https://support.microsoft.com/en-us/word/remove-a-watermark"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -600,24 +1446,57 @@
     "category": "Chỉnh sửa",
     "title": "Tìm và thay thế chữ",
     "summary": "Sửa một từ lặp lại nhiều lần trong toàn bộ tài liệu.",
-    "keywords": ["find and replace", "tìm kiếm thay thế", "ctrl h", "thay chữ hàng loạt"],
+    "keywords": [
+      "find and replace",
+      "tìm kiếm thay thế",
+      "ctrl h",
+      "thay chữ hàng loạt"
+    ],
     "win": {
-      "steps": ["Nhấn Ctrl+H.", "Gõ chữ cần tìm ở Find what và chữ mới ở Replace with.", "Bấm Replace để thay từng chỗ hoặc Replace All để thay tất cả."],
-      "menu": ["Home", "Replace"],
+      "steps": [
+        "Nhấn Ctrl+H.",
+        "Gõ chữ cần tìm ở Find what và chữ mới ở Replace with.",
+        "Bấm Replace để thay từng chỗ hoặc Replace All để thay tất cả."
+      ],
+      "menu": [
+        "Home",
+        "Replace"
+      ],
       "shortcut": "Ctrl+H"
     },
     "mac": {
-      "steps": ["Nhấn Control+H để mở khung Find and Replace.", "Gõ chữ cần tìm và chữ thay thế.", "Bấm Replace hoặc Replace All."],
+      "steps": [
+        "Nhấn Control+H để mở khung Find and Replace.",
+        "Gõ chữ cần tìm và chữ thay thế.",
+        "Bấm Replace hoặc Replace All."
+      ],
       "shortcut": "Control+H"
     },
     "google": {
-      "steps": ["Vào Edit > Find and replace.", "Gõ chữ cần tìm và chữ thay thế.", "Tích Match case nếu cần phân biệt hoa thường.", "Bấm Replace hoặc Replace all."],
-      "menu": ["Edit", "Find and replace"],
+      "steps": [
+        "Vào Edit > Find and replace.",
+        "Gõ chữ cần tìm và chữ thay thế.",
+        "Tích Match case nếu cần phân biệt hoa thường.",
+        "Bấm Replace hoặc Replace all."
+      ],
+      "menu": [
+        "Edit",
+        "Find and replace"
+      ],
       "shortcut": "Ctrl+H",
       "note": "Trên Mac dùng Cmd+Shift+H."
     },
-    "errors": [{ "problem": "Replace All làm đổi cả chữ nằm bên trong từ khác.", "fix": "Hoàn tác rồi thay từng chỗ, hoặc bật tuỳ chọn chỉ khớp nguyên từ nếu có." }],
-    "sources": ["https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word", "https://support.google.com/docs/answer/62754", "https://support.google.com/docs/answer/179738"],
+    "errors": [
+      {
+        "problem": "Replace All làm đổi cả chữ nằm bên trong từ khác.",
+        "fix": "Hoàn tác rồi thay từng chỗ, hoặc bật tuỳ chọn chỉ khớp nguyên từ nếu có."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word",
+      "https://support.google.com/docs/answer/62754",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -626,25 +1505,56 @@
     "category": "Chỉnh sửa",
     "title": "Sao chép định dạng (Format Painter)",
     "summary": "Lấy phông, cỡ, màu của đoạn này áp cho đoạn khác.",
-    "keywords": ["format painter", "cây chổi", "sao chép định dạng", "paint format", "copy định dạng"],
+    "keywords": [
+      "format painter",
+      "cây chổi",
+      "sao chép định dạng",
+      "paint format",
+      "copy định dạng"
+    ],
     "win": {
-      "steps": ["Bôi đen chữ đã định dạng đúng.", "Vào Home, bấm Format Painter (bấm đúp để dùng nhiều lần).", "Kéo chuột qua chữ cần áp định dạng.", "Nhấn Esc để tắt."],
-      "menu": ["Home", "Format Painter"],
+      "steps": [
+        "Bôi đen chữ đã định dạng đúng.",
+        "Vào Home, bấm Format Painter (bấm đúp để dùng nhiều lần).",
+        "Kéo chuột qua chữ cần áp định dạng.",
+        "Nhấn Esc để tắt."
+      ],
+      "menu": [
+        "Home",
+        "Format Painter"
+      ],
       "shortcut": "Ctrl+Alt+C",
       "note": "Ctrl+Alt+C chép định dạng, Ctrl+Alt+V dán định dạng."
     },
     "mac": {
-      "steps": ["Bôi đen chữ đã định dạng đúng.", "Vào Home, bấm biểu tượng cây chổi Format Painter (bấm đúp để dùng nhiều lần).", "Kéo chuột qua chữ cần áp định dạng.", "Nhấn Esc để tắt."],
-      "menu": ["Home", "Format Painter"],
+      "steps": [
+        "Bôi đen chữ đã định dạng đúng.",
+        "Vào Home, bấm biểu tượng cây chổi Format Painter (bấm đúp để dùng nhiều lần).",
+        "Kéo chuột qua chữ cần áp định dạng.",
+        "Nhấn Esc để tắt."
+      ],
+      "menu": [
+        "Home",
+        "Format Painter"
+      ],
       "shortcut": "Cmd+Option+C",
       "note": "Cmd+Option+C chép định dạng, Cmd+Option+V dán định dạng."
     },
     "google": {
-      "steps": ["Bôi đen chữ đã định dạng đúng.", "Bấm biểu tượng Paint format trên thanh công cụ (bấm đúp để dùng nhiều lần).", "Kéo chuột qua chữ cần áp định dạng."],
+      "steps": [
+        "Bôi đen chữ đã định dạng đúng.",
+        "Bấm biểu tượng Paint format trên thanh công cụ (bấm đúp để dùng nhiều lần).",
+        "Kéo chuột qua chữ cần áp định dạng."
+      ],
       "shortcut": "Ctrl+Alt+C",
       "note": "Dán định dạng bằng Ctrl+Alt+V. Trên Mac dùng Cmd+Option+C và Cmd+Option+V."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/use-the-format-painter", "https://support.google.com/docs/answer/179738", "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word", "https://support.google.com/docs/answer/161768"]
+    "sources": [
+      "https://support.microsoft.com/en-us/word/use-the-format-painter",
+      "https://support.google.com/docs/answer/179738",
+      "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "https://support.google.com/docs/answer/161768"
+    ]
   },
   {
     "id": "doi-chu-hoa-chu-thuong-van-ban",
@@ -652,23 +1562,54 @@
     "category": "Chỉnh sửa",
     "title": "Đổi chữ hoa, chữ thường",
     "summary": "Chuyển đoạn đã gõ sang IN HOA, chữ thường hoặc viết hoa đầu từ mà không gõ lại.",
-    "keywords": ["change case", "chữ hoa", "in hoa", "capitalization", "shift f3"],
+    "keywords": [
+      "change case",
+      "chữ hoa",
+      "in hoa",
+      "capitalization",
+      "shift f3"
+    ],
     "win": {
-      "steps": ["Bôi đen đoạn chữ.", "Vào Home > Change Case (nút Aa).", "Chọn UPPERCASE, lowercase hoặc Capitalize Each Word."],
-      "menu": ["Home", "Change Case"],
+      "steps": [
+        "Bôi đen đoạn chữ.",
+        "Vào Home > Change Case (nút Aa).",
+        "Chọn UPPERCASE, lowercase hoặc Capitalize Each Word."
+      ],
+      "menu": [
+        "Home",
+        "Change Case"
+      ],
       "shortcut": "Shift+F3"
     },
     "mac": {
-      "steps": ["Bôi đen đoạn chữ.", "Vào Home > Change Case (nút Aa).", "Chọn UPPERCASE, lowercase hoặc Capitalize Each Word."],
-      "menu": ["Home", "Change Case"],
+      "steps": [
+        "Bôi đen đoạn chữ.",
+        "Vào Home > Change Case (nút Aa).",
+        "Chọn UPPERCASE, lowercase hoặc Capitalize Each Word."
+      ],
+      "menu": [
+        "Home",
+        "Change Case"
+      ],
       "shortcut": "Shift+F3",
       "note": "Trên nhiều bàn phím Mac cần nhấn Fn+Shift+F3."
     },
     "google": {
-      "steps": ["Bôi đen đoạn chữ.", "Vào Format > Text > Capitalization.", "Chọn lowercase, UPPERCASE hoặc Title Case."],
-      "menu": ["Format", "Text", "Capitalization"]
+      "steps": [
+        "Bôi đen đoạn chữ.",
+        "Vào Format > Text > Capitalization.",
+        "Chọn lowercase, UPPERCASE hoặc Title Case."
+      ],
+      "menu": [
+        "Format",
+        "Text",
+        "Capitalization"
+      ]
     },
-    "sources": ["https://support.microsoft.com/en-us/word/change-the-capitalization-or-case-of-text", "https://support.google.com/docs/answer/1663349"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/change-the-capitalization-or-case-of-text",
+      "https://support.google.com/docs/answer/1663349"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -677,21 +1618,44 @@
     "category": "Trang trí",
     "title": "Tạo chữ cái lớn đầu đoạn (Drop Cap)",
     "summary": "Phóng to chữ cái đầu đoạn kiểu tạp chí.",
-    "keywords": ["drop cap", "chữ cái lớn đầu đoạn", "chữ to đầu dòng"],
+    "keywords": [
+      "drop cap",
+      "chữ cái lớn đầu đoạn",
+      "chữ to đầu dòng"
+    ],
     "win": {
-      "steps": ["Chọn chữ cái đầu của đoạn.", "Vào Insert > Drop Cap.", "Chọn Dropped hoặc In margin."],
-      "menu": ["Insert", "Drop Cap"],
+      "steps": [
+        "Chọn chữ cái đầu của đoạn.",
+        "Vào Insert > Drop Cap.",
+        "Chọn Dropped hoặc In margin."
+      ],
+      "menu": [
+        "Insert",
+        "Drop Cap"
+      ],
       "note": "Chỉnh số dòng và phông trong Drop Cap Options."
     },
     "mac": {
-      "steps": ["Chuyển sang View > Print Layout.", "Bấm vào đoạn cần tạo Drop Cap.", "Vào Format > Drop Cap.", "Chọn Dropped hoặc In margin rồi bấm OK."],
-      "menu": ["Format", "Drop Cap"]
+      "steps": [
+        "Chuyển sang View > Print Layout.",
+        "Bấm vào đoạn cần tạo Drop Cap.",
+        "Vào Format > Drop Cap.",
+        "Chọn Dropped hoặc In margin rồi bấm OK."
+      ],
+      "menu": [
+        "Format",
+        "Drop Cap"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có tính năng Drop Cap.",
       "alternative": "Vào Insert > Drawing > New, chọn Actions > Word art để tạo chữ cái, rồi chèn vào và chọn kiểu Wrap text để chữ trong đoạn bao quanh."
     },
-    "sources": ["https://support.microsoft.com/en-us/office/insert-a-drop-cap-817fd19f-40fe-4b73-95e8-f3c0f5e01278", "https://support.google.com/docs/thread/121855563", "https://support.microsoft.com/en-us/word/insert-a-drop-cap"]
+    "sources": [
+      "https://support.microsoft.com/en-us/office/insert-a-drop-cap-817fd19f-40fe-4b73-95e8-f3c0f5e01278",
+      "https://support.google.com/docs/thread/121855563",
+      "https://support.microsoft.com/en-us/word/insert-a-drop-cap"
+    ]
   },
   {
     "id": "vien-trang-page-border",
@@ -699,21 +1663,51 @@
     "category": "Trang trí",
     "title": "Tạo khung viền trang",
     "summary": "Thêm khung quanh trang cho bìa báo cáo, giấy mời, giấy khen.",
-    "keywords": ["page border", "viền trang", "đóng khung trang", "khung bìa"],
+    "keywords": [
+      "page border",
+      "viền trang",
+      "đóng khung trang",
+      "khung bìa"
+    ],
     "win": {
-      "steps": ["Vào Design > Page Borders.", "Ở Setting chọn kiểu khung, rồi chọn nét, màu, độ dày hoặc Art.", "Ở Apply to chọn phạm vi, ví dụ Whole document hoặc trang đầu của section.", "Bấm OK."],
-      "menu": ["Design", "Page Borders"]
+      "steps": [
+        "Vào Design > Page Borders.",
+        "Ở Setting chọn kiểu khung, rồi chọn nét, màu, độ dày hoặc Art.",
+        "Ở Apply to chọn phạm vi, ví dụ Whole document hoặc trang đầu của section.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Design",
+        "Page Borders"
+      ]
     },
     "mac": {
-      "steps": ["Vào Design > Page Borders.", "Chọn kiểu khung, nét, màu và độ dày.", "Ở Apply to chọn phạm vi áp dụng.", "Bấm OK."],
-      "menu": ["Design", "Page Borders"]
+      "steps": [
+        "Vào Design > Page Borders.",
+        "Chọn kiểu khung, nét, màu và độ dày.",
+        "Ở Apply to chọn phạm vi áp dụng.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Design",
+        "Page Borders"
+      ]
     },
     "google": {
       "unsupported": "Google Tài liệu không có tính năng viền trang.",
       "alternative": "Chèn bảng 1x1, kéo cho gần kín trang rồi chỉnh màu và độ dày viền; hoặc vẽ khung bằng Insert > Drawing."
     },
-    "errors": [{ "problem": "Viền bị mất một cạnh khi in.", "fix": "Trong Page Borders > Options, đặt Measure from là Edge of page và kiểm tra khoảng cách để viền nằm trong vùng máy in." }],
-    "sources": ["https://support.microsoft.com/en-us/word/training/add-a-border-to-a-page", "https://support.google.com/docs/thread/317215207", "https://support.microsoft.com/en-us/office/why-aren-t-page-borders-printing-29a2b5d9-abb8-418d-8494-c5826362cb70"]
+    "errors": [
+      {
+        "problem": "Viền bị mất một cạnh khi in.",
+        "fix": "Trong Page Borders > Options, đặt Measure from là Edge of page và kiểm tra khoảng cách để viền nằm trong vùng máy in."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/training/add-a-border-to-a-page",
+      "https://support.google.com/docs/thread/317215207",
+      "https://support.microsoft.com/en-us/office/why-aren-t-page-borders-printing-29a2b5d9-abb8-418d-8494-c5826362cb70"
+    ]
   },
   {
     "id": "font-mac-dinh-tai-lieu-moi",
@@ -721,23 +1715,58 @@
     "category": "Thiết lập",
     "title": "Đặt phông chữ mặc định",
     "summary": "Mọi tài liệu mới dùng sẵn phông và cỡ chữ bạn chọn.",
-    "keywords": ["font mặc định", "default font", "phông chữ mặc định", "times new roman mặc định"],
+    "keywords": [
+      "font mặc định",
+      "default font",
+      "phông chữ mặc định",
+      "times new roman mặc định"
+    ],
     "win": {
-      "steps": ["Nhấn Ctrl+D để mở hộp thoại Font.", "Chọn phông và cỡ chữ.", "Bấm Set As Default.", "Chọn All documents based on the Normal template rồi bấm OK."],
-      "menu": ["Home", "Font", "Set As Default"],
+      "steps": [
+        "Nhấn Ctrl+D để mở hộp thoại Font.",
+        "Chọn phông và cỡ chữ.",
+        "Bấm Set As Default.",
+        "Chọn All documents based on the Normal template rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Font",
+        "Set As Default"
+      ],
       "shortcut": "Ctrl+D"
     },
     "mac": {
-      "steps": ["Vào Format > Font > Font.", "Chọn phông và cỡ chữ.", "Bấm Default.", "Bấm Yes rồi OK để áp dụng cho tài liệu mới."],
-      "menu": ["Format", "Font", "Default"],
+      "steps": [
+        "Vào Format > Font > Font.",
+        "Chọn phông và cỡ chữ.",
+        "Bấm Default.",
+        "Bấm Yes rồi OK để áp dụng cho tài liệu mới."
+      ],
+      "menu": [
+        "Format",
+        "Font",
+        "Default"
+      ],
       "shortcut": "Cmd+D"
     },
     "google": {
-      "steps": ["Định dạng một đoạn văn theo phông và cỡ mong muốn rồi bôi đen.", "Vào Format > Paragraph styles > Normal text > Update 'Normal text' to match.", "Vào Format > Paragraph styles > Options > Save as my default styles."],
-      "menu": ["Format", "Paragraph styles", "Options", "Save as my default styles"],
+      "steps": [
+        "Định dạng một đoạn văn theo phông và cỡ mong muốn rồi bôi đen.",
+        "Vào Format > Paragraph styles > Normal text > Update 'Normal text' to match.",
+        "Vào Format > Paragraph styles > Options > Save as my default styles."
+      ],
+      "menu": [
+        "Format",
+        "Paragraph styles",
+        "Options",
+        "Save as my default styles"
+      ],
       "note": "Chỉ áp dụng cho tài liệu tạo sau đó."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/change-the-default-font-in-word", "https://support.google.com/docs/answer/1663349"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/change-the-default-font-in-word",
+      "https://support.google.com/docs/answer/1663349"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -746,24 +1775,59 @@
     "category": "Thiết lập",
     "title": "Đặt ngôn ngữ kiểm tra chính tả tiếng Việt",
     "summary": "Cho phần mềm hiểu văn bản là tiếng Việt để bắt lỗi chính tả đúng.",
-    "keywords": ["chính tả tiếng việt", "proofing language", "gạch đỏ tiếng việt", "spell check", "ngôn ngữ"],
+    "keywords": [
+      "chính tả tiếng việt",
+      "proofing language",
+      "gạch đỏ tiếng việt",
+      "spell check",
+      "ngôn ngữ"
+    ],
     "win": {
-      "steps": ["Nhấn Ctrl+A để chọn toàn bộ văn bản.", "Vào Review > Language > Set Proofing Language.", "Chọn Vietnamese, bỏ tích Do not check spelling or grammar.", "Bấm OK."],
-      "menu": ["Review", "Language", "Set Proofing Language"],
+      "steps": [
+        "Nhấn Ctrl+A để chọn toàn bộ văn bản.",
+        "Vào Review > Language > Set Proofing Language.",
+        "Chọn Vietnamese, bỏ tích Do not check spelling or grammar.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Review",
+        "Language",
+        "Set Proofing Language"
+      ],
       "note": "Tiếng Việt chỉ có kiểm tra chính tả, không kiểm tra ngữ pháp; có thể cần cài thêm gói ngôn ngữ."
     },
     "mac": {
-      "steps": ["Nhấn Cmd+A để chọn toàn bộ văn bản.", "Vào Review > Language.", "Chọn Vietnamese rồi bấm OK."],
-      "menu": ["Review", "Language"],
+      "steps": [
+        "Nhấn Cmd+A để chọn toàn bộ văn bản.",
+        "Vào Review > Language.",
+        "Chọn Vietnamese rồi bấm OK."
+      ],
+      "menu": [
+        "Review",
+        "Language"
+      ],
       "note": "Khả năng bắt lỗi tiếng Việt phụ thuộc bộ công cụ proofing có trên máy."
     },
     "google": {
-      "steps": ["Vào File > Language và chọn Tiếng Việt.", "Bấm Spelling and grammar check trên thanh công cụ.", "Xem từng gợi ý rồi chấp nhận hoặc bỏ qua."],
-      "menu": ["File", "Language"],
+      "steps": [
+        "Vào File > Language và chọn Tiếng Việt.",
+        "Bấm Spelling and grammar check trên thanh công cụ.",
+        "Xem từng gợi ý rồi chấp nhận hoặc bỏ qua."
+      ],
+      "menu": [
+        "File",
+        "Language"
+      ],
       "shortcut": "Ctrl+Alt+X",
       "note": "Theo trang trợ giúp Google, gợi ý chính tả và ngữ pháp chỉ có cho tiếng Anh, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha và Ý, nên tiếng Việt có thể không được bắt lỗi. Trên Mac dùng Cmd+Option+X."
     },
-    "sources": ["https://support.microsoft.com/en-us/word/check-spelling-and-grammar-in-a-different-language", "https://support.microsoft.com/en-us/office/editor-s-spelling-grammar-and-refinement-availability-by-language-ecd60e9f-6b2e-4070-b30c-42efa6cff55a", "https://support.google.com/docs/answer/187189", "https://support.google.com/docs/answer/57859", "https://support.google.com/docs/answer/179738"],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/check-spelling-and-grammar-in-a-different-language",
+      "https://support.microsoft.com/en-us/office/editor-s-spelling-grammar-and-refinement-availability-by-language-ecd60e9f-6b2e-4070-b30c-42efa6cff55a",
+      "https://support.google.com/docs/answer/187189",
+      "https://support.google.com/docs/answer/57859",
+      "https://support.google.com/docs/answer/179738"
+    ],
     "checked": "2026-12-30"
   },
   {
@@ -772,23 +1836,57 @@
     "category": "Kiểu và mục lục",
     "title": "Mở khung điều hướng (Navigation Pane, outline)",
     "summary": "Xem dàn ý theo tiêu đề và nhảy nhanh đến từng phần của tài liệu dài.",
-    "keywords": ["navigation pane", "outline", "khung điều hướng", "dàn ý", "document map"],
+    "keywords": [
+      "navigation pane",
+      "outline",
+      "khung điều hướng",
+      "dàn ý",
+      "document map"
+    ],
     "win": {
-      "steps": ["Vào View và tích Navigation Pane.", "Chọn thẻ Headings rồi bấm tiêu đề để nhảy đến.", "Kéo thả tiêu đề để chuyển cả phần nội dung sang chỗ khác."],
-      "menu": ["View", "Navigation Pane"],
+      "steps": [
+        "Vào View và tích Navigation Pane.",
+        "Chọn thẻ Headings rồi bấm tiêu đề để nhảy đến.",
+        "Kéo thả tiêu đề để chuyển cả phần nội dung sang chỗ khác."
+      ],
+      "menu": [
+        "View",
+        "Navigation Pane"
+      ],
       "shortcut": "Ctrl+F"
     },
     "mac": {
-      "steps": ["Vào View và bật Navigation Pane.", "Chọn thẻ Document Map rồi bấm tiêu đề muốn đến."],
-      "menu": ["View", "Navigation Pane"]
+      "steps": [
+        "Vào View và bật Navigation Pane.",
+        "Chọn thẻ Document Map rồi bấm tiêu đề muốn đến."
+      ],
+      "menu": [
+        "View",
+        "Navigation Pane"
+      ]
     },
     "google": {
-      "steps": ["Vào View > Show outline.", "Bấm tiêu đề trong khung bên trái để nhảy đến."],
-      "menu": ["View", "Show outline"],
+      "steps": [
+        "Vào View > Show outline.",
+        "Bấm tiêu đề trong khung bên trái để nhảy đến."
+      ],
+      "menu": [
+        "View",
+        "Show outline"
+      ],
       "note": "Trên một số giao diện, khung này nằm trong phần Tabs & outlines."
     },
-    "errors": [{ "problem": "Khung điều hướng trống.", "fix": "Gán kiểu Heading cho các tiêu đề." }],
-    "sources": ["https://support.microsoft.com/en-us/word/use-the-navigation-pane-in-word", "https://support.google.com/docs/answer/6367684", "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-explore-and-navigate-word"],
+    "errors": [
+      {
+        "problem": "Khung điều hướng trống.",
+        "fix": "Gán kiểu Heading cho các tiêu đề."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/word/use-the-navigation-pane-in-word",
+      "https://support.google.com/docs/answer/6367684",
+      "https://support.microsoft.com/en-us/accessibility/word/use-a-screen-reader-to-explore-and-navigate-word"
+    ],
     "checked": "2026-12-30"
   }
 ]

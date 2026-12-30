@@ -6,6 +6,7 @@ Cách dùng: python scripts/verify_excel.py [id...]
 """
 import datetime as dt
 import json
+import subprocess
 import sys
 import tempfile
 import time
@@ -35,6 +36,7 @@ def fill(example):
     """Lệnh AppleScript đổ dữ liệu + công thức; trả về [giá trị thô, chữ hiển thị, rộng vùng, số dòng]."""
     cells, target = example["cells"], example["target"]
     lines = [
+        "activate",
         "set ws to active sheet of active workbook",
         'clear range (range "A1:Z40" of ws)',
     ]
@@ -60,7 +62,9 @@ def fill(example):
     lines += [
         f"set formula2 of {cell} to {quote(example['formula'])}",
         "calculate",
+        "try",
         f"autofit (entire column of range \"A1:{last_col_letter}1\" of ws)",
+        "end try",
         f'repeat with letter in characters of "{"ABCDEFGHIJ"[:min(last_col + 2, 10)]}"',
         '  if column width of range (letter & "1") of ws < 10 then set column width of range (letter & "1") of ws to 10',
         "end repeat",
@@ -126,8 +130,11 @@ def main(only):
         run("agent-desktop", "press", "down" if int(target[1:]) > 1 else "up", "--app", APP)
         for _ in range(5):
             time.sleep(1.2)
-            found = json.loads(run("agent-desktop", "find", "--app", APP, "--role", "combobox", "--name", "name box"))
-            selected = found["data"]["matches"][0].get("value")
+            try:  # Excel đang bận thì agent-desktop báo lỗi; thử lại.
+                found = json.loads(run("agent-desktop", "find", "--app", APP, "--role", "combobox", "--name", "name box"))
+                selected = found["data"]["matches"][0].get("value")
+            except (subprocess.CalledProcessError, IndexError):
+                selected = None
             if selected == target:
                 break
         if selected != target:

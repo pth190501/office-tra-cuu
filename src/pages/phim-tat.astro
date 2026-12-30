@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import AppName from '../components/AppName.astro';
+import shortcuts from '../data/shortcuts.json';
+import { APPS } from '../lib/data.js';
+import { comboText } from '../lib/shortcuts.js';
+
+const suites = { win: 'Windows', mac: 'Mac', google: 'Google' };
+const rows = shortcuts.map((row, i) => ({ ...row, i }));
+const groups = ['all', ...Object.keys(APPS)].map((app) => ({ app, rows: rows.filter((r) => r.app === app) }));
+---
+<Base title="Phím tắt Excel, Word, PowerPoint và Google · Tra cứu Office" description="Bảng so sánh phím tắt giữa Office Windows, Office Mac và Google.">
+  <h1>Phím tắt</h1>
+  <p class="hint">Cột được tô là bộ office bạn đang chọn. Dấu — là chưa xác minh được (hoặc không có). Phím của Office lấy từ trang trợ giúp Microsoft; phím Google lấy qua kết quả tìm kiếm trang trợ giúp Google. Chưa bấm thử từng phím. Trên bàn phím Mac có thể cần giữ thêm Fn cho các phím F.</p>
+  {groups.map(({ app, rows }) => (
+    <section>
+      <h2>{app === 'all' ? 'Dùng chung' : <AppName app={app} />}</h2>
+      <table class="keys">
+        <thead><tr><th scope="col">Thao tác</th>{Object.entries(suites).map(([key, name]) => <th scope="col" data-col={key}>{name}</th>)}</tr></thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr id={`pt-${row.i}`}>
+              <th scope="row">{row.action}</th>
+              {Object.keys(suites).map((key) => <td data-col={key}>{comboText(row, key) || '—'}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+</Base>
