@@ -1,0 +1,14 @@
+[
+ {"file":"bang-luong.xlsx","app":"sheet","title":"Bảng lương tháng","summary":"Tự tính tổng thu nhập và thực lĩnh.","entries":["sum-tinh-tong-mot-cot"]},
+ {"file":"so-thu-chi.xlsx","app":"sheet","title":"Sổ thu chi","summary":"Số dư cộng dồn, báo đỏ khi âm.","entries":["sum-tinh-tong-mot-cot","bang-tinh-conditional-formatting"]},
+ {"file":"quan-ly-kho.xlsx","app":"sheet","title":"Quản lý kho","summary":"Nhập, xuất, tồn và cảnh báo cần nhập hàng.","entries":["bang-tinh-conditional-formatting"]},
+ {"file":"cham-cong.xlsx","app":"sheet","title":"Bảng chấm công","summary":"Chọn X, P, K từ danh sách; tự đếm ngày công.","entries":["bang-tinh-danh-sach-tha-xuong","countif-dem-theo-dieu-kien"]},
+ {"file":"bang-diem.xlsx","app":"sheet","title":"Bảng điểm","summary":"Điểm trung bình, xếp hạng, xếp loại.","entries":["co-dinh-o-tham-chieu-tuyet-doi","rank-xep-hang-diem","if-long-nhau-xep-loai"]},
+ {"file":"bao-cao-ban-hang.xlsx","app":"sheet","title":"Kế hoạch và thực hiện","summary":"Tỷ lệ đạt kèm biểu đồ cột.","entries":["bang-tinh-bieu-do-cot"]},
+ {"file":"don-xin-nghi-phep.docx","app":"doc","title":"Đơn xin nghỉ phép","summary":"Điền vào chỗ trong ngoặc vuông.","entries":[]},
+ {"file":"bien-ban-hop.docx","app":"doc","title":"Biên bản họp","summary":"Nội dung, kết luận và bảng việc cần làm.","entries":["tao-bang-va-dinh-dang-bang-van-ban"]},
+ {"file":"cv-xin-viec.docx","app":"doc","title":"CV xin việc","summary":"Một trang, chia mục rõ ràng.","entries":["danh-sach-gach-dau-dong"]},
+ {"file":"bao-cao-cong-viec.docx","app":"doc","title":"Báo cáo công việc","summary":"Trang bìa và Heading sẵn để chèn mục lục.","entries":["muc-luc-tu-dong-van-ban","heading-style-ap-dung-van-ban"]},
+ {"file":"bao-cao-cong-viec.pptx","app":"slide","title":"Slide báo cáo công việc","summary":"6 slide kèm biểu đồ.","entries":["chen-bieu-do-vao-slide"]},
+ {"file":"gioi-thieu-du-an.pptx","app":"slide","title":"Slide giới thiệu dự án","summary":"Vấn đề, giải pháp, lộ trình, đề xuất.","entries":[]}
+]

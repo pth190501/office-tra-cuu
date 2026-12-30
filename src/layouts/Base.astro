@@ -1,0 +1,96 @@
+---
+import '../styles/global.css';
+import { SUITES, url } from '../lib/data.js';
+
+const { title, description = 'Tra cứu nhanh công thức và cách làm trong Excel, Word, PowerPoint và Google.' } = Astro.props;
+const accents = { green: 'Xanh lá', blue: 'Xanh dương', violet: 'Tím', orange: 'Cam' };
+---
+<!doctype html>
+<html lang="vi" data-suite="win" data-accent="green">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <script is:inline>
+      // Áp lựa chọn đã lưu trước khi vẽ trang để không bị nháy.
+      try {
+        const root = document.documentElement;
+        const mac = /Mac|iPhone|iPad/.test(navigator.userAgent);
+        root.dataset.suite = localStorage.getItem('suite') || (mac ? 'mac' : 'win');
+        root.dataset.accent = localStorage.getItem('accent') || 'green';
+        if (localStorage.getItem('theme')) root.dataset.theme = localStorage.getItem('theme');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Bỏ qua tới nội dung</a>
+    <header class="top">
+      <a class="brand" href={url()}><span aria-hidden="true">⌘</span> Tra cứu Office</a>
+      <nav aria-label="Chính">
+        <a href={url()}>Tra cứu</a>
+        <a href={url('mau/')}>File mẫu</a>
+      </nav>
+      <div class="themes">
+        <button type="button" id="theme" aria-label="Đổi giao diện sáng tối">◐</button>
+        {Object.entries(accents).map(([key, name]) => (
+          <button type="button" class="dot" data-set-accent={key} aria-label={`Màu ${name}`}></button>
+        ))}
+      </div>
+    </header>
+    <div class="suites" role="group" aria-label="Chọn bộ office đang dùng">
+      {Object.entries(SUITES).map(([key, name]) => (
+        <button type="button" data-set-suite={key}>{name}</button>
+      ))}
+    </div>
+    <span class="sr" id="live" aria-live="polite"></span>
+    <main id="main"><slot /></main>
+    <footer>
+      Tên menu và nút theo giao diện tiếng Anh. Nội dung tự biên soạn, không liên kết với Microsoft hay Google.
+    </footer>
+    <script>
+      const root = document.documentElement;
+      const save = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+      const sync = () => {
+        for (const b of document.querySelectorAll('[data-set-suite]'))
+          b.setAttribute('aria-pressed', String(b.dataset.setSuite === root.dataset.suite));
+        for (const b of document.querySelectorAll('[data-set-accent]'))
+          b.setAttribute('aria-pressed', String(b.dataset.setAccent === root.dataset.accent));
+      };
+      document.addEventListener('click', (e) => {
+        const button = e.target.closest('button');
+        if (!button) return;
+        const { setSuite, setAccent, copy } = button.dataset;
+        if (setSuite) { root.dataset.suite = setSuite; save('suite', setSuite); }
+        if (setAccent) { root.dataset.accent = setAccent; save('accent', setAccent); }
+        if (button.id === 'theme') {
+          const dark = root.dataset.theme
+            ? root.dataset.theme === 'dark'
+            : matchMedia('(prefers-color-scheme: dark)').matches;
+          root.dataset.theme = dark ? 'light' : 'dark';
+          save('theme', root.dataset.theme);
+        }
+        if (copy) {
+          const say = (text) => { button.textContent = text; document.getElementById('live').textContent = text; };
+          navigator.clipboard.writeText(copy)
+            .then(() => say('Đã chép ✓'), () => say('Không chép được'))
+            .finally(() => setTimeout(() => { button.textContent = 'Sao chép'; }, 1500));
+        }
+        sync();
+      });
+      sync();
+      // Quay lại bằng nút Back: trang lấy từ bộ nhớ đệm, phải áp lại lựa chọn mới nhất.
+      addEventListener('pageshow', (e) => {
+        if (!e.persisted) return;
+        try {
+          for (const key of ['suite', 'accent', 'theme']) {
+            const value = localStorage.getItem(key);
+            if (value) root.dataset[key] = value;
+          }
+        } catch {}
+        sync();
+      });
+    </script>
+  </body>
+</html>

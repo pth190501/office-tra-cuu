@@ -1,0 +1,2231 @@
+[
+  {
+    "id": "bang-tinh-tao-pivot-table",
+    "app": "sheet",
+    "category": "Phân tích dữ liệu",
+    "title": "Tạo PivotTable để tổng hợp dữ liệu",
+    "summary": "Tính tổng, đếm theo nhóm từ bảng dữ liệu lớn mà không cần viết công thức.",
+    "keywords": [
+      "pivot table",
+      "bảng tổng hợp",
+      "bảng trụ",
+      "thống kê theo nhóm"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô bất kỳ trong bảng dữ liệu (dòng đầu phải là tiêu đề cột).",
+        "Chọn Insert > PivotTable, kiểm tra vùng dữ liệu, chọn New Worksheet rồi bấm OK.",
+        "Trong khung PivotTable Fields, kéo cột dùng để phân nhóm vào Rows.",
+        "Kéo cột số cần tính vào Values."
+      ],
+      "menu": [
+        "Insert",
+        "PivotTable"
+      ],
+      "note": "Sửa dữ liệu nguồn xong, bấm chuột phải vào PivotTable rồi chọn Refresh để cập nhật."
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô bất kỳ trong bảng dữ liệu (dòng đầu phải là tiêu đề cột).",
+        "Chọn Insert > PivotTable, kiểm tra vùng dữ liệu, chọn New Worksheet rồi bấm OK.",
+        "Trong khung PivotTable Fields, kéo cột dùng để phân nhóm vào Rows.",
+        "Kéo cột số cần tính vào Values."
+      ],
+      "menu": [
+        "Insert",
+        "PivotTable"
+      ],
+      "note": "Sửa dữ liệu nguồn xong, cần Refresh để PivotTable cập nhật."
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu, gồm cả dòng tiêu đề.",
+        "Chọn Insert > Pivot table, chọn New sheet rồi bấm Create.",
+        "Trong khung Pivot table editor, bấm Add cạnh Rows và chọn cột để phân nhóm.",
+        "Bấm Add cạnh Values và chọn cột số cần tính."
+      ],
+      "menu": [
+        "Insert",
+        "Pivot table"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Báo lỗi tên trường PivotTable không hợp lệ.",
+        "fix": "Mọi cột trong vùng dữ liệu phải có tiêu đề, không để ô tiêu đề trống."
+      },
+      {
+        "problem": "Values chỉ đếm (Count) thay vì cộng.",
+        "fix": "Cột số có ô trống hoặc số lưu dạng chữ; sửa dữ liệu rồi đổi cách tính sang Sum."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+      "https://support.google.com/docs/answer/1272900",
+      "https://support.microsoft.com/en-us/excel/get-started/use-the-field-list-to-arrange-fields-in-a-pivottable",
+      "https://support.google.com/docs/answer/9330962"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-bieu-do-cot",
+    "app": "sheet",
+    "category": "Biểu đồ",
+    "title": "Vẽ biểu đồ cột",
+    "summary": "So sánh giá trị giữa các nhóm bằng biểu đồ cột.",
+    "keywords": [
+      "column chart",
+      "biểu đồ cột",
+      "vẽ biểu đồ",
+      "bar chart"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng dữ liệu, gồm cả tiêu đề và cột tên nhóm.",
+        "Chọn Insert > Insert Column or Bar Chart > Clustered Column.",
+        "Bấm vào Chart Title để sửa tên biểu đồ."
+      ],
+      "menu": [
+        "Insert",
+        "Insert Column or Bar Chart",
+        "Clustered Column"
+      ],
+      "shortcut": "Alt+F1",
+      "note": "Alt+F1 tạo nhanh biểu đồ theo kiểu mặc định (thường là biểu đồ cột)."
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng dữ liệu, gồm cả tiêu đề và cột tên nhóm.",
+        "Mở tab Insert, bấm biểu tượng biểu đồ cột và chọn Clustered Column.",
+        "Bấm vào Chart Title để sửa tên biểu đồ."
+      ],
+      "menu": [
+        "Insert",
+        "Clustered Column"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu, gồm cả tiêu đề.",
+        "Chọn Insert > Chart.",
+        "Trong Chart editor, mở tab Setup > Chart type và chọn Column chart."
+      ],
+      "menu": [
+        "Insert",
+        "Chart"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Trục ngang hiện số 1, 2, 3 thay vì tên nhóm.",
+        "fix": "Chọn cả cột tên khi vẽ, hoặc sửa vùng trục ngang trong phần chọn dữ liệu của biểu đồ."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/create-a-chart-from-start-to-finish",
+      "https://support.google.com/docs/answer/63824"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-bieu-do-duong",
+    "app": "sheet",
+    "category": "Biểu đồ",
+    "title": "Vẽ biểu đồ đường",
+    "summary": "Xem xu hướng tăng giảm theo thời gian.",
+    "keywords": [
+      "line chart",
+      "biểu đồ đường",
+      "biểu đồ xu hướng"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng dữ liệu có cột thời gian và cột giá trị.",
+        "Chọn Insert > Insert Line or Area Chart.",
+        "Chọn Line hoặc Line with Markers."
+      ],
+      "menu": [
+        "Insert",
+        "Insert Line or Area Chart",
+        "Line"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng dữ liệu có cột thời gian và cột giá trị.",
+        "Mở tab Insert, bấm biểu tượng biểu đồ đường.",
+        "Chọn Line hoặc Line with Markers."
+      ],
+      "menu": [
+        "Insert",
+        "Line"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu có cột thời gian và cột giá trị.",
+        "Chọn Insert > Chart.",
+        "Trong Chart editor, mở tab Setup > Chart type và chọn Line chart."
+      ],
+      "menu": [
+        "Insert",
+        "Chart"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Đường biểu đồ bị sắp xếp lộn xộn.",
+        "fix": "Sắp xếp dữ liệu theo thời gian tăng dần trước khi vẽ."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/create-a-chart-from-start-to-finish",
+      "https://support.google.com/docs/answer/63824"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-bieu-do-tron",
+    "app": "sheet",
+    "category": "Biểu đồ",
+    "title": "Vẽ biểu đồ tròn",
+    "summary": "Thể hiện tỷ trọng từng phần trong tổng.",
+    "keywords": [
+      "pie chart",
+      "biểu đồ tròn",
+      "biểu đồ phần trăm",
+      "tỷ lệ"
+    ],
+    "win": {
+      "steps": [
+        "Chọn một cột tên và một cột số dương.",
+        "Chọn Insert > Insert Pie or Doughnut Chart > Pie.",
+        "Bấm dấu + cạnh biểu đồ, bật Data Labels để hiện số hoặc phần trăm."
+      ],
+      "menu": [
+        "Insert",
+        "Insert Pie or Doughnut Chart",
+        "Pie"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn một cột tên và một cột số dương.",
+        "Mở tab Insert, bấm biểu tượng biểu đồ tròn và chọn Pie.",
+        "Mở tab Chart Design > Add Chart Element > Data Labels để hiện số liệu."
+      ],
+      "menu": [
+        "Insert",
+        "Pie"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn một cột tên và một cột số dương.",
+        "Chọn Insert > Chart.",
+        "Trong Chart editor, mở tab Setup > Chart type và chọn Pie chart."
+      ],
+      "menu": [
+        "Insert",
+        "Chart"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Biểu đồ quá nhiều lát, khó đọc.",
+        "fix": "Gộp các mục nhỏ thành nhóm Khác hoặc dùng biểu đồ cột."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/create-a-chart-from-start-to-finish",
+      "https://support.google.com/docs/answer/9143036",
+      "https://support.microsoft.com/en-us/excel/add-a-pie-chart",
+      "https://support.microsoft.com/en-us/office/add-or-remove-data-labels-in-a-chart"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-sparkline",
+    "app": "sheet",
+    "category": "Biểu đồ",
+    "title": "Vẽ biểu đồ mini trong ô (Sparkline)",
+    "summary": "Đặt một biểu đồ nhỏ ngay trong ô để xem xu hướng của từng dòng.",
+    "keywords": [
+      "sparkline",
+      "biểu đồ trong ô",
+      "biểu đồ mini"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô trống sẽ chứa biểu đồ mini.",
+        "Chọn Insert > Line trong nhóm Sparklines (hoặc Column, Win/Loss).",
+        "Nhập Data Range là vùng số liệu tương ứng rồi bấm OK."
+      ],
+      "menu": [
+        "Insert",
+        "Sparklines",
+        "Line"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng số liệu cần vẽ.",
+        "Chọn Insert > Sparklines, rồi chọn loại Line, Column hoặc Win/Loss.",
+        "Trong hộp thoại hiện ra, chọn ô hoặc vùng ô sẽ đặt biểu đồ mini rồi bấm OK."
+      ],
+      "menu": [
+        "Insert",
+        "Sparklines"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Bấm ô muốn đặt biểu đồ mini.",
+        "Gõ =SPARKLINE(B2:G2) (thay B2:G2 bằng vùng số liệu của dòng) rồi nhấn Enter.",
+        "Kéo công thức xuống cho các dòng còn lại."
+      ],
+      "formula": "=SPARKLINE(B2:G2)",
+      "note": "Muốn dạng cột, dùng =SPARKLINE(B2:G2,{\"charttype\",\"column\"}); dấu phân cách có thể khác tùy cài đặt vùng của bảng tính."
+    },
+    "errors": [
+      {
+        "problem": "Số dòng ô đích không khớp vùng dữ liệu (Excel).",
+        "fix": "Mỗi ô sparkline ứng với đúng một dòng hoặc một cột dữ liệu."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/use-sparklines-to-show-data-trends",
+      "https://support.google.com/docs/answer/3093289",
+      "https://support.microsoft.com/en-us/office/create-sparklines-da9555cd-56f8-41d5-895b-2e40ac58ec50"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-conditional-formatting",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Tô màu ô theo điều kiện",
+    "summary": "Tự đổi màu các ô đạt điều kiện, ví dụ doanh số lớn hơn một mức.",
+    "keywords": [
+      "conditional formatting",
+      "định dạng có điều kiện",
+      "tô màu tự động",
+      "tô màu theo giá trị"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng cần tô màu.",
+        "Chọn Home > Conditional Formatting > Highlight Cells Rules > Greater Than.",
+        "Nhập mức so sánh, chọn kiểu màu rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Conditional Formatting",
+        "Highlight Cells Rules"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng cần tô màu.",
+        "Chọn Home > Conditional Formatting > Highlight Cells Rules > Greater Than.",
+        "Nhập mức so sánh, chọn kiểu màu rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Conditional Formatting",
+        "Highlight Cells Rules"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng cần tô màu.",
+        "Chọn Format > Conditional formatting.",
+        "Ở Format cells if, chọn Greater than và nhập mức so sánh.",
+        "Chọn màu ở Formatting style rồi bấm Done."
+      ],
+      "menu": [
+        "Format",
+        "Conditional formatting"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Muốn bỏ tô màu.",
+        "fix": "Excel: Conditional Formatting > Clear Rules. Google Trang tính: mở Format > Conditional formatting rồi xóa quy tắc."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+      "https://support.google.com/docs/answer/78413",
+      "https://support.microsoft.com/en-us/excel/highlight-patterns-and-trends-with-conditional-formatting-in-excel-for-mac"
+    ]
+  },
+  {
+    "id": "bang-tinh-to-mau-trung-lap",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Tô màu dữ liệu bị trùng",
+    "summary": "Đánh dấu các giá trị xuất hiện nhiều lần để kiểm tra trước khi xóa.",
+    "keywords": [
+      "highlight duplicates",
+      "duplicate values",
+      "tìm dữ liệu trùng",
+      "tô màu trùng"
+    ],
+    "win": {
+      "steps": [
+        "Chọn cột hoặc vùng cần kiểm tra.",
+        "Chọn Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values.",
+        "Chọn màu tô rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Conditional Formatting",
+        "Highlight Cells Rules",
+        "Duplicate Values"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn cột hoặc vùng cần kiểm tra.",
+        "Chọn Home > Conditional Formatting > Highlight Cells Rules > Duplicate Values.",
+        "Chọn màu tô rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Conditional Formatting",
+        "Highlight Cells Rules",
+        "Duplicate Values"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng cần kiểm tra, ví dụ A2:A100.",
+        "Chọn Format > Conditional formatting.",
+        "Ở Format cells if, chọn Custom formula is.",
+        "Nhập =COUNTIF($A$2:$A$100,A2)>1, chọn màu tô rồi bấm Done."
+      ],
+      "menu": [
+        "Format",
+        "Conditional formatting"
+      ],
+      "formula": "=COUNTIF($A$2:$A$100,A2)>1"
+    },
+    "errors": [
+      {
+        "problem": "Hai giá trị giống nhau nhưng không được tô.",
+        "fix": "Kiểm tra khoảng trắng thừa; dùng hàm TRIM để làm sạch."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel",
+      "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",
+      "https://support.microsoft.com/en-us/excel/highlight-patterns-and-trends-with-conditional-formatting-in-excel-for-mac",
+      "https://support.google.com/docs/answer/78413"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-gop-o",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Gộp ô (Merge) và căn giữa tiêu đề",
+    "summary": "Gộp nhiều ô thành một ô lớn, thường dùng cho tiêu đề bảng.",
+    "keywords": [
+      "merge cells",
+      "merge and center",
+      "gộp ô",
+      "trộn ô",
+      "tách ô"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô liền nhau cần gộp.",
+        "Bấm Home > Merge & Center.",
+        "Muốn tách lại, chọn ô đã gộp, mở mũi tên cạnh Merge & Center và chọn Unmerge Cells."
+      ],
+      "menu": [
+        "Home",
+        "Merge & Center"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô liền nhau cần gộp.",
+        "Bấm Home > Merge & Center.",
+        "Muốn tách lại, chọn ô đã gộp, mở mũi tên cạnh Merge & Center và chọn Unmerge Cells."
+      ],
+      "menu": [
+        "Home",
+        "Merge & Center"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn các ô cần gộp.",
+        "Chọn Format > Merge cells rồi chọn kiểu gộp (ví dụ Merge all).",
+        "Muốn căn giữa, nhấn Ctrl+Shift+E (Windows) hoặc Cmd+Shift+E (Mac)."
+      ],
+      "menu": [
+        "Format",
+        "Merge cells"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Gộp ô bị mất dữ liệu.",
+        "fix": "Khi gộp chỉ giữ nội dung ô trên cùng bên trái; hãy chép dữ liệu ra chỗ khác trước."
+      },
+      {
+        "problem": "Không sắp xếp hoặc lọc được bảng.",
+        "fix": "Bỏ gộp ô trong vùng dữ liệu rồi thử lại."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/merge-and-unmerge-cells-in-excel-5cbd15d5-9375-4540-907f-c673a93fcedf",
+      "https://support.google.com/docs/answer/9060449",
+      "https://support.google.com/docs/answer/181110"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-xuong-dong-trong-o",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Xuống dòng trong ô (Wrap Text)",
+    "summary": "Cho chữ dài tự xuống dòng trong ô, hoặc chủ động ngắt dòng tại vị trí mong muốn.",
+    "keywords": [
+      "wrap text",
+      "xuống dòng trong ô",
+      "ngắt dòng",
+      "alt enter"
+    ],
+    "win": {
+      "steps": [
+        "Chọn ô hoặc cột có chữ dài.",
+        "Bấm Home > Wrap Text.",
+        "Muốn tự ngắt dòng, nhấp đúp vào ô, đặt con trỏ tại chỗ cần ngắt rồi nhấn Alt+Enter."
+      ],
+      "menu": [
+        "Home",
+        "Wrap Text"
+      ],
+      "shortcut": "Alt+Enter"
+    },
+    "mac": {
+      "steps": [
+        "Chọn ô hoặc cột có chữ dài.",
+        "Bấm Home > Wrap Text.",
+        "Muốn tự ngắt dòng, nhấp đúp vào ô, đặt con trỏ tại chỗ cần ngắt rồi nhấn Option+Return."
+      ],
+      "menu": [
+        "Home",
+        "Wrap Text"
+      ],
+      "shortcut": "Option+Return"
+    },
+    "google": {
+      "steps": [
+        "Chọn ô hoặc cột có chữ dài.",
+        "Chọn Format > Wrapping > Wrap.",
+        "Muốn tự ngắt dòng, nhấp đúp vào ô rồi nhấn Ctrl+Enter (Windows) hoặc Cmd+Enter (Mac)."
+      ],
+      "menu": [
+        "Format",
+        "Wrapping",
+        "Wrap"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Đã bật Wrap Text nhưng chữ vẫn bị che.",
+        "fix": "Chiều cao dòng đang cố định hoặc ô đã gộp; chỉnh lại chiều cao dòng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/wrap-text-in-a-cell-in-excel",
+      "https://support.google.com/docs/answer/46973",
+      "https://support.microsoft.com/en-us/office/wrap-text-in-a-cell-in-excel-for-mac-b453fd03-f18f-4912-953c-2073da563cf7",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/a/users/answer/9604139"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dinh-dang-so",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Định dạng số có dấu phân cách hàng nghìn và phần trăm",
+    "summary": "Hiển thị số dễ đọc mà không thay đổi giá trị thật trong ô.",
+    "keywords": [
+      "number format",
+      "định dạng số",
+      "dấu phân cách hàng nghìn",
+      "phần trăm",
+      "số thập phân"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô chứa số.",
+        "Nhấn Ctrl+1 để mở Format Cells, chọn tab Number.",
+        "Chọn Number, tích Use 1000 Separator, chỉnh số chữ số thập phân rồi bấm OK.",
+        "Với phần trăm, chọn mục Percentage."
+      ],
+      "menu": [
+        "Home",
+        "Number Format"
+      ],
+      "shortcut": "Ctrl+1"
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô chứa số.",
+        "Nhấn Cmd+1 để mở Format Cells, chọn tab Number.",
+        "Chọn Number, tích Use 1000 Separator, chỉnh số chữ số thập phân rồi bấm OK.",
+        "Với phần trăm, chọn mục Percentage."
+      ],
+      "menu": [
+        "Home",
+        "Number Format"
+      ],
+      "shortcut": "Cmd+1"
+    },
+    "google": {
+      "steps": [
+        "Chọn các ô chứa số.",
+        "Chọn Format > Number.",
+        "Chọn Number hoặc Percent; cần số chữ số thập phân khác thì chọn Custom number format."
+      ],
+      "menu": [
+        "Format",
+        "Number"
+      ],
+      "note": "Dấu phẩy hay dấu chấm ngăn hàng nghìn phụ thuộc Locale trong File > Settings."
+    },
+    "errors": [
+      {
+        "problem": "Đổi định dạng mà số không thay đổi.",
+        "fix": "Ô đang lưu số dạng chữ; chuyển lại thành số rồi định dạng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/56470",
+      "https://support.microsoft.com/en-us/office/show-or-hide-the-thousands-separator-b9f8aee0-ef50-42e5-8fd7-6e3ab1493876",
+      "https://support.microsoft.com/en-us/excel/format-numbers-as-percentages-in-excel",
+      "https://support.google.com/docs/answer/3094284"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dinh-dang-tien-te",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Định dạng tiền tệ (VND, USD)",
+    "summary": "Thêm ký hiệu tiền tệ cho cột số tiền mà vẫn tính toán được.",
+    "keywords": [
+      "currency format",
+      "định dạng tiền tệ",
+      "tiền việt nam đồng",
+      "vnd",
+      "accounting"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô số tiền.",
+        "Nhấn Ctrl+1, mở tab Number và chọn Currency.",
+        "Ở Symbol, chọn ₫ hoặc $, đặt số chữ số thập phân rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Number Format",
+        "Currency"
+      ],
+      "shortcut": "Ctrl+1"
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô số tiền.",
+        "Nhấn Cmd+1, mở tab Number và chọn Currency.",
+        "Ở Symbol, chọn ₫ hoặc $, đặt số chữ số thập phân rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Number Format",
+        "Currency"
+      ],
+      "shortcut": "Cmd+1"
+    },
+    "google": {
+      "steps": [
+        "Chọn các ô số tiền.",
+        "Chọn Format > Number > Custom currency.",
+        "Tìm loại tiền cần dùng (ví dụ Vietnamese Dong) rồi bấm Apply."
+      ],
+      "menu": [
+        "Format",
+        "Number",
+        "Custom currency"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Gõ kèm chữ đ hoặc VND khiến không cộng được.",
+        "fix": "Chỉ nhập số, dùng định dạng tiền tệ để hiện ký hiệu."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/56470",
+      "https://support.microsoft.com/en-us/excel/format-numbers-as-currency-in-excel"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dinh-dang-ngay",
+    "app": "sheet",
+    "category": "Định dạng",
+    "title": "Định dạng ngày theo kiểu dd/mm/yyyy",
+    "summary": "Đổi cách hiển thị ngày tháng trong ô.",
+    "keywords": [
+      "date format",
+      "định dạng ngày tháng",
+      "dd/mm/yyyy",
+      "đổi kiểu ngày"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô chứa ngày.",
+        "Nhấn Ctrl+1, mở tab Number và chọn Custom.",
+        "Gõ dd/mm/yyyy vào ô Type rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Number Format"
+      ],
+      "shortcut": "Ctrl+1"
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô chứa ngày.",
+        "Nhấn Cmd+1, mở tab Number và chọn Custom.",
+        "Gõ dd/mm/yyyy vào ô Type rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Number Format"
+      ],
+      "shortcut": "Cmd+1"
+    },
+    "google": {
+      "steps": [
+        "Chọn các ô chứa ngày.",
+        "Chọn Format > Number > Custom date and time.",
+        "Sắp xếp các thành phần theo thứ tự ngày/tháng/năm rồi bấm Apply."
+      ],
+      "menu": [
+        "Format",
+        "Number",
+        "Custom date and time"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Ngày không đổi kiểu dù đã định dạng.",
+        "fix": "Ô đang là chữ; kiểm tra thiết lập ngày của máy hoặc Locale của bảng tính rồi nhập lại."
+      },
+      {
+        "problem": "Ô hiện #####.",
+        "fix": "Kéo rộng cột ra."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/format-a-date-the-way-you-want-in-excel",
+      "https://support.google.com/docs/answer/56470"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-danh-sach-tha-xuong",
+    "app": "sheet",
+    "category": "Nhập liệu",
+    "title": "Tạo danh sách thả xuống trong ô",
+    "summary": "Cho người nhập chọn giá trị có sẵn để tránh gõ sai.",
+    "keywords": [
+      "dropdown list",
+      "data validation",
+      "danh sách thả xuống",
+      "list chọn trong ô"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô cần có danh sách chọn.",
+        "Chọn Data > Data Validation.",
+        "Ở tab Settings, mục Allow chọn List.",
+        "Trong Source, chọn vùng chứa danh sách hoặc gõ các mục cách nhau bằng dấu phẩy, rồi bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Data Validation"
+      ],
+      "note": "Dấu phân cách trong Source có thể là dấu chấm phẩy tùy thiết lập vùng của máy."
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô cần có danh sách chọn.",
+        "Chọn Data > Data Validation.",
+        "Ở tab Settings, mục Allow chọn List.",
+        "Trong Source, chọn vùng chứa danh sách hoặc gõ các mục cách nhau bằng dấu phẩy, rồi bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Data Validation"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn các ô cần có danh sách chọn.",
+        "Chọn Insert > Dropdown.",
+        "Nhập từng lựa chọn, hoặc đổi Criteria sang Dropdown from a range để lấy từ vùng ô.",
+        "Bấm Done."
+      ],
+      "menu": [
+        "Insert",
+        "Dropdown"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Nút Data Validation bị mờ.",
+        "fix": "Trang tính đang được bảo vệ hoặc chia sẻ kiểu cũ; bỏ bảo vệ trước."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells",
+      "https://support.google.com/docs/answer/186103"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-flash-fill",
+    "app": "sheet",
+    "category": "Nhập liệu",
+    "title": "Tách, ghép chữ tự động bằng Flash Fill",
+    "summary": "Excel đoán quy luật từ ví dụ bạn gõ và điền nốt cả cột.",
+    "keywords": [
+      "flash fill",
+      "smart fill",
+      "tách họ tên",
+      "ghép chữ tự động"
+    ],
+    "win": {
+      "steps": [
+        "Gõ kết quả mẫu vào ô đầu tiên của cột mới, ngay cạnh dữ liệu gốc.",
+        "Bấm ô ngay bên dưới ô mẫu.",
+        "Chọn Data > Flash Fill hoặc nhấn Ctrl+E."
+      ],
+      "menu": [
+        "Data",
+        "Flash Fill"
+      ],
+      "shortcut": "Ctrl+E"
+    },
+    "mac": {
+      "steps": [
+        "Gõ kết quả mẫu vào ô đầu tiên của cột mới, ngay cạnh dữ liệu gốc.",
+        "Bấm ô ngay bên dưới ô mẫu.",
+        "Chọn Data > Flash Fill hoặc nhấn Ctrl+E."
+      ],
+      "menu": [
+        "Data",
+        "Flash Fill"
+      ],
+      "shortcut": "Ctrl+E"
+    },
+    "google": {
+      "steps": [
+        "Gõ kết quả mẫu vào một hoặc vài ô đầu của cột cạnh dữ liệu gốc.",
+        "Chờ Trang tính gợi ý Smart Fill cho các ô còn lại.",
+        "Nhấn Ctrl+Shift+Y (Windows) hoặc Cmd+Shift+Y (Mac) để chấp nhận gợi ý."
+      ],
+      "note": "Gợi ý không phải lúc nào cũng xuất hiện; nếu đã tắt, bật lại trong Tools > Suggestion controls > Enable autocomplete."
+    },
+    "errors": [
+      {
+        "problem": "Flash Fill điền sai.",
+        "fix": "Gõ thêm một, hai ví dụ cho các trường hợp khác nhau rồi chạy lại."
+      },
+      {
+        "problem": "Dữ liệu gốc đổi nhưng kết quả không đổi.",
+        "fix": "Kết quả là giá trị tĩnh, cần chạy lại hoặc dùng công thức."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/using-flash-fill-in-excel",
+      "https://support.google.com/docs/answer/9914525"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dien-chuoi-tu-dong",
+    "app": "sheet",
+    "category": "Nhập liệu",
+    "title": "Điền dãy số, ngày tự động (AutoFill)",
+    "summary": "Kéo để điền nhanh số thứ tự, ngày, tháng liên tiếp.",
+    "keywords": [
+      "autofill",
+      "fill series",
+      "đánh số thứ tự",
+      "kéo công thức",
+      "điền ngày liên tiếp"
+    ],
+    "win": {
+      "steps": [
+        "Gõ hai giá trị đầu, ví dụ 1 và 2, vào hai ô liền nhau.",
+        "Chọn cả hai ô.",
+        "Kéo ô vuông nhỏ ở góc dưới bên phải xuống các ô cần điền.",
+        "Với dãy dài, gõ giá trị đầu rồi chọn Home > Fill > Series, đặt Step value và Stop value."
+      ],
+      "menu": [
+        "Home",
+        "Fill",
+        "Series"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Gõ hai giá trị đầu vào hai ô liền nhau.",
+        "Chọn cả hai ô.",
+        "Kéo ô vuông nhỏ ở góc dưới bên phải xuống các ô cần điền.",
+        "Với dãy dài, gõ giá trị đầu rồi chọn Home > Fill > Series."
+      ],
+      "menu": [
+        "Home",
+        "Fill",
+        "Series"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Gõ hai giá trị đầu vào hai ô liền nhau.",
+        "Chọn cả hai ô.",
+        "Kéo ô vuông màu xanh ở góc dưới bên phải xuống các ô cần điền."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Kéo xuống chỉ chép lại cùng một số.",
+        "fix": "Chọn ít nhất hai ô để xác định bước nhảy."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/enter-a-series-of-numbers-dates-or-other-items",
+      "https://support.google.com/docs/answer/75509"
+    ]
+  },
+  {
+    "id": "bang-tinh-co-dinh-dong-cot",
+    "app": "sheet",
+    "category": "Hàng và cột",
+    "title": "Cố định dòng tiêu đề và cột khi cuộn",
+    "summary": "Giữ tiêu đề luôn hiện khi cuộn bảng dài.",
+    "keywords": [
+      "freeze panes",
+      "cố định dòng",
+      "cố định cột",
+      "đóng băng tiêu đề"
+    ],
+    "win": {
+      "steps": [
+        "Bấm ô ngay dưới dòng và ngay bên phải cột muốn cố định (ví dụ B2).",
+        "Chọn View > Freeze Panes > Freeze Panes.",
+        "Chỉ cần giữ dòng đầu thì chọn Freeze Top Row; bỏ cố định bằng Unfreeze Panes."
+      ],
+      "menu": [
+        "View",
+        "Freeze Panes"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Bấm ô ngay dưới dòng và ngay bên phải cột muốn cố định (ví dụ B2).",
+        "Chọn View > Freeze Panes > Freeze Panes.",
+        "Chỉ cần giữ dòng đầu thì chọn Freeze Top Row; bỏ cố định bằng Unfreeze Panes."
+      ],
+      "menu": [
+        "View",
+        "Freeze Panes"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn một ô ở dòng hoặc cột cuối muốn cố định.",
+        "Chọn View > Freeze.",
+        "Chọn số dòng hoặc cột cần giữ, ví dụ 1 row; bỏ bằng No rows hoặc No columns."
+      ],
+      "menu": [
+        "View",
+        "Freeze"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Cố định sai vị trí.",
+        "fix": "Unfreeze rồi cuộn về đầu trang, chọn lại đúng ô trước khi cố định."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns",
+      "https://support.google.com/docs/answer/9060449",
+      "https://support.microsoft.com/en-us/excel/freeze-panes-to-lock-the-first-row-or-column-in-excel-for-mac"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-an-hien-dong-cot",
+    "app": "sheet",
+    "category": "Hàng và cột",
+    "title": "Ẩn và hiện lại dòng, cột",
+    "summary": "Tạm giấu dữ liệu chưa cần xem mà không xóa.",
+    "keywords": [
+      "hide rows",
+      "unhide",
+      "ẩn dòng",
+      "ẩn cột",
+      "hiện lại dòng bị ẩn"
+    ],
+    "win": {
+      "steps": [
+        "Bấm số dòng hoặc chữ cột cần ẩn (kéo để chọn nhiều).",
+        "Bấm chuột phải và chọn Hide.",
+        "Muốn hiện lại, chọn hai dòng hoặc cột hai bên chỗ bị ẩn, bấm chuột phải và chọn Unhide."
+      ],
+      "shortcut": "Ctrl+9",
+      "note": "Ctrl+9 ẩn dòng, Ctrl+0 ẩn cột."
+    },
+    "mac": {
+      "steps": [
+        "Bấm số dòng hoặc chữ cột cần ẩn (kéo để chọn nhiều).",
+        "Bấm chuột phải và chọn Hide.",
+        "Muốn hiện lại, chọn hai dòng hoặc cột hai bên chỗ bị ẩn, bấm chuột phải và chọn Unhide."
+      ],
+      "shortcut": "Ctrl+9",
+      "note": "Ctrl+9 ẩn dòng, Ctrl+0 ẩn cột."
+    },
+    "google": {
+      "steps": [
+        "Bấm số dòng hoặc chữ cột cần ẩn.",
+        "Bấm chuột phải và chọn Hide row hoặc Hide column.",
+        "Muốn hiện lại, bấm mũi tên xuất hiện tại chỗ dòng hoặc cột bị ẩn."
+      ],
+      "note": "Phím tắt ẩn dòng: Ctrl+Alt+9 (Windows), Cmd+Option+9 (Mac)."
+    },
+    "errors": [
+      {
+        "problem": "Không hiện lại được dòng 1 hoặc cột A.",
+        "fix": "Chọn toàn bộ trang tính rồi Unhide."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/hide-or-show-rows-or-columns",
+      "https://support.google.com/docs/answer/9060449",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/181110"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-nhom-dong-cot",
+    "app": "sheet",
+    "category": "Hàng và cột",
+    "title": "Nhóm dòng, cột để thu gọn và mở rộng",
+    "summary": "Gom chi tiết thành nhóm có nút +/− để thu gọn nhanh.",
+    "keywords": [
+      "group rows",
+      "outline",
+      "nhóm dòng",
+      "thu gọn dòng",
+      "gộp nhóm cột"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các dòng hoặc cột chi tiết cần gom.",
+        "Chọn Data > Group.",
+        "Bấm nút − hoặc + ở lề để thu gọn, mở rộng.",
+        "Bỏ nhóm bằng Data > Ungroup."
+      ],
+      "menu": [
+        "Data",
+        "Group"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn các dòng hoặc cột chi tiết cần gom.",
+        "Chọn Data > Group.",
+        "Bấm nút − hoặc + ở lề để thu gọn, mở rộng.",
+        "Bỏ nhóm bằng Data > Ungroup."
+      ],
+      "menu": [
+        "Data",
+        "Group"
+      ],
+      "shortcut": "Cmd+Shift+K"
+    },
+    "google": {
+      "steps": [
+        "Chọn các dòng hoặc cột cần gom.",
+        "Chọn View > Group rồi chọn Group rows hoặc Group columns.",
+        "Bấm nút − hoặc + để thu gọn, mở rộng.",
+        "Bỏ nhóm bằng View > Group > Ungroup."
+      ],
+      "menu": [
+        "View",
+        "Group"
+      ],
+      "note": "Phím tắt: Alt+Shift+Right (Windows), Option+Shift+Right (Mac)."
+    },
+    "errors": [
+      {
+        "problem": "Hai nhóm liền nhau bị gộp làm một.",
+        "fix": "Chừa một dòng tổng hoặc dòng trống giữa hai nhóm."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/outline-group-data-in-a-worksheet-08ce98c4-0063-4d42-8ac7-8278c49e9aff",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/9060449",
+      "https://support.google.com/docs/answer/181110"
+    ]
+  },
+  {
+    "id": "bang-tinh-sap-xep",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Sắp xếp dữ liệu theo một hoặc nhiều cột",
+    "summary": "Xếp bảng tăng dần, giảm dần mà vẫn giữ đúng từng dòng.",
+    "keywords": [
+      "sort",
+      "sắp xếp",
+      "sắp xếp tăng dần",
+      "sắp xếp theo tên"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô trong bảng dữ liệu.",
+        "Chọn Data > Sort.",
+        "Tích My data has headers, chọn cột ở Sort by và thứ tự ở Order.",
+        "Cần thêm tiêu chí thì bấm Add Level, rồi bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Sort"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô trong bảng dữ liệu.",
+        "Chọn Data > Sort.",
+        "Tích My list has headers, chọn cột cần sắp xếp và thứ tự ở Order.",
+        "Cần thêm tiêu chí thì bấm Add Level, rồi bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Sort"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn toàn bộ vùng dữ liệu, gồm cả tiêu đề.",
+        "Chọn Data > Sort range > Advanced range sorting options.",
+        "Tích Data has header row, chọn cột và thứ tự A → Z hoặc Z → A.",
+        "Bấm Sort."
+      ],
+      "menu": [
+        "Data",
+        "Sort range"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Chỉ một cột đổi vị trí, dữ liệu bị lệch dòng.",
+        "fix": "Nhấn Undo, chọn cả bảng hoặc chọn Expand the selection khi Excel hỏi."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/sort-data-in-a-range-or-table-in-excel",
+      "https://support.google.com/docs/answer/3540681",
+      "https://support.microsoft.com/en-us/excel/sort-a-list-of-data-in-excel-for-mac"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-loc-du-lieu",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Lọc dữ liệu (Filter)",
+    "summary": "Chỉ hiện các dòng đạt điều kiện, các dòng khác được tạm ẩn.",
+    "keywords": [
+      "filter",
+      "lọc dữ liệu",
+      "autofilter",
+      "lọc theo điều kiện"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô trong bảng có dòng tiêu đề.",
+        "Chọn Data > Filter.",
+        "Bấm mũi tên ở tiêu đề cột, chọn giá trị hoặc điều kiện cần lọc.",
+        "Bấm Data > Clear để hiện lại tất cả."
+      ],
+      "menu": [
+        "Data",
+        "Filter"
+      ],
+      "shortcut": "Ctrl+Shift+L"
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô trong bảng có dòng tiêu đề.",
+        "Chọn Data > Filter.",
+        "Bấm mũi tên ở tiêu đề cột, chọn giá trị hoặc điều kiện cần lọc.",
+        "Xóa bộ lọc để hiện lại tất cả."
+      ],
+      "menu": [
+        "Data",
+        "Filter"
+      ],
+      "shortcut": "Cmd+Shift+F"
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu có dòng tiêu đề.",
+        "Chọn Data > Create a filter.",
+        "Bấm biểu tượng lọc ở tiêu đề cột để chọn theo giá trị hoặc điều kiện.",
+        "Tắt bằng Data > Remove filter."
+      ],
+      "menu": [
+        "Data",
+        "Create a filter"
+      ],
+      "note": "Khi nhiều người cùng làm, dùng Filter view để không ảnh hưởng người khác."
+    },
+    "errors": [
+      {
+        "problem": "Bộ lọc bỏ sót các dòng cuối.",
+        "fix": "Có dòng trống chen giữa; chọn cả vùng dữ liệu trước khi bật lọc."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/3540681"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-xoa-trung-lap",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Xóa dòng dữ liệu trùng",
+    "summary": "Loại bỏ các dòng lặp lại, chỉ giữ một bản.",
+    "keywords": [
+      "remove duplicates",
+      "xóa trùng",
+      "lọc trùng",
+      "xóa dữ liệu lặp"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô trong bảng dữ liệu (nên sao lưu trước).",
+        "Chọn Data > Remove Duplicates.",
+        "Tích các cột dùng để so trùng.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Remove Duplicates"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô trong bảng dữ liệu (nên sao lưu trước).",
+        "Chọn Data > Remove Duplicates.",
+        "Tích các cột dùng để so trùng.",
+        "Bấm OK."
+      ],
+      "menu": [
+        "Data",
+        "Remove Duplicates"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu.",
+        "Chọn Data > Data cleanup > Remove duplicates.",
+        "Tích Data has header row nếu có tiêu đề, chọn cột cần so sánh.",
+        "Bấm Remove duplicates."
+      ],
+      "menu": [
+        "Data",
+        "Data cleanup",
+        "Remove duplicates"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Xóa nhầm dòng.",
+        "fix": "Nhấn Undo ngay, rồi chọn thêm cột để so trùng chính xác hơn."
+      },
+      {
+        "problem": "Excel không cho xóa trùng.",
+        "fix": "Bỏ outline hoặc subtotal trong vùng dữ liệu trước."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/find-and-remove-duplicates",
+      "https://support.microsoft.com/en-us/excel/filter-for-or-remove-duplicate-values",
+      "https://support.google.com/docs/answer/6325535"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-tach-cot",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Tách một cột thành nhiều cột (Text to Columns)",
+    "summary": "Chia nội dung trong một cột theo dấu phẩy, khoảng trắng hoặc ký tự khác.",
+    "keywords": [
+      "text to columns",
+      "split text",
+      "tách cột",
+      "tách họ và tên"
+    ],
+    "win": {
+      "steps": [
+        "Chọn cột cần tách và bảo đảm bên phải còn đủ cột trống.",
+        "Chọn Data > Text to Columns.",
+        "Chọn Delimited rồi bấm Next.",
+        "Tích dấu ngăn cách (Comma, Space...) rồi bấm Finish."
+      ],
+      "menu": [
+        "Data",
+        "Text to Columns"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn cột cần tách và bảo đảm bên phải còn đủ cột trống.",
+        "Chọn Data > Text to Columns.",
+        "Chọn Delimited rồi bấm Next.",
+        "Tích dấu ngăn cách (Comma, Space...) rồi bấm Finish."
+      ],
+      "menu": [
+        "Data",
+        "Text to Columns"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn cột cần tách và bảo đảm bên phải còn đủ cột trống.",
+        "Chọn Data > Split text to columns.",
+        "Chọn dấu ngăn cách ở ô Separator hiện ra."
+      ],
+      "menu": [
+        "Data",
+        "Split text to columns"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Dữ liệu ở cột bên phải bị ghi đè.",
+        "fix": "Chèn thêm cột trống trước khi tách."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/split-text-into-different-columns-with-the-convert-text-to-columns-wizard",
+      "https://support.google.com/docs/answer/6325535"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dat-ten-vung",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Đặt tên cho vùng ô (Named Range)",
+    "summary": "Gọi vùng dữ liệu bằng tên để công thức dễ đọc.",
+    "keywords": [
+      "named range",
+      "define name",
+      "đặt tên vùng",
+      "name manager"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng ô cần đặt tên.",
+        "Chọn Formulas > Define Name.",
+        "Nhập tên không có dấu cách, ví dụ DoanhThu, rồi bấm OK.",
+        "Dùng tên trong công thức, ví dụ =SUM(DoanhThu)."
+      ],
+      "menu": [
+        "Formulas",
+        "Define Name"
+      ],
+      "note": "Cách nhanh: chọn vùng, gõ tên vào Name Box bên trái thanh công thức rồi nhấn Enter."
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng ô cần đặt tên.",
+        "Chọn Formulas > Define Name.",
+        "Nhập tên không có dấu cách, ví dụ DoanhThu, rồi bấm OK.",
+        "Dùng tên trong công thức, ví dụ =SUM(DoanhThu)."
+      ],
+      "menu": [
+        "Formulas",
+        "Define Name"
+      ],
+      "note": "Cũng có thể gõ tên vào Name Box rồi nhấn Return."
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng ô cần đặt tên.",
+        "Chọn Data > Named ranges.",
+        "Nhập tên không có dấu cách rồi bấm Done.",
+        "Dùng tên trong công thức, ví dụ =SUM(DoanhThu)."
+      ],
+      "menu": [
+        "Data",
+        "Named ranges"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Tên không hợp lệ.",
+        "fix": "Không dùng dấu cách, không bắt đầu bằng số, không đặt giống địa chỉ ô như A1."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/define-and-use-names-in-formulas",
+      "https://support.google.com/docs/answer/63175",
+      "https://support.microsoft.com/en-us/excel/functions/lambda-function"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-tao-table",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Chuyển dữ liệu thành bảng (Table)",
+    "summary": "Bảng có sẵn định dạng, bộ lọc và tự mở rộng khi thêm dữ liệu.",
+    "keywords": [
+      "table",
+      "format as table",
+      "tạo bảng",
+      "convert to table"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô trong vùng dữ liệu.",
+        "Chọn Insert > Table hoặc nhấn Ctrl+T.",
+        "Kiểm tra vùng, tích My table has headers rồi bấm OK."
+      ],
+      "menu": [
+        "Insert",
+        "Table"
+      ],
+      "shortcut": "Ctrl+T"
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô trong vùng dữ liệu.",
+        "Chọn Insert > Table hoặc nhấn Cmd+T.",
+        "Kiểm tra vùng, tích My table has headers rồi bấm OK."
+      ],
+      "menu": [
+        "Insert",
+        "Table"
+      ],
+      "shortcut": "Cmd+T"
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng dữ liệu, gồm cả tiêu đề.",
+        "Chọn Format > Convert to table.",
+        "Đặt tên bảng và chọn kiểu dữ liệu cho cột nếu cần."
+      ],
+      "menu": [
+        "Format",
+        "Convert to table"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Excel tự thêm dòng Column1, Column2.",
+        "fix": "Tích ô My table has headers khi tạo bảng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/create-and-format-tables",
+      "https://support.google.com/docs/answer/14239833",
+      "https://support.microsoft.com/en-us/excel/insert-a-table",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-slicer",
+    "app": "sheet",
+    "category": "Dữ liệu",
+    "title": "Thêm nút lọc trực quan (Slicer)",
+    "summary": "Lọc bảng hoặc PivotTable bằng cách bấm nút.",
+    "keywords": [
+      "slicer",
+      "bộ lọc dạng nút",
+      "lọc pivot table",
+      "dashboard"
+    ],
+    "win": {
+      "steps": [
+        "Bấm một ô trong Table hoặc PivotTable.",
+        "Chọn Insert > Slicer.",
+        "Tích các cột muốn lọc rồi bấm OK.",
+        "Bấm vào nút trên slicer để lọc."
+      ],
+      "menu": [
+        "Insert",
+        "Slicer"
+      ],
+      "note": "Vùng dữ liệu thường cần chuyển thành Table trước."
+    },
+    "mac": {
+      "steps": [
+        "Bấm một ô trong Table hoặc PivotTable.",
+        "Chọn Insert > Slicer.",
+        "Tích các cột muốn lọc rồi bấm OK.",
+        "Bấm vào nút trên slicer để lọc."
+      ],
+      "menu": [
+        "Insert",
+        "Slicer"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn biểu đồ, PivotTable hoặc vùng dữ liệu cần lọc.",
+        "Chọn Data > Add a slicer.",
+        "Chọn cột ở khung bên phải, rồi bấm vào slicer để lọc."
+      ],
+      "menu": [
+        "Data",
+        "Add a slicer"
+      ],
+      "note": "Mỗi slicer lọc một cột; thêm nhiều slicer để lọc nhiều cột."
+    },
+    "errors": [
+      {
+        "problem": "Nút Slicer bị mờ (Excel).",
+        "fix": "Chuyển dữ liệu thành Table hoặc chọn ô trong PivotTable."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/use-slicers-to-filter-data",
+      "https://support.google.com/docs/answer/9245556"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-tim-va-thay-the",
+    "app": "sheet",
+    "category": "Sao chép và tìm kiếm",
+    "title": "Tìm và thay thế dữ liệu hàng loạt",
+    "summary": "Đổi một chuỗi ký tự ở nhiều ô cùng lúc.",
+    "keywords": [
+      "find and replace",
+      "tìm và thay thế",
+      "ctrl h",
+      "sửa hàng loạt"
+    ],
+    "win": {
+      "steps": [
+        "Nhấn Ctrl+H để mở Find and Replace.",
+        "Nhập nội dung cần tìm ở Find what và nội dung mới ở Replace with.",
+        "Bấm Replace để đổi từng ô hoặc Replace All để đổi tất cả."
+      ],
+      "menu": [
+        "Home",
+        "Find & Select",
+        "Replace"
+      ],
+      "shortcut": "Ctrl+H"
+    },
+    "mac": {
+      "steps": [
+        "Nhấn Ctrl+H để mở hộp thoại Replace.",
+        "Nhập nội dung cần tìm và nội dung thay thế.",
+        "Bấm Replace hoặc Replace All."
+      ],
+      "menu": [
+        "Home",
+        "Find & Select",
+        "Replace"
+      ],
+      "shortcut": "Ctrl+H"
+    },
+    "google": {
+      "steps": [
+        "Chọn Edit > Find and replace.",
+        "Nhập nội dung ở Find và Replace with, chọn phạm vi ở Search.",
+        "Bấm Replace hoặc Replace all."
+      ],
+      "menu": [
+        "Edit",
+        "Find and replace"
+      ],
+      "note": "Phím tắt: Ctrl+H (Windows), Cmd+Shift+H (Mac)."
+    },
+    "errors": [
+      {
+        "problem": "Thay nhầm cả phần nằm trong từ khác.",
+        "fix": "Bật Match entire cell contents (Excel: trong Options; Google: Match entire cell contents)."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/find-or-replace-text-and-numbers-on-a-worksheet",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/62754"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-dan-gia-tri",
+    "app": "sheet",
+    "category": "Sao chép và tìm kiếm",
+    "title": "Dán chỉ lấy giá trị, bỏ công thức",
+    "summary": "Chép kết quả của công thức sang chỗ khác dưới dạng số hoặc chữ cố định.",
+    "keywords": [
+      "paste values",
+      "paste special",
+      "dán giá trị",
+      "bỏ công thức giữ số"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng cần chép rồi nhấn Ctrl+C.",
+        "Bấm ô đích.",
+        "Nhấn Ctrl+Alt+V, chọn Values rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Paste",
+        "Values"
+      ],
+      "shortcut": "Ctrl+Alt+V"
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng cần chép rồi nhấn Cmd+C.",
+        "Bấm ô đích.",
+        "Nhấn Cmd+Ctrl+V, chọn Values rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Paste",
+        "Paste Values"
+      ],
+      "shortcut": "Cmd+Ctrl+V"
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng cần chép và sao chép.",
+        "Bấm ô đích.",
+        "Chọn Edit > Paste special > Values only."
+      ],
+      "menu": [
+        "Edit",
+        "Paste special",
+        "Values only"
+      ],
+      "note": "Phím tắt: Ctrl+Shift+V (Windows), Cmd+Shift+V (Mac)."
+    },
+    "errors": [
+      {
+        "problem": "Dán xong vẫn là công thức.",
+        "fix": "Dùng đúng lệnh dán giá trị thay vì Ctrl+V thường."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/paste-options",
+      "https://support.google.com/docs/answer/181110",
+      "https://support.microsoft.com/en-us/excel/copy-and-paste-specific-cell-content-in-excel-for-mac",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/161768"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-xoay-hang-thanh-cot",
+    "app": "sheet",
+    "category": "Sao chép và tìm kiếm",
+    "title": "Đổi hàng thành cột (Transpose)",
+    "summary": "Xoay bảng khi dán: dữ liệu theo hàng thành theo cột và ngược lại.",
+    "keywords": [
+      "transpose",
+      "chuyển hàng thành cột",
+      "xoay bảng",
+      "đảo dòng cột"
+    ],
+    "win": {
+      "steps": [
+        "Chọn vùng cần xoay rồi nhấn Ctrl+C.",
+        "Bấm một ô trống nằm ngoài vùng gốc.",
+        "Nhấn Ctrl+Alt+V, tích Transpose rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Paste",
+        "Transpose"
+      ],
+      "shortcut": "Ctrl+Alt+V"
+    },
+    "mac": {
+      "steps": [
+        "Chọn vùng cần xoay rồi nhấn Cmd+C.",
+        "Bấm một ô trống nằm ngoài vùng gốc.",
+        "Nhấn Cmd+Ctrl+V, tích Transpose rồi bấm OK."
+      ],
+      "menu": [
+        "Home",
+        "Paste",
+        "Paste Special"
+      ],
+      "shortcut": "Cmd+Ctrl+V"
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng cần xoay và sao chép.",
+        "Bấm một ô trống nằm ngoài vùng gốc.",
+        "Chọn Edit > Paste special > Transposed."
+      ],
+      "menu": [
+        "Edit",
+        "Paste special",
+        "Transposed"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Excel báo vùng dán chồng lên vùng chép.",
+        "fix": "Chọn ô đích cách xa vùng gốc."
+      },
+      {
+        "problem": "Dữ liệu gốc đổi nhưng bản xoay không đổi.",
+        "fix": "Dùng hàm TRANSPOSE nếu cần cập nhật tự động."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/paste-options",
+      "https://support.microsoft.com/en-us/excel/functions/transpose-function",
+      "https://support.google.com/docs/answer/161768",
+      "https://support.microsoft.com/en-us/excel/copy-and-paste-specific-cell-content-in-excel-for-mac"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-khoa-trang-tinh",
+    "app": "sheet",
+    "category": "Bảo vệ",
+    "title": "Khóa trang tính không cho sửa",
+    "summary": "Ngăn người khác vô tình sửa hoặc xóa dữ liệu trên một sheet.",
+    "keywords": [
+      "protect sheet",
+      "khóa sheet",
+      "đặt mật khẩu sheet",
+      "chống sửa"
+    ],
+    "win": {
+      "steps": [
+        "Mở tab Review.",
+        "Bấm Protect Sheet.",
+        "Nhập mật khẩu (có thể để trống) và chọn thao tác người khác được phép làm.",
+        "Bấm OK, nhập lại mật khẩu nếu được hỏi."
+      ],
+      "menu": [
+        "Review",
+        "Protect Sheet"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Mở tab Review.",
+        "Bấm Protect Sheet.",
+        "Nhập mật khẩu (có thể để trống) và chọn thao tác người khác được phép làm.",
+        "Bấm OK, nhập lại mật khẩu nếu được hỏi."
+      ],
+      "menu": [
+        "Review",
+        "Protect Sheet"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn Data > Protect sheets and ranges.",
+        "Bấm Add a sheet or range, chọn tab Sheet và chọn trang cần khóa.",
+        "Bấm Set permissions.",
+        "Chọn người được sửa rồi bấm Done."
+      ],
+      "menu": [
+        "Data",
+        "Protect sheets and ranges"
+      ],
+      "note": "Google Trang tính phân quyền theo tài khoản, không dùng mật khẩu."
+    },
+    "errors": [
+      {
+        "problem": "Quên mật khẩu mở khóa (Excel).",
+        "fix": "Excel không khôi phục được mật khẩu; hãy lưu mật khẩu ở nơi an toàn."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/protect-a-worksheet",
+      "https://support.microsoft.com/en-us/office/protect-a-worksheet-in-mac-9ef52175-aaeb-4471-88d7-acdad93819c5",
+      "https://support.google.com/docs/answer/1218656"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-khoa-vung-o",
+    "app": "sheet",
+    "category": "Bảo vệ",
+    "title": "Chỉ khóa một số ô, cho sửa các ô còn lại",
+    "summary": "Giữ nguyên công thức và tiêu đề, người dùng chỉ nhập được vào ô cho phép.",
+    "keywords": [
+      "protect range",
+      "khóa ô",
+      "khóa công thức",
+      "lock cells"
+    ],
+    "win": {
+      "steps": [
+        "Chọn các ô được phép sửa.",
+        "Nhấn Ctrl+1, mở tab Protection, bỏ tích Locked rồi bấm OK.",
+        "Chọn Review > Protect Sheet.",
+        "Đặt mật khẩu nếu cần rồi bấm OK."
+      ],
+      "menu": [
+        "Review",
+        "Protect Sheet"
+      ],
+      "note": "Mọi ô mặc định đều Locked, nhưng chỉ có tác dụng sau khi Protect Sheet."
+    },
+    "mac": {
+      "steps": [
+        "Chọn các ô được phép sửa.",
+        "Nhấn Cmd+1, mở tab Protection, bỏ tích Locked rồi bấm OK.",
+        "Chọn Review > Protect Sheet.",
+        "Đặt mật khẩu nếu cần rồi bấm OK."
+      ],
+      "menu": [
+        "Review",
+        "Protect Sheet"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn vùng cần khóa.",
+        "Chọn Data > Protect sheets and ranges.",
+        "Bấm Add a sheet or range, kiểm tra vùng rồi bấm Set permissions.",
+        "Chọn người được sửa rồi bấm Done."
+      ],
+      "menu": [
+        "Data",
+        "Protect sheets and ranges"
+      ],
+      "note": "Ngược với Excel: ở đây bạn chọn vùng cần khóa, không phải vùng được sửa."
+    },
+    "errors": [
+      {
+        "problem": "Đã bỏ Locked nhưng ô khác vẫn sửa được (Excel).",
+        "fix": "Chưa bật Protect Sheet."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/lock-cells-to-protect-them-in-excel",
+      "https://support.microsoft.com/en-us/excel/lock-cells-to-protect-them-in-excel-for-mac",
+      "https://support.google.com/docs/answer/1218656"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-in-vua-mot-trang",
+    "app": "sheet",
+    "category": "In ấn",
+    "title": "In bảng tính vừa một trang",
+    "summary": "Thu nhỏ để toàn bộ bảng nằm gọn trên một tờ giấy.",
+    "keywords": [
+      "fit to page",
+      "scale to fit",
+      "in vừa một trang",
+      "in excel bị tràn trang"
+    ],
+    "win": {
+      "steps": [
+        "Mở tab Page Layout.",
+        "Ở nhóm Scale to Fit, đặt Width là 1 page và Height là 1 page.",
+        "Nhấn Ctrl+P để xem trước rồi in."
+      ],
+      "menu": [
+        "Page Layout",
+        "Scale to Fit"
+      ],
+      "note": "Bảng dài: chỉ đặt Width là 1 page, để Height là Automatic."
+    },
+    "mac": {
+      "steps": [
+        "Mở tab Page Layout và bấm Page Setup.",
+        "Ở mục Scaling, chọn Fit to và nhập 1 cho cả chiều rộng và chiều cao.",
+        "Bấm OK, rồi chọn File > Print."
+      ],
+      "menu": [
+        "Page Layout",
+        "Page Setup"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn File > Print.",
+        "Ở mục Scale, chọn Fit to page.",
+        "Đổi Page orientation sang Landscape nếu bảng rộng.",
+        "Bấm Next rồi in."
+      ],
+      "menu": [
+        "File",
+        "Print"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Chữ in ra quá nhỏ.",
+        "fix": "Chỉ ép vừa chiều rộng, chuyển khổ ngang hoặc thu hẹp lề."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/scale-a-worksheet",
+      "https://support.microsoft.com/en-us/excel/print-a-sheet-on-just-one-page-in-excel-for-mac",
+      "https://support.google.com/docs/answer/7663148"
+    ]
+  },
+  {
+    "id": "bang-tinh-lap-tieu-de-khi-in",
+    "app": "sheet",
+    "category": "In ấn",
+    "title": "Lặp dòng tiêu đề trên mọi trang khi in",
+    "summary": "Trang nào in ra cũng có dòng tên cột.",
+    "keywords": [
+      "print titles",
+      "repeat rows",
+      "lặp tiêu đề khi in",
+      "in tiêu đề mỗi trang"
+    ],
+    "win": {
+      "steps": [
+        "Mở tab Page Layout và bấm Print Titles.",
+        "Ở tab Sheet, bấm vào ô Rows to repeat at top.",
+        "Chọn dòng tiêu đề (ví dụ $1:$1).",
+        "Bấm OK rồi xem trước khi in."
+      ],
+      "menu": [
+        "Page Layout",
+        "Print Titles"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Mở tab Page Layout và bấm Print Titles.",
+        "Ở tab Sheet, bấm vào ô Rows to repeat at top.",
+        "Chọn dòng tiêu đề (ví dụ $1:$1).",
+        "Bấm OK rồi xem trước khi in."
+      ],
+      "menu": [
+        "Page Layout",
+        "Print Titles"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Cố định dòng tiêu đề bằng View > Freeze > 1 row.",
+        "Chọn File > Print.",
+        "Mở mục Headers & footers.",
+        "Tích Repeat frozen rows, rồi bấm Next để in."
+      ],
+      "menu": [
+        "File",
+        "Print",
+        "Headers & footers"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Nút Print Titles bị mờ (Excel).",
+        "fix": "Thoát chế độ sửa ô, bỏ chọn biểu đồ và kiểm tra máy đã cài máy in."
+      },
+      {
+        "problem": "Repeat frozen rows không chọn được (Google).",
+        "fix": "Cần cố định dòng tiêu đề trước."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/print-rows-with-column-headers-on-top-of-every-page",
+      "https://support.google.com/docs/answer/7663148"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-binh-luan",
+    "app": "sheet",
+    "category": "Chia sẻ và tệp",
+    "title": "Thêm bình luận vào ô",
+    "summary": "Ghi chú, trao đổi với người khác ngay trên ô dữ liệu.",
+    "keywords": [
+      "comment",
+      "bình luận",
+      "ghi chú ô",
+      "note"
+    ],
+    "win": {
+      "steps": [
+        "Bấm chuột phải vào ô.",
+        "Chọn New Comment.",
+        "Gõ nội dung rồi bấm nút gửi."
+      ],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
+      "shortcut": "Ctrl+Shift+F2",
+      "note": "New Note (Shift+F2) tạo ghi chú đơn giản, không có trả lời qua lại."
+    },
+    "mac": {
+      "steps": [
+        "Bấm chuột phải (hoặc Control + bấm) vào ô.",
+        "Chọn New Comment.",
+        "Gõ nội dung rồi bấm nút gửi."
+      ],
+      "menu": [
+        "Review",
+        "New Comment"
+      ],
+      "shortcut": "Cmd+Shift+F2"
+    },
+    "google": {
+      "steps": [
+        "Chọn ô cần bình luận.",
+        "Chọn Insert > Comment.",
+        "Gõ nội dung (gõ @ kèm email để nhắc người khác) rồi bấm Comment."
+      ],
+      "menu": [
+        "Insert",
+        "Comment"
+      ],
+      "note": "Phím tắt: Ctrl+Alt+M (Windows), Cmd+Option+M (Mac)."
+    },
+    "errors": [
+      {
+        "problem": "Bình luận không hiện khi in.",
+        "fix": "Với Excel, bật in Comments trong Page Setup; với bản in cần giữ nguyên vị trí, dùng Note."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/insert-comments-and-notes-in-excel",
+      "https://support.google.com/docs/answer/65129"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-nhap-file-csv",
+    "app": "sheet",
+    "category": "Chia sẻ và tệp",
+    "title": "Nhập file CSV không lỗi tiếng Việt",
+    "summary": "Đưa dữ liệu từ tệp .csv vào bảng tính và tách đúng cột.",
+    "keywords": [
+      "import csv",
+      "mở file csv",
+      "lỗi font csv",
+      "nhập dữ liệu từ text"
+    ],
+    "win": {
+      "steps": [
+        "Chọn Data > From Text/CSV.",
+        "Chọn tệp .csv rồi bấm Import.",
+        "Ở File Origin chọn bảng mã Unicode (UTF-8) và kiểm tra Delimiter.",
+        "Bấm Load."
+      ],
+      "menu": [
+        "Data",
+        "From Text/CSV"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn Data > Get Data > From File > From Text/CSV.",
+        "Chọn tệp rồi bấm Import.",
+        "Ở màn hình xem trước, kiểm tra tiếng Việt hiển thị đúng và dữ liệu tách đúng cột.",
+        "Bấm Load."
+      ],
+      "menu": [
+        "Data",
+        "Get Data",
+        "From Text/CSV"
+      ],
+      "note": "Tên mục có thể khác đôi chút tùy phiên bản Excel cho Mac."
+    },
+    "google": {
+      "steps": [
+        "Chọn File > Import.",
+        "Mở tab Upload và chọn tệp .csv.",
+        "Chọn Import location và Separator type.",
+        "Bấm Import data."
+      ],
+      "menu": [
+        "File",
+        "Import"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Chữ tiếng Việt bị lỗi font.",
+        "fix": "Nhập qua lệnh Import và chọn UTF-8, không mở trực tiếp bằng cách nhấp đúp."
+      },
+      {
+        "problem": "Tất cả dữ liệu dồn vào một cột.",
+        "fix": "Đổi dấu phân cách sang dấu phẩy, chấm phẩy hoặc tab cho đúng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/import-data-from-a-csv-html-or-text-file",
+      "https://support.google.com/a/users/answer/13046755",
+      "https://support.microsoft.com/en-us/excel/opening-csv-utf-8-files-correctly-in-excel"
+    ]
+  },
+  {
+    "id": "bang-tinh-chia-se-lam-viec-chung",
+    "app": "sheet",
+    "category": "Chia sẻ và tệp",
+    "title": "Chia sẻ và cùng chỉnh sửa bảng tính",
+    "summary": "Mời người khác xem hoặc sửa cùng lúc trên một tệp.",
+    "keywords": [
+      "share",
+      "co-authoring",
+      "chia sẻ file",
+      "làm việc nhóm",
+      "nhiều người cùng sửa"
+    ],
+    "win": {
+      "steps": [
+        "Lưu tệp lên OneDrive hoặc SharePoint.",
+        "Bấm nút Share ở góc trên bên phải.",
+        "Nhập email người nhận và chọn quyền xem hoặc sửa.",
+        "Bấm Send hoặc Copy link."
+      ],
+      "menu": [
+        "Share"
+      ],
+      "note": "Sửa đồng thời cần Excel cho Microsoft 365 và nên bật AutoSave."
+    },
+    "mac": {
+      "steps": [
+        "Lưu tệp lên OneDrive hoặc SharePoint.",
+        "Bấm nút Share ở góc trên bên phải.",
+        "Nhập email người nhận và chọn quyền xem hoặc sửa.",
+        "Bấm Send hoặc Copy link."
+      ],
+      "menu": [
+        "Share"
+      ],
+      "note": "Sửa đồng thời cần Excel cho Microsoft 365 và nên bật AutoSave."
+    },
+    "google": {
+      "steps": [
+        "Bấm nút Share ở góc trên bên phải.",
+        "Nhập email người nhận.",
+        "Chọn quyền Viewer, Commenter hoặc Editor.",
+        "Bấm Send."
+      ],
+      "menu": [
+        "Share"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Không cùng sửa được (Excel).",
+        "fix": "Kiểm tra tệp có ở OneDrive/SharePoint, đúng định dạng .xlsx và đã bật AutoSave."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring",
+      "https://support.google.com/docs/answer/2494822",
+      "https://support.microsoft.com/en-us/office/share-your-excel-workbook-with-others-8d8a52bb-03c3-4933-ab6c-330aabf1e589"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bang-tinh-xuat-pdf",
+    "app": "sheet",
+    "category": "Chia sẻ và tệp",
+    "title": "Xuất bảng tính ra PDF",
+    "summary": "Lưu thành tệp PDF để gửi đi mà không bị lệch định dạng.",
+    "keywords": [
+      "export pdf",
+      "lưu pdf",
+      "xuất pdf",
+      "save as pdf"
+    ],
+    "win": {
+      "steps": [
+        "Chỉnh bố cục trang cho vừa trước khi xuất.",
+        "Chọn File > Save As, chọn thư mục lưu.",
+        "Ở Save as type chọn PDF.",
+        "Bấm Options nếu muốn chọn phạm vi cần xuất, rồi bấm Save."
+      ],
+      "menu": [
+        "File",
+        "Save As",
+        "PDF"
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chỉnh bố cục trang cho vừa trước khi xuất.",
+        "Chọn File > Save As.",
+        "Ở File Format chọn PDF.",
+        "Chọn xuất toàn bộ workbook, sheet hiện tại hoặc vùng đang chọn rồi bấm Save."
+      ],
+      "menu": [
+        "File",
+        "Save As",
+        "PDF"
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn File > Download > PDF (.pdf).",
+        "Chọn phạm vi xuất, khổ giấy, hướng giấy và tỷ lệ.",
+        "Bấm Export."
+      ],
+      "menu": [
+        "File",
+        "Download",
+        "PDF (.pdf)"
+      ]
+    },
+    "errors": [
+      {
+        "problem": "PDF bị cắt cột sang trang khác.",
+        "fix": "Chọn khổ ngang và chỉnh tỷ lệ vừa chiều rộng trước khi xuất."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps",
+      "https://support.google.com/docs/answer/49114"
+    ]
+  }
+]

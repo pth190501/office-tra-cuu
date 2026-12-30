@@ -1,0 +1,608 @@
+[
+  {
+    "id": "them-slide-moi-chon-layout",
+    "app": "slide",
+    "category": "Slide và bố cục",
+    "title": "Thêm slide mới và chọn bố cục",
+    "summary": "Tạo một slide mới theo bố cục (layout) có sẵn khung tiêu đề, nội dung.",
+    "keywords": ["new slide", "thêm slide", "tạo trang mới", "layout", "bố cục slide"],
+    "win": {
+      "steps": ["Ở khung slide bên trái, bấm vào slide mà slide mới sẽ nằm ngay sau.", "Mở tab Home, bấm mũi tên cạnh nút New Slide.", "Chọn bố cục muốn dùng, ví dụ Title and Content."],
+      "menu": ["Home", "New Slide"],
+      "shortcut": "Ctrl+M"
+    },
+    "mac": {
+      "steps": ["Ở khung slide bên trái, bấm vào slide mà slide mới sẽ nằm ngay sau.", "Mở tab Home, bấm mũi tên cạnh nút New Slide.", "Chọn bố cục muốn dùng."],
+      "menu": ["Home", "New Slide"],
+      "shortcut": "Cmd+Shift+N"
+    },
+    "google": {
+      "steps": ["Ở cột slide bên trái, bấm vào slide mà slide mới sẽ nằm ngay sau.", "Trên thanh công cụ, bấm mũi tên cạnh nút dấu cộng (New slide with layout).", "Chọn bố cục muốn dùng."],
+      "shortcut": "Ctrl+M",
+      "note": "Trên Mac, phím tắt này vẫn là Ctrl+M."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-rearrange-duplicate-and-delete-slides-in-powerpoint", "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations", "https://support.google.com/docs/answer/1694830", "https://support.google.com/docs/answer/1696717"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "doi-layout-slide-da-co",
+    "app": "slide",
+    "category": "Slide và bố cục",
+    "title": "Đổi bố cục của slide đã có",
+    "summary": "Áp dụng layout khác cho slide mà không phải tạo lại nội dung.",
+    "keywords": ["change layout", "đổi layout", "đổi bố cục", "apply layout"],
+    "win": {
+      "steps": ["Chọn slide cần đổi ở khung bên trái.", "Mở tab Home, bấm Layout.", "Chọn bố cục mới."],
+      "menu": ["Home", "Layout"],
+      "note": "Nếu khung chữ bị lệch, bấm Home rồi Reset để đưa về đúng vị trí của bố cục."
+    },
+    "mac": {
+      "steps": ["Chọn slide cần đổi ở khung bên trái.", "Mở tab Home, bấm Layout.", "Chọn bố cục mới."],
+      "menu": ["Home", "Layout"]
+    },
+    "google": {
+      "steps": ["Chọn slide cần đổi ở cột bên trái.", "Mở menu Slide, chọn Apply layout (hoặc bấm Layout trên thanh công cụ).", "Chọn bố cục mới."],
+      "menu": ["Slide", "Apply layout"]
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/apply-a-slide-layout", "https://support.google.com/docs/answer/1705254", "https://support.google.com/docs/answer/1634140"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "doi-theme-bai-trinh-chieu",
+    "app": "slide",
+    "category": "Thiết kế",
+    "title": "Áp dụng theme cho bài trình chiếu",
+    "summary": "Đổi đồng loạt màu sắc, phông chữ và kiểu nền bằng một chủ đề có sẵn.",
+    "keywords": ["theme", "chủ đề", "giao diện slide", "mẫu thiết kế", "change theme"],
+    "win": {
+      "steps": ["Mở tab Design.", "Trong nhóm Themes, bấm vào theme muốn dùng; theme được áp dụng cho các slide.", "Muốn đổi tông màu, chọn một mẫu trong nhóm Variants."],
+      "menu": ["Design", "Themes"],
+      "note": "Chỉ đổi vài slide: chọn các slide, nhấp chuột phải vào theme rồi chọn Apply to Selected Slides."
+    },
+    "mac": {
+      "steps": ["Mở tab Design.", "Bấm vào theme muốn dùng trong dải theme.", "Muốn đổi tông màu, chọn một biến thể (variant) bên cạnh."],
+      "menu": ["Design", "Themes"]
+    },
+    "google": {
+      "steps": ["Mở menu Slide, chọn Change theme.", "Bấm vào theme muốn dùng ở bảng bên phải."],
+      "menu": ["Slide", "Change theme"],
+      "note": "Có thể bấm Import theme để lấy theme từ bài trình chiếu khác."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-color-and-design-to-your-slides-with-themes", "https://support.microsoft.com/en-us/office/use-multiple-themes-in-one-presentation-a5648a47-1a8b-49a7-a031-23eba396ca81", "https://support.google.com/docs/answer/1705254"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "doi-kich-thuoc-slide-16-9",
+    "app": "slide",
+    "category": "Thiết kế",
+    "title": "Đổi tỉ lệ slide sang 16:9 hoặc 4:3",
+    "summary": "Chọn kích thước slide cho khớp màn hình hoặc máy chiếu.",
+    "keywords": ["slide size", "kích thước slide", "tỉ lệ 16:9", "4:3", "widescreen", "page setup"],
+    "win": {
+      "steps": ["Mở tab Design, bấm Slide Size ở phía bên phải.", "Chọn Widescreen (16:9) hoặc Standard (4:3).", "Nếu được hỏi, chọn Ensure Fit để nội dung không bị tràn, hoặc Maximize để phóng to nội dung."],
+      "menu": ["Design", "Slide Size"],
+      "note": "Nên đổi kích thước trước khi soạn nội dung để tránh phải chỉnh lại."
+    },
+    "mac": {
+      "steps": ["Mở tab Design, bấm Slide Size.", "Chọn Widescreen (16:9) hoặc Standard (4:3).", "Nếu được hỏi, chọn Scale để nội dung co giãn theo, hoặc Don't Scale để giữ nguyên cỡ."],
+      "menu": ["Design", "Slide Size"]
+    },
+    "google": {
+      "steps": ["Mở menu File, chọn Page setup.", "Trong danh sách kích thước, chọn Widescreen 16:9 hoặc Standard 4:3.", "Xác nhận hộp thoại để áp dụng."],
+      "menu": ["File", "Page setup"],
+      "note": "Kích thước mới áp dụng cho tất cả slide."
+    },
+    "errors": [{ "problem": "Hình và chữ bị lệch hoặc méo sau khi đổi tỉ lệ.", "fix": "Kiểm tra lại từng slide, hoặc bấm Undo và chọn cách co giãn khác." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/change-the-size-of-your-powerpoint-slides", "https://support.google.com/docs/answer/3447672"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "doi-kich-thuoc-slide-kho-a4",
+    "app": "slide",
+    "category": "Thiết kế",
+    "title": "Đặt slide theo khổ giấy A4",
+    "summary": "Chuyển slide sang khổ A4 để in tài liệu, poster hoặc báo cáo.",
+    "keywords": ["a4", "khổ giấy a4", "slide dọc", "portrait", "custom slide size"],
+    "win": {
+      "steps": ["Mở tab Design, bấm Slide Size rồi chọn Custom Slide Size.", "Ở ô Slides sized for, chọn A4 Paper (210x297 mm).", "Muốn giấy dọc, chọn Portrait trong phần Slides.", "Nhấn OK, sau đó chọn Ensure Fit hoặc Maximize."],
+      "menu": ["Design", "Slide Size", "Custom Slide Size"]
+    },
+    "mac": {
+      "steps": ["Mở tab Design, bấm Slide Size rồi chọn Page Setup.", "Ở ô Slides sized for, chọn A4 Paper (210x297 mm).", "Chọn hướng ngang hoặc dọc nếu cần rồi nhấn OK.", "Nếu được hỏi, chọn Scale hoặc Don't Scale."],
+      "menu": ["Design", "Slide Size", "Page Setup"]
+    },
+    "google": {
+      "steps": ["Mở menu File, chọn Page setup.", "Trong danh sách kích thước, chọn Custom.", "Đổi đơn vị sang Centimeters, nhập 29.7 x 21 (ngang) hoặc 21 x 29.7 (dọc).", "Xác nhận hộp thoại để áp dụng."],
+      "menu": ["File", "Page setup"],
+      "note": "Không có sẵn mục A4 nên cần nhập kích thước thủ công. Một file không thể trộn nhiều cỡ slide."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/change-the-size-of-your-powerpoint-slides", "https://support.microsoft.com/en-us/powerpoint/training/change-the-page-orientation-in-powerpoint-between-landscape-and-portrait", "https://support.google.com/docs/answer/3447672"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "doi-hinh-nen-slide",
+    "app": "slide",
+    "category": "Thiết kế",
+    "title": "Đổi màu nền hoặc ảnh nền slide",
+    "summary": "Tô màu hoặc đặt ảnh làm nền cho một slide hay toàn bộ bài.",
+    "keywords": ["background", "hình nền", "màu nền", "ảnh nền", "format background"],
+    "win": {
+      "steps": ["Chọn slide, mở tab Design rồi bấm Format Background (nếu không thấy nút này, mở Background Styles rồi chọn Format Background).", "Trong khung bên phải, chọn Solid fill, Gradient fill hoặc Picture or texture fill.", "Chọn màu hoặc chèn ảnh.", "Muốn áp dụng cho mọi slide, bấm Apply to All."],
+      "menu": ["Design", "Format Background"]
+    },
+    "mac": {
+      "steps": ["Chọn slide, mở tab Design rồi bấm Format Background (nếu không thấy nút này, mở Background Styles rồi chọn Format Background).", "Chọn kiểu tô: màu đơn, chuyển màu hoặc ảnh.", "Chọn màu hoặc chèn ảnh.", "Muốn áp dụng cho mọi slide, bấm Apply to All."],
+      "menu": ["Design", "Format Background"]
+    },
+    "google": {
+      "steps": ["Chọn slide, mở menu Slide rồi chọn Change background.", "Chọn màu ở mục Color, hoặc bấm Choose ở mục Image để lấy ảnh.", "Nhấn Done để áp dụng cho slide đang chọn, hoặc Add to theme để áp dụng cho cả bài."],
+      "menu": ["Slide", "Change background"]
+    },
+    "errors": [{ "problem": "Chữ khó đọc sau khi đặt ảnh nền.", "fix": "Chọn ảnh ít chi tiết hoặc đổi màu chữ cho tương phản; PowerPoint còn có thanh Transparency để làm mờ ảnh nền." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/change-the-background-of-slides", "https://support.google.com/docs/answer/1705254"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chen-anh-vao-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Chèn ảnh từ máy vào slide",
+    "summary": "Đưa ảnh đã lưu trên máy tính vào slide.",
+    "keywords": ["insert picture", "chèn ảnh", "thêm hình", "insert image"],
+    "win": {
+      "steps": ["Chọn slide cần chèn.", "Mở tab Insert, bấm Pictures rồi chọn This Device.", "Chọn file ảnh và nhấn Insert.", "Kéo nút tròn ở góc ảnh để đổi kích thước mà không bị méo."],
+      "menu": ["Insert", "Pictures", "This Device"]
+    },
+    "mac": {
+      "steps": ["Chọn slide cần chèn.", "Trên thanh menu, mở Insert, trỏ vào Picture rồi chọn Picture From File.", "Chọn file ảnh và nhấn Insert.", "Kéo nút tròn ở góc ảnh để đổi kích thước."],
+      "menu": ["Insert", "Picture", "Picture From File"]
+    },
+    "google": {
+      "steps": ["Chọn slide cần chèn.", "Mở menu Insert, chọn Image rồi Upload from computer.", "Chọn file ảnh và mở.", "Kéo nút ở góc ảnh để đổi kích thước."],
+      "menu": ["Insert", "Image", "Upload from computer"]
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/insert-a-picture-in-powerpoint", "https://support.google.com/docs/answer/97447"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ve-hinh-khoi-shapes-tren-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Vẽ hình khối (Shapes) trên slide",
+    "summary": "Vẽ hình chữ nhật, hình tròn, mũi tên và gõ chữ vào trong hình.",
+    "keywords": ["shapes", "vẽ hình", "chèn mũi tên", "hình khối", "hình tròn"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Shapes.", "Chọn hình muốn vẽ.", "Kéo chuột trên slide để vẽ; giữ Shift để hình cân đều.", "Gõ chữ ngay khi hình đang được chọn, đổi màu ở tab Shape Format."],
+      "menu": ["Insert", "Shapes"]
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Shapes.", "Chọn hình muốn vẽ.", "Kéo chuột trên slide để vẽ; giữ Shift để hình cân đều.", "Gõ chữ vào hình, đổi màu ở tab Shape Format."],
+      "menu": ["Insert", "Shapes"]
+    },
+    "google": {
+      "steps": ["Mở menu Insert, chọn Shape.", "Chọn hình muốn vẽ (các hình được chia theo nhóm).", "Kéo chuột trên slide để vẽ; khi đổi cỡ, giữ Shift lúc kéo góc để giữ nguyên tỉ lệ.", "Nhấp đúp vào hình để gõ chữ."],
+      "menu": ["Insert", "Shape"]
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/add-shapes", "https://support.google.com/docs/answer/1696521", "https://support.google.com/docs/answer/1696717"]
+  },
+  {
+    "id": "can-le-chia-deu-doi-tuong-slide",
+    "app": "slide",
+    "category": "Sắp xếp đối tượng",
+    "title": "Căn thẳng hàng và chia đều các đối tượng",
+    "summary": "Canh nhiều hình, ảnh cho thẳng hàng và cách đều nhau.",
+    "keywords": ["align", "distribute", "căn giữa", "canh đều", "chia khoảng cách", "thẳng hàng"],
+    "win": {
+      "steps": ["Giữ Ctrl và bấm chọn các đối tượng.", "Mở tab Shape Format (hoặc Picture Format nếu là ảnh), bấm Align.", "Chọn Align Left, Align Center, Align Top... để căn thẳng.", "Chọn Distribute Horizontally hoặc Distribute Vertically để chia đều."],
+      "menu": ["Shape Format", "Align"],
+      "note": "Mục Align to Slide căn theo slide; Align Selected Objects căn theo các đối tượng đang chọn."
+    },
+    "mac": {
+      "steps": ["Giữ Shift (hoặc Cmd) và bấm chọn các đối tượng.", "Mở tab Shape Format (hoặc Picture Format), bấm Align (nếu chưa thấy, bấm Arrange trước).", "Chọn kiểu căn như Align Left, Align Center, Align Top.", "Chọn Distribute Horizontally hoặc Distribute Vertically để chia đều."],
+      "menu": ["Shape Format", "Align"]
+    },
+    "google": {
+      "steps": ["Giữ Shift và bấm chọn các đối tượng.", "Mở menu Arrange, chọn Align để căn thẳng.", "Mở lại Arrange, chọn Distribute để chia đều (cần từ 3 đối tượng).", "Muốn đưa một đối tượng ra giữa slide, dùng Arrange rồi Center on page."],
+      "menu": ["Arrange", "Align"]
+    },
+    "errors": [{ "problem": "Lệnh Distribute bị mờ hoặc không có tác dụng.", "fix": "Chọn ít nhất 3 đối tượng trước khi chia đều." }],
+    "sources": ["https://support.microsoft.com/en-us/office/graphics-visuals/align-or-arrange-objects", "https://support.google.com/docs/answer/1696521"]
+  },
+  {
+    "id": "nhom-doi-tuong-group-slide",
+    "app": "slide",
+    "category": "Sắp xếp đối tượng",
+    "title": "Nhóm nhiều đối tượng thành một (Group)",
+    "summary": "Gộp hình, ảnh, khung chữ để di chuyển và đổi cỡ cùng lúc.",
+    "keywords": ["group", "ungroup", "gộp hình", "nhóm đối tượng", "bỏ nhóm"],
+    "win": {
+      "steps": ["Giữ Ctrl và bấm chọn từ 2 đối tượng trở lên.", "Mở tab Shape Format hoặc Picture Format, bấm Group rồi chọn Group.", "Muốn tách ra, chọn nhóm rồi bấm Group, chọn Ungroup."],
+      "menu": ["Shape Format", "Group", "Group"],
+      "shortcut": "Ctrl+G",
+      "note": "Bỏ nhóm bằng Ctrl+Shift+G."
+    },
+    "mac": {
+      "steps": ["Giữ Cmd và bấm chọn từ 2 đối tượng trở lên.", "Mở tab Shape Format hoặc Picture Format, bấm Group rồi chọn Group (nếu không thấy, bấm Arrange trước).", "Muốn tách ra, chọn nhóm rồi chọn Ungroup."],
+      "menu": ["Shape Format", "Group", "Group"],
+      "shortcut": "Cmd+Option+G",
+      "note": "Bỏ nhóm bằng Cmd+Option+Shift+G."
+    },
+    "google": {
+      "steps": ["Giữ Shift và bấm chọn từ 2 đối tượng trở lên.", "Mở menu Arrange, chọn Group.", "Muốn tách ra, chọn nhóm rồi mở Arrange, chọn Ungroup."],
+      "menu": ["Arrange", "Group"],
+      "shortcut": "Ctrl+Alt+G",
+      "note": "Trên Mac dùng Cmd+Option+G. Bỏ nhóm: Ctrl+Alt+Shift+G (Mac: Cmd+Option+Shift+G)."
+    },
+    "errors": [{ "problem": "Nút Group bị mờ.", "fix": "Chọn ít nhất 2 đối tượng; trong PowerPoint, khung chữ mặc định của layout (placeholder) và bảng không nhóm được." }],
+    "sources": ["https://support.microsoft.com/en-us/office/graphics-visuals/group-or-ungroup-shapes-pictures-or-other-objects", "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations", "https://support.google.com/docs/answer/1696521", "https://support.google.com/docs/answer/1696717"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chen-bang-vao-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Chèn bảng vào slide",
+    "summary": "Tạo bảng với số hàng, cột tùy chọn để trình bày số liệu.",
+    "keywords": ["table", "chèn bảng", "kẻ bảng", "insert table"],
+    "win": {
+      "steps": ["Chọn slide, mở tab Insert rồi bấm Table.", "Rê chuột trên lưới ô để chọn số cột và hàng rồi bấm.", "Gõ dữ liệu; nhấn Tab để sang ô tiếp theo.", "Đổi kiểu bảng ở tab Table Design."],
+      "menu": ["Insert", "Table"]
+    },
+    "mac": {
+      "steps": ["Chọn slide, mở tab Insert rồi bấm Table.", "Chọn số cột và hàng trên lưới ô.", "Gõ dữ liệu; nhấn Tab để sang ô tiếp theo.", "Đổi kiểu bảng ở tab Table Design."],
+      "menu": ["Insert", "Table"]
+    },
+    "google": {
+      "steps": ["Chọn slide, mở menu Insert rồi chọn Table.", "Rê chuột để chọn số cột và hàng rồi bấm.", "Gõ dữ liệu; nhấn Tab để sang ô tiếp theo."],
+      "menu": ["Insert", "Table"],
+      "note": "Bảng tối đa 20 x 20 ô."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-a-table-to-a-slide", "https://support.google.com/docs/answer/1696711"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chen-bieu-do-vao-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Chèn biểu đồ vào slide",
+    "summary": "Vẽ biểu đồ cột, đường, tròn và nhập số liệu cho biểu đồ.",
+    "keywords": ["chart", "biểu đồ", "đồ thị", "biểu đồ cột", "biểu đồ tròn"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Chart.", "Chọn loại biểu đồ rồi nhấp đúp vào kiểu muốn dùng.", "Thay số liệu mẫu trong bảng tính vừa mở.", "Đóng bảng tính để quay lại slide."],
+      "menu": ["Insert", "Chart"]
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Chart.", "Chọn loại và kiểu biểu đồ.", "Thay số liệu mẫu trong bảng tính Excel vừa mở.", "Đóng bảng tính để quay lại slide."],
+      "menu": ["Insert", "Chart"]
+    },
+    "google": {
+      "steps": ["Mở menu Insert, chọn Chart.", "Chọn loại biểu đồ, hoặc From Sheets để lấy biểu đồ có sẵn.", "Muốn sửa số liệu, bấm vào biểu đồ, mở Link options rồi chọn Open source.", "Quay lại slide và bấm Update trên biểu đồ."],
+      "menu": ["Insert", "Chart"]
+    },
+    "errors": [{ "problem": "Biểu đồ trong Google Slides không đổi sau khi sửa số liệu.", "fix": "Bấm vào biểu đồ rồi bấm Update ở góc biểu đồ." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/use-charts-and-graphs-in-your-presentation", "https://support.google.com/docs/answer/7009814"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chen-bieu-tuong-icon-vao-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Chèn biểu tượng (icon) vào slide",
+    "summary": "Thêm icon minh họa cho nội dung slide.",
+    "keywords": ["icons", "chèn icon", "biểu tượng", "sticker"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Icons.", "Gõ từ khóa hoặc duyệt theo nhóm.", "Chọn một hay nhiều icon rồi nhấn Insert.", "Đổi màu icon ở tab Graphics Format."],
+      "menu": ["Insert", "Icons"],
+      "note": "Nút Icons có trong Microsoft 365 và các bản Office mới; bản cũ có thể không có."
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Icons.", "Gõ từ khóa hoặc duyệt theo nhóm.", "Chọn icon rồi nhấn Insert.", "Đổi màu icon ở tab Graphics Format."],
+      "menu": ["Insert", "Icons"],
+      "note": "Nút Icons có trong Microsoft 365 và các bản Office mới."
+    },
+    "google": {
+      "steps": ["Mở menu Insert, chọn Image rồi Stock & web.", "Gõ từ khóa, ví dụ \"phone icon\".", "Bấm vào hình để thêm vào slide."],
+      "menu": ["Insert", "Image", "Stock & web"],
+      "note": "Không có nút Icons riêng như PowerPoint. Bạn cũng có thể tải file ảnh icon về máy rồi dùng Upload from computer."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/insert-icons-in-microsoft-365", "https://support.google.com/docs/answer/15001094"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "dinh-dang-khung-chu-text-box-slide",
+    "app": "slide",
+    "category": "Văn bản",
+    "title": "Thêm và định dạng khung chữ (Text Box)",
+    "summary": "Tạo khung chữ tự do, chỉnh phông, căn lề và cách chữ co giãn trong khung.",
+    "keywords": ["text box", "khung chữ", "hộp văn bản", "autofit", "chữ bị tràn khung"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Text Box rồi kéo vẽ khung trên slide.", "Gõ chữ, sau đó chọn chữ và đổi phông, cỡ, màu, căn lề ở tab Home.", "Nhấp chuột phải vào viền khung, chọn Format Shape.", "Trong khung Format Shape, mở phần Text Box (thuộc Size & Properties) để chọn kiểu Autofit, lề trong và Wrap text in shape."],
+      "menu": ["Insert", "Text Box"]
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Text Box rồi kéo vẽ khung trên slide.", "Gõ chữ, sau đó chọn chữ và đổi phông, cỡ, màu, căn lề ở tab Home.", "Nhấp chuột phải vào viền khung, chọn Format Shape.", "Trong khung Format Shape, mở phần Text Box (thuộc Size & Properties) để chọn kiểu Autofit và lề trong."],
+      "menu": ["Insert", "Text Box"]
+    },
+    "google": {
+      "steps": ["Mở menu Insert, chọn Text box rồi kéo vẽ khung trên slide.", "Gõ chữ, sau đó đổi phông, cỡ, màu trên thanh công cụ.", "Chọn khung, mở menu Format rồi chọn Format options.", "Trong mục Text fitting, chọn Do not autofit, Shrink text on overflow hoặc Resize shape to fit text."],
+      "menu": ["Insert", "Text box"]
+    },
+    "errors": [{ "problem": "Chữ tràn ra ngoài khung.", "fix": "Kéo khung rộng hơn, giảm cỡ chữ hoặc đổi tùy chọn Autofit / Text fitting." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/add-text-to-a-slide", "https://support.microsoft.com/en-us/powerpoint/training/set-text-direction-and-position-in-a-shape-or-text-box-in-powerpoint", "https://support.google.com/docs/answer/1696521", "https://support.google.com/docs/answer/10364036"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "danh-so-slide-va-chan-trang",
+    "app": "slide",
+    "category": "Slide và bố cục",
+    "title": "Đánh số slide và thêm chân trang (footer)",
+    "summary": "Hiện số thứ tự và dòng chữ cuối trang trên các slide.",
+    "keywords": ["slide number", "số trang", "đánh số slide", "footer", "chân trang"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Header & Footer.", "Trong tab Slide, đánh dấu Slide number.", "Đánh dấu Footer và gõ nội dung nếu cần.", "Đánh dấu Don't show on title slide nếu không muốn hiện ở slide tiêu đề.", "Bấm Apply to All."],
+      "menu": ["Insert", "Header & Footer"]
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Header & Footer.", "Trong tab Slide, đánh dấu Slide number.", "Đánh dấu Footer và gõ nội dung nếu cần.", "Bấm Apply to All."],
+      "menu": ["Insert", "Header & Footer"]
+    },
+    "google": {
+      "steps": ["Mở menu Insert, chọn Slide numbers.", "Đánh dấu Skip title slides nếu không muốn đánh số slide tiêu đề, rồi nhấn Apply.", "Để thêm chân trang, mở Slide rồi Edit theme.", "Chèn Text box vào slide theme, gõ nội dung chân trang rồi đóng trình chỉnh theme."],
+      "menu": ["Insert", "Slide numbers"],
+      "note": "Google Slides không có ô Footer riêng nên chân trang được đặt trong theme."
+    },
+    "errors": [{ "problem": "Đã bật số slide nhưng không thấy hiện.", "fix": "Kiểm tra trong Slide Master (PowerPoint) hoặc Theme builder (Google) xem khung số slide còn trên layout không." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/insert-or-change-the-slide-numbers-date-or-footer-for-on-screen-slides-in-powerpoint", "https://support.microsoft.com/en-us/powerpoint/add-page-numbers-date-and-time-or-footer-text-to-all-slides-in-powerpoint-for-mac", "https://support.google.com/docs/answer/1694830", "https://support.google.com/docs/answer/1705254"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chia-section-cho-bai-trinh-chieu",
+    "app": "slide",
+    "category": "Slide và bố cục",
+    "title": "Chia bài trình chiếu thành các phần (Section)",
+    "summary": "Gom các slide theo chương mục để dễ quản lý bài dài.",
+    "keywords": ["section", "chia phần", "chia chương", "nhóm slide"],
+    "win": {
+      "steps": ["Ở khung slide bên trái, nhấp chuột phải vào khoảng giữa hai slide nơi phần mới bắt đầu.", "Chọn Add Section.", "Gõ tên phần rồi bấm Rename.", "Bấm mũi tên cạnh tên phần để thu gọn hoặc mở rộng."],
+      "menu": ["Home", "Section", "Add Section"]
+    },
+    "mac": {
+      "steps": ["Ở chế độ Normal, chọn slide đầu tiên của phần mới.", "Mở tab Home, bấm Section rồi chọn Add Section.", "Gõ tên phần vào ô Section Name.", "Muốn đổi tên sau này, nhấp đúp vào tên phần."],
+      "menu": ["Home", "Section", "Add Section"]
+    },
+    "google": {
+      "unsupported": "Google Trang trình bày không có tính năng Section để gom slide thành từng phần như PowerPoint.",
+      "alternative": "Chèn một slide tiêu đề (layout Section header) trước mỗi phần, hoặc tạo slide mục lục có liên kết tới đầu từng phần."
+    },
+    "sources": ["https://support.microsoft.com/en-us/office/organize-your-powerpoint-slides-into-sections-de4bf162-e9cc-4f58-b64a-7ab09443b9f8", "https://support.google.com/docs/answer/1694830"]
+  },
+  {
+    "id": "nhan-ban-va-sap-xep-lai-slide",
+    "app": "slide",
+    "category": "Slide và bố cục",
+    "title": "Nhân bản và đổi thứ tự slide",
+    "summary": "Tạo bản sao của slide và kéo slide đến vị trí mới.",
+    "keywords": ["duplicate slide", "nhân đôi slide", "copy slide", "di chuyển slide", "đổi thứ tự slide"],
+    "win": {
+      "steps": ["Ở khung bên trái, nhấp chuột phải vào slide và chọn Duplicate Slide.", "Kéo hình thu nhỏ của slide lên hoặc xuống để đổi thứ tự.", "Muốn chọn nhiều slide, giữ Ctrl khi bấm.", "Với bài nhiều slide, mở View rồi Slide Sorter để sắp xếp dễ hơn."],
+      "shortcut": "Ctrl+Shift+D"
+    },
+    "mac": {
+      "steps": ["Ở khung bên trái, nhấp chuột phải vào slide và chọn Duplicate Slide.", "Kéo hình thu nhỏ của slide để đổi thứ tự.", "Muốn chọn nhiều slide, giữ Cmd khi bấm.", "Với bài nhiều slide, mở View rồi Slide Sorter."],
+      "shortcut": "Cmd+Shift+D"
+    },
+    "google": {
+      "steps": ["Ở cột bên trái, nhấp chuột phải vào slide và chọn Duplicate slide.", "Kéo slide lên hoặc xuống để đổi thứ tự.", "Muốn chọn nhiều slide liền nhau, giữ Shift khi bấm."],
+      "shortcut": "Ctrl+D",
+      "note": "Trên Mac dùng Cmd+D. Ctrl+Up hoặc Ctrl+Down (Mac: Cmd) di chuyển slide đang chọn."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-rearrange-duplicate-and-delete-slides-in-powerpoint", "https://support.google.com/docs/answer/1696717"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "them-ghi-chu-thuyet-trinh-speaker-notes",
+    "app": "slide",
+    "category": "Trình chiếu",
+    "title": "Thêm ghi chú cho người thuyết trình",
+    "summary": "Viết lời nhắc dưới mỗi slide, khán giả không nhìn thấy khi dùng chế độ người trình bày.",
+    "keywords": ["speaker notes", "ghi chú slide", "notes", "lời thoại thuyết trình"],
+    "win": {
+      "steps": ["Chọn slide ở chế độ Normal.", "Bấm nút Notes ở thanh dưới cùng để mở khung ghi chú.", "Bấm vào dòng Click to add notes và gõ nội dung.", "Khi trình chiếu, dùng Presenter View để xem ghi chú."]
+    },
+    "mac": {
+      "steps": ["Chọn slide ở chế độ Normal.", "Bấm nút Notes ở thanh dưới cùng để mở khung ghi chú.", "Bấm vào khung ghi chú và gõ nội dung.", "Khi trình chiếu, dùng Presenter View để xem ghi chú."]
+    },
+    "google": {
+      "steps": ["Chọn slide cần ghi chú.", "Nếu chưa thấy khung ghi chú, mở View rồi chọn Show speaker notes.", "Gõ nội dung vào khung bên dưới slide.", "Khi trình chiếu, bấm mũi tên cạnh Slideshow và chọn Presenter view để xem ghi chú."],
+      "menu": ["View", "Show speaker notes"],
+      "shortcut": "Ctrl+Alt+Shift+S",
+      "note": "Trên Mac dùng Cmd+Option+Shift+S."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-speaker-notes-to-your-slides", "https://support.microsoft.com/en-us/powerpoint/training/start-the-presentation-and-see-your-notes-in-presenter-view", "https://support.google.com/docs/answer/1696787", "https://support.google.com/docs/answer/1696717"]
+  },
+  {
+    "id": "kiem-tra-chinh-ta-bai-trinh-chieu",
+    "app": "slide",
+    "category": "Văn bản",
+    "title": "Kiểm tra chính tả trong bài trình chiếu",
+    "summary": "Tìm và sửa lỗi chính tả trên các slide.",
+    "keywords": ["spelling", "spell check", "chính tả", "sửa lỗi gõ sai", "gạch chân đỏ"],
+    "win": {
+      "steps": ["Mở tab Review, bấm Spelling.", "Ở khung bên phải, chọn từ gợi ý rồi bấm Change, hoặc bấm Ignore để bỏ qua.", "Lặp lại đến khi có thông báo đã kiểm tra xong."],
+      "menu": ["Review", "Spelling"],
+      "shortcut": "F7"
+    },
+    "mac": {
+      "steps": ["Mở tab Review, bấm Spelling.", "Chọn từ gợi ý rồi bấm Change, hoặc bấm Ignore.", "Lặp lại đến khi hết lỗi."],
+      "menu": ["Review", "Spelling"]
+    },
+    "google": {
+      "steps": ["Mở menu Tools, chọn Spelling.", "Bấm Spell check.", "Chọn Change để sửa hoặc Ignore để bỏ qua."],
+      "menu": ["Tools", "Spelling", "Spell check"]
+    },
+    "errors": [{ "problem": "Chữ tiếng Việt bị gạch đỏ hàng loạt.", "fix": "Đặt đúng ngôn ngữ kiểm tra (Review > Language trong PowerPoint, File > Language trong Google Slides)." }],
+    "sources": ["https://support.microsoft.com/en-us/office/check-spelling-and-grammar-in-office-5cdeced7-d81d-47de-9096-efd0ee909227", "https://support.google.com/docs/answer/9764808"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "thay-the-phong-chu-toan-bo-slide",
+    "app": "slide",
+    "category": "Văn bản",
+    "title": "Đổi phông chữ cho toàn bộ bài trình chiếu",
+    "summary": "Thay một phông bằng phông khác trên tất cả slide, hữu ích khi file bị lỗi font.",
+    "keywords": ["replace fonts", "đổi font", "thay phông chữ", "lỗi font", "đổi font tất cả slide"],
+    "win": {
+      "steps": ["Mở tab Home, bấm mũi tên cạnh Replace.", "Chọn Replace Fonts.", "Ở ô Replace chọn phông cần thay, ở ô With chọn phông mới.", "Bấm Replace rồi Close."],
+      "menu": ["Home", "Replace", "Replace Fonts"]
+    },
+    "mac": {
+      "steps": ["Trên thanh menu, mở Edit rồi chọn Find.", "Chọn Replace Fonts.", "Chọn phông cần thay và phông mới.", "Bấm Replace để áp dụng."],
+      "menu": ["Edit", "Find", "Replace Fonts"],
+      "note": "Một số bản PowerPoint cho Mac đặt Replace Fonts trong menu Format."
+    },
+    "google": {
+      "unsupported": "Google Trang trình bày không có lệnh thay một phông chữ bằng phông khác trên toàn bài.",
+      "alternative": "Mở Slide > Edit theme và đổi phông ở slide theme cùng các layout; chữ trong khung tự chèn hoặc đã đổi phông thủ công thì phải chọn và đổi từng chỗ."
+    },
+    "errors": [{ "problem": "Một số chữ vẫn giữ phông cũ.", "fix": "Kiểm tra ký hiệu đầu dòng (bullet) và các Slide Master khác." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/change-the-fonts-in-a-presentation", "https://learn.microsoft.com/en-us/answers/questions/5046634/unsupported-font-format-on-powerpoint", "https://support.google.com/docs/answer/1705254"]
+  },
+  {
+    "id": "xuat-bai-trinh-chieu-ra-pdf",
+    "app": "slide",
+    "category": "Xuất và in",
+    "title": "Xuất bài trình chiếu ra PDF",
+    "summary": "Lưu slide thành file PDF để gửi đi hoặc in mà không lệch định dạng.",
+    "keywords": ["export pdf", "lưu pdf", "chuyển powerpoint sang pdf", "save as pdf"],
+    "win": {
+      "steps": ["Mở File, chọn Export.", "Chọn Create PDF/XPS Document rồi bấm Create PDF/XPS.", "Chọn nơi lưu, đặt tên file.", "Bấm Publish."],
+      "menu": ["File", "Export", "Create PDF/XPS"],
+      "note": "Hiệu ứng chuyển động và video không được giữ trong PDF."
+    },
+    "mac": {
+      "steps": ["Trên thanh menu, mở File rồi chọn Export.", "Ở ô File Format, chọn PDF.", "Chọn nơi lưu rồi bấm Export."],
+      "menu": ["File", "Export"]
+    },
+    "google": {
+      "steps": ["Mở menu File, chọn Download.", "Chọn PDF document (.pdf).", "Mở file trong thư mục tải về."],
+      "menu": ["File", "Download", "PDF document (.pdf)"]
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files", "https://support.microsoft.com/en-US/PowerPoint/export-your-powerpoint-for-mac-presentation-as-a-different-file-format", "https://support.google.com/docs/answer/143346"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "luu-slide-thanh-anh-png-jpg",
+    "app": "slide",
+    "category": "Xuất và in",
+    "title": "Lưu slide thành ảnh PNG hoặc JPEG",
+    "summary": "Xuất một slide hoặc toàn bộ slide thành file ảnh.",
+    "keywords": ["save as picture", "lưu slide thành ảnh", "xuất png", "xuất jpg", "export image"],
+    "win": {
+      "steps": ["Chọn slide muốn lưu.", "Mở File, chọn Save As (file trên OneDrive thì chọn Save a Copy).", "Ở ô Save as type, chọn PNG hoặc JPEG.", "Bấm Save.", "Chọn All Slides để lưu mọi slide, hoặc Just This One để lưu slide đang chọn."],
+      "menu": ["File", "Save As"]
+    },
+    "mac": {
+      "steps": ["Chọn slide muốn lưu.", "Trên thanh menu, mở File rồi chọn Export.", "Ở ô File Format, chọn PNG hoặc JPEG.", "Chọn Save Every Slide hoặc Save Current Slide Only.", "Bấm Export."],
+      "menu": ["File", "Export"]
+    },
+    "google": {
+      "steps": ["Chọn slide muốn lưu.", "Mở menu File, chọn Download.", "Chọn PNG image (.png, current slide) hoặc JPEG image (.jpg, current slide)."],
+      "menu": ["File", "Download"],
+      "note": "Mỗi lần chỉ tải được ảnh của slide đang chọn."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/save-a-slide-as-an-image-or-as-a-separate-presentation-file", "https://support.google.com/docs/answer/143346", "https://support.google.com/docs/answer/2763168"]
+  },
+  {
+    "id": "in-handout-nhieu-slide-mot-trang",
+    "app": "slide",
+    "category": "Xuất và in",
+    "title": "In tài liệu phát tay (nhiều slide một trang)",
+    "summary": "In nhiều slide trên một tờ giấy để phát cho người nghe.",
+    "keywords": ["handouts", "in handout", "in nhiều slide trên 1 trang", "in slide", "tài liệu phát tay"],
+    "win": {
+      "steps": ["Mở File, chọn Print.", "Dưới Settings, bấm ô Full Page Slides.", "Trong nhóm Handouts, chọn số slide mỗi trang.", "Chọn máy in, số bản rồi bấm Print."],
+      "menu": ["File", "Print"],
+      "shortcut": "Ctrl+P",
+      "note": "Kiểu 3 slides có kẻ dòng bên cạnh để ghi chép."
+    },
+    "mac": {
+      "steps": ["Trên thanh menu, mở File rồi chọn Print.", "Ở ô Layout, chọn một kiểu Handouts theo số slide mỗi trang.", "Bấm Print."],
+      "menu": ["File", "Print"],
+      "shortcut": "Cmd+P"
+    },
+    "google": {
+      "steps": ["Mở menu File, chọn Print settings and preview.", "Trên thanh công cụ xem trước, mở ô chọn bố cục in (ví dụ đang ghi 1 slide without notes).", "Chọn Handout theo số slide mỗi trang và hướng giấy.", "Bấm Print."],
+      "menu": ["File", "Print settings and preview"]
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/print-your-powerpoint-slides-handouts-or-notes", "https://support.google.com/docs/answer/143346"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "an-slide-khong-trinh-chieu",
+    "app": "slide",
+    "category": "Trình chiếu",
+    "title": "Ẩn slide khi trình chiếu",
+    "summary": "Bỏ qua một slide lúc trình chiếu mà không cần xóa.",
+    "keywords": ["hide slide", "skip slide", "ẩn slide", "bỏ qua slide", "hiện lại slide"],
+    "win": {
+      "steps": ["Ở khung bên trái, nhấp chuột phải vào slide cần ẩn.", "Chọn Hide Slide; số slide sẽ bị gạch chéo.", "Muốn hiện lại, nhấp chuột phải vào slide đang ẩn và chọn Unhide Slide."]
+    },
+    "mac": {
+      "steps": ["Ở khung bên trái, nhấp chuột phải vào slide cần ẩn.", "Chọn Hide Slide.", "Muốn hiện lại, nhấp chuột phải vào slide đang ẩn và chọn Unhide Slide."]
+    },
+    "google": {
+      "steps": ["Ở cột bên trái, nhấp chuột phải vào slide cần ẩn.", "Chọn Skip slide.", "Muốn hiện lại, nhấp chuột phải và chọn Skip slide lần nữa."],
+      "note": "Slide bị bỏ qua vẫn còn trong file, người được chia sẻ vẫn xem được."
+    },
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/hide-or-show-a-slide", "https://support.google.com/docs/answer/1694830"],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "chen-hyperlink-vao-slide",
+    "app": "slide",
+    "category": "Chèn đối tượng",
+    "title": "Chèn liên kết (hyperlink) trên slide",
+    "summary": "Gắn liên kết tới trang web hoặc slide khác vào chữ, hình, ảnh.",
+    "keywords": ["hyperlink", "chèn link", "liên kết", "link tới slide khác"],
+    "win": {
+      "steps": ["Chọn chữ, hình hoặc ảnh cần gắn liên kết.", "Mở tab Insert, bấm Link.", "Muốn mở web, dán địa chỉ vào ô Address.", "Muốn nhảy tới slide khác, chọn Place in This Document rồi chọn slide.", "Nhấn OK."],
+      "menu": ["Insert", "Link"],
+      "shortcut": "Ctrl+K"
+    },
+    "mac": {
+      "steps": ["Chọn chữ, hình hoặc ảnh cần gắn liên kết.", "Mở tab Insert, bấm Link.", "Chọn Web Page or File để dán địa chỉ, hoặc This Document để chọn slide.", "Nhấn OK."],
+      "menu": ["Insert", "Link"],
+      "shortcut": "Cmd+K"
+    },
+    "google": {
+      "steps": ["Chọn chữ, hình hoặc ảnh cần gắn liên kết.", "Mở menu Insert, chọn Link.", "Dán địa chỉ web, hoặc chọn một slide trong bài.", "Nhấn Apply."],
+      "menu": ["Insert", "Link"],
+      "shortcut": "Ctrl+K",
+      "note": "Trên Mac dùng Cmd+K."
+    },
+    "errors": [{ "problem": "Bấm vào liên kết nhưng không mở khi đang soạn.", "fix": "Chuyển sang chế độ trình chiếu rồi bấm." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/training/add-a-hyperlink-to-a-slide", "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations", "https://support.google.com/docs/answer/45893", "https://support.google.com/docs/answer/1696717"]
+  },
+  {
+    "id": "tao-nut-dieu-huong-action-buttons",
+    "app": "slide",
+    "category": "Trình chiếu",
+    "title": "Tạo nút bấm chuyển slide (Action Buttons)",
+    "summary": "Thêm nút tới, lui, về trang đầu để điều hướng khi trình chiếu.",
+    "keywords": ["action button", "nút bấm", "nút chuyển trang", "nút home", "điều hướng slide"],
+    "win": {
+      "steps": ["Mở tab Insert, bấm Shapes.", "Kéo xuống cuối danh sách, chọn một nút trong nhóm Action Buttons.", "Kéo chuột trên slide để vẽ nút.", "Trong hộp Action Settings, chọn Hyperlink to rồi chọn slide đích.", "Nhấn OK và trình chiếu từ slide hiện tại để thử."],
+      "menu": ["Insert", "Shapes", "Action Buttons"]
+    },
+    "mac": {
+      "steps": ["Mở tab Insert, bấm Shapes.", "Chọn một nút trong nhóm Action Buttons ở cuối danh sách.", "Kéo chuột trên slide để vẽ nút.", "Trong hộp Action Settings, chọn Hyperlink to rồi chọn slide đích.", "Nhấn OK và trình chiếu để thử."],
+      "menu": ["Insert", "Shapes", "Action Buttons"]
+    },
+    "google": {
+      "unsupported": "Google Trang trình bày không có bộ Action Buttons dựng sẵn.",
+      "alternative": "Vẽ một hình bằng Insert > Shape, chọn hình rồi Insert > Link và chọn slide đích (slide kế tiếp, slide trước hoặc một slide cụ thể)."
+    },
+    "errors": [{ "problem": "Bấm nút không chuyển slide.", "fix": "Nút chỉ hoạt động khi đang trình chiếu, không hoạt động ở chế độ soạn thảo." }],
+    "sources": ["https://support.microsoft.com/en-us/powerpoint/add-commands-to-your-presentation-with-action-buttons", "https://support.google.com/docs/answer/45893", "https://support.google.com/docs/answer/1696521"]
+  }
+]

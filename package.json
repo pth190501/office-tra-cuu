@@ -1,0 +1,15 @@
+{
+  "name": "office-tra-cuu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "node scripts/check-content.mjs && node --test scripts/*.test.mjs",
+    "build": "npm run check && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.5.5",
+    "minisearch": "^7.3.0"
+  }
+}

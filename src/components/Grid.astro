@@ -1,0 +1,32 @@
+---
+// Bảng minh hoạ vẽ từ chính dữ liệu đã kiểm thử, không phải ảnh chụp.
+const { example } = Astro.props;
+const LETTERS = 'ABCDEFGH';
+const col = LETTERS.indexOf(example.target[0]);
+const row = Number(example.target.slice(1)) - 1;
+const width = Math.max(col + 1, ...example.cells.map((r) => r.length));
+const height = Math.max(row + 1, example.cells.length);
+const show = (v) => {
+  if (typeof v === 'string' && v.startsWith('date:')) return v.slice(5).split('-').reverse().join('/');
+  return typeof v === 'number' ? v.toLocaleString('en-US', { maximumFractionDigits: 4 }) : v;
+};
+const result = example.result === '*' ? 'Tuỳ ngày mở file' : show(example.result);
+---
+<div class="grid-wrap" tabindex="0" role="region" aria-label="Bảng ví dụ">
+  <table class="grid">
+    <thead><tr><td></td>{[...LETTERS.slice(0, width)].map((l) => <th scope="col">{l}</th>)}</tr></thead>
+    <tbody>
+      {Array.from({ length: height }, (_, r) => (
+        <tr>
+          <th scope="row">{r + 1}</th>
+          {Array.from({ length: width }, (_, c) => {
+            const target = r === row && c === col;
+            const value = target ? result : show(example.cells[r]?.[c] ?? '');
+            const numeric = typeof (target ? example.result : example.cells[r]?.[c]) === 'number';
+            return <td class:list={{ target, numeric }}>{value}</td>;
+          })}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

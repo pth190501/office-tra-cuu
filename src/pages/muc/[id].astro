@@ -1,0 +1,114 @@
+---
+import Base from '../../layouts/Base.astro';
+import AppName from '../../components/AppName.astro';
+import Grid from '../../components/Grid.astro';
+import templates from '../../data/templates.json';
+import { SUITES, entries, verifiedExcel, url, hasPublic } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return entries.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const ex = entry.example;
+const run = verifiedExcel[entry.id];
+const shot = hasPublic(`shots/${entry.id}.png`);
+const tabShot = (menu) => {
+  const name = menu?.[0]?.toLowerCase().replace(/\s+/g, '-');
+  const path = `shots/tab-${entry.app}-${name}.png`;
+  return name && hasPublic(path) ? path : null;
+};
+const related = entries.filter((e) => e.app === entry.app && e.category === entry.category && e.id !== entry.id).slice(0, 6);
+const files = templates.filter((t) => t.entries.includes(entry.id));
+---
+<Base title={`${entry.title} · Tra cứu Office`} description={entry.summary}>
+  <article class="entry">
+    <p class="crumb"><a href={url()}>Tra cứu</a> › <AppName app={entry.app} /> › {entry.category}</p>
+    <h1>{entry.title}</h1>
+    <p class="lead">{entry.summary}</p>
+    <ul class="badges">
+      {run && <li class="ok">✓ Công thức đã chạy thử trên Excel {run.version} (Mac), {run.date}</li>}
+      {entry.checked && <li class="ok">✓ Đã so với tài liệu trợ giúp chính thức ngày {entry.checked} (chưa bấm thử từng bước)</li>}
+      {!entry.checked && <li class="warn">⚠ Các bước chưa được kiểm chứng đầy đủ</li>}
+    </ul>
+
+    {Object.keys(SUITES).map((suite) => {
+      const v = entry[suite];
+      const formula = v.formula || ex?.formula;
+      const ribbon = suite === 'mac' && !v.unsupported ? tabShot(v.menu) : null;
+      return (
+        <section data-only={suite} aria-label={SUITES[suite]}>
+          {v.unsupported ? (
+            <div class="unsupported">
+              <h2>{SUITES[suite]} không làm được trực tiếp</h2>
+              <p>{v.unsupported}</p>
+              <p><strong>Cách thay thế:</strong> {v.alternative}</p>
+            </div>
+          ) : (
+            <>
+              {formula && (
+                <div class="formula">
+                  <code>{formula}</code>
+                  <button type="button" data-copy={formula}>Sao chép</button>
+                </div>
+              )}
+              {v.menu?.length > 0 && (
+                <ol class="menu" aria-label="Vị trí trên menu">
+                  {v.menu.map((item) => <li>{item}</li>)}
+                </ol>
+              )}
+              {ribbon && (
+                <figure class="ribbon">
+                  <img src={url(ribbon)} alt={`Thẻ ${v.menu[0]} trên thanh công cụ`} loading="lazy" />
+                  <figcaption>Ảnh chụp thật thẻ {v.menu[0]} trên Office for Mac. Vuốt ngang để xem hết.</figcaption>
+                </figure>
+              )}
+              <h2>Cách làm</h2>
+              <ol class="steps">{v.steps.map((s) => <li>{s}</li>)}</ol>
+              {v.shortcut && <p class="shortcut">Phím tắt: {v.shortcut.split('+').map((k, i) => <>{i > 0 && ' + '}<kbd>{k}</kbd></>)}</p>}
+              {v.note && <p class="note">{v.note}</p>}
+            </>
+          )}
+        </section>
+      );
+    })}
+
+    {ex && (
+      <>
+        <h2>Ví dụ</h2>
+        <p class="hint">Ô được tô màu là nơi gõ công thức. Máy báo lỗi công thức thì thử đổi dấu <code>,</code> thành <code>;</code> (tuỳ cài đặt vùng).</p>
+        <Grid example={ex} />
+        {shot && (
+          <figure data-only="win mac">
+            <img src={url(`shots/${entry.id}.png`)} alt={`Kết quả công thức ${ex.formula} trong Excel`} loading="lazy" />
+            <figcaption>Ảnh chụp thật trên Excel for Mac.</figcaption>
+          </figure>
+        )}
+      </>
+    )}
+
+    {entry.errors?.length > 0 && (
+      <>
+        <h2>Lỗi hay gặp</h2>
+        <dl class="errors">{entry.errors.map((x) => <><dt>{x.problem}</dt><dd>{x.fix}</dd></>)}</dl>
+      </>
+    )}
+
+    {files.length > 0 && (
+      <>
+        <h2>File mẫu</h2>
+        <ul>{files.map((f) => <li><a href={url(`templates/${f.file}`)} download>{f.title}</a></li>)}</ul>
+      </>
+    )}
+
+    <h2>Nguồn tham khảo</h2>
+    <ul class="sources">{entry.sources.map((s) => <li><a href={s} rel="noopener">{new URL(s).hostname}</a></li>)}</ul>
+
+    {related.length > 0 && (
+      <>
+        <h2>Cùng nhóm</h2>
+        <ul class="cards">{related.map((e) => <li><a href={url(`muc/${e.id}/`)}><strong>{e.title}</strong></a></li>)}</ul>
+      </>
+    )}
+  </article>
+</Base>

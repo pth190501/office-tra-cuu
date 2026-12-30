@@ -1,0 +1,2043 @@
+[
+  {
+    "id": "vlookup-tim-chinh-xac-theo-ma",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra giá theo mã hàng bằng VLOOKUP (khớp chính xác)",
+    "summary": "Tìm một mã ở cột đầu của bảng rồi lấy giá trị cùng dòng ở cột khác.",
+    "keywords": [
+      "vlookup",
+      "dò tìm chính xác",
+      "tra giá theo mã",
+      "hàm tra cứu dọc",
+      "exact match"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Mã",
+          "Tên",
+          "Giá"
+        ],
+        [
+          "A01",
+          "Bút bi",
+          5000
+        ],
+        [
+          "A02",
+          "Vở",
+          12000
+        ],
+        [
+          "A03",
+          "Thước kẻ",
+          7000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=VLOOKUP(\"A02\",$A$2:$C$4,3,FALSE)",
+      "result": 12000
+    },
+    "win": {
+      "steps": [
+        "Đặt bảng dữ liệu sao cho cột chứa mã cần tìm nằm ngoài cùng bên trái của vùng tra cứu.",
+        "Bấm vào ô E2, gõ =VLOOKUP(\"A02\",$A$2:$C$4,3,FALSE) rồi nhấn Enter.",
+        "Số 3 nghĩa là lấy cột thứ ba của vùng tra cứu; FALSE nghĩa là chỉ nhận mã khớp đúng.",
+        "Dấu $ giữ nguyên vùng tra cứu khi sao chép công thức; đang gõ vùng thì nhấn F4 để thêm nhanh."
+      ],
+      "shortcut": "F4"
+    },
+    "mac": {
+      "steps": [
+        "Đặt bảng dữ liệu sao cho cột chứa mã cần tìm nằm ngoài cùng bên trái của vùng tra cứu.",
+        "Bấm vào ô E2, gõ =VLOOKUP(\"A02\",$A$2:$C$4,3,FALSE) rồi nhấn Return.",
+        "Số 3 nghĩa là lấy cột thứ ba của vùng tra cứu; FALSE nghĩa là chỉ nhận mã khớp đúng.",
+        "Dấu $ giữ nguyên vùng tra cứu khi sao chép công thức; đang gõ vùng thì nhấn Cmd+T (hoặc F4) để thêm nhanh."
+      ],
+      "shortcut": "Cmd+T"
+    },
+    "google": {
+      "steps": [
+        "Đặt bảng dữ liệu sao cho cột chứa mã cần tìm nằm ngoài cùng bên trái của vùng tra cứu.",
+        "Bấm vào ô E2, gõ =VLOOKUP(\"A02\",$A$2:$C$4,3,FALSE) rồi nhấn Enter.",
+        "Số 3 nghĩa là lấy cột thứ ba của vùng tra cứu; FALSE nghĩa là chỉ nhận mã khớp đúng.",
+        "Dấu $ giữ nguyên vùng tra cứu khi sao chép công thức; đang gõ vùng thì nhấn F4 để thêm nhanh."
+      ],
+      "shortcut": "F4",
+      "note": "Trên máy Mac, phím tắt thêm dấu $ trong Google Trang tính là Fn+F4."
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Không tìm thấy mã trong cột đầu; kiểm tra khoảng trắng thừa hoặc số đang bị lưu dạng chữ."
+      },
+      {
+        "problem": "#REF!",
+        "fix": "Số thứ tự cột lớn hơn số cột của vùng tra cứu."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/look-up-values-with-vlookup-index-or-match",
+      "https://support.google.com/docs/answer/3093318",
+      "https://support.microsoft.com/vi-vn/excel/functions/vlookup-function",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/181110"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "vlookup-tim-gan-dung-xep-bac",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Xếp loại theo mốc điểm bằng VLOOKUP gần đúng",
+    "summary": "Tìm mốc lớn nhất không vượt quá giá trị cần tra, hợp với bảng xếp loại, bảng thuế, bảng chiết khấu.",
+    "keywords": [
+      "vlookup gần đúng",
+      "approximate match",
+      "dò tìm theo khoảng",
+      "xếp loại theo điểm",
+      "vlookup true"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Điểm từ",
+          "Xếp loại",
+          "",
+          "Điểm"
+        ],
+        [
+          0,
+          "Yếu",
+          "",
+          7.5
+        ],
+        [
+          5,
+          "Trung bình"
+        ],
+        [
+          6.5,
+          "Khá"
+        ],
+        [
+          8,
+          "Giỏi"
+        ]
+      ],
+      "target": "E2",
+      "formula": "=VLOOKUP(D2,$A$2:$B$5,2,TRUE)",
+      "result": "Khá"
+    },
+    "win": {
+      "steps": [
+        "Lập bảng mốc và sắp xếp cột đầu từ nhỏ đến lớn.",
+        "Bấm vào ô E2, gõ =VLOOKUP(D2,$A$2:$B$5,2,TRUE) rồi nhấn Enter.",
+        "TRUE cho phép lấy mốc gần nhất nhỏ hơn hoặc bằng giá trị cần tra; 7.5 rơi vào mốc 6.5.",
+        "Dấu $ giữ nguyên bảng mốc khi sao chép công thức; đang gõ vùng thì nhấn F4 để thêm nhanh."
+      ],
+      "shortcut": "F4"
+    },
+    "mac": {
+      "steps": [
+        "Lập bảng mốc và sắp xếp cột đầu từ nhỏ đến lớn.",
+        "Bấm vào ô E2, gõ =VLOOKUP(D2,$A$2:$B$5,2,TRUE) rồi nhấn Return.",
+        "TRUE cho phép lấy mốc gần nhất nhỏ hơn hoặc bằng giá trị cần tra; 7.5 rơi vào mốc 6.5.",
+        "Dấu $ giữ nguyên bảng mốc khi sao chép công thức; đang gõ vùng thì nhấn Cmd+T (hoặc F4) để thêm nhanh."
+      ],
+      "shortcut": "Cmd+T"
+    },
+    "google": {
+      "steps": [
+        "Lập bảng mốc và sắp xếp cột đầu từ nhỏ đến lớn.",
+        "Bấm vào ô E2, gõ =VLOOKUP(D2,$A$2:$B$5,2,TRUE) rồi nhấn Enter.",
+        "TRUE cho phép lấy mốc gần nhất nhỏ hơn hoặc bằng giá trị cần tra; 7.5 rơi vào mốc 6.5.",
+        "Dấu $ giữ nguyên bảng mốc khi sao chép công thức; đang gõ vùng thì nhấn F4 để thêm nhanh."
+      ],
+      "shortcut": "F4",
+      "note": "Trên máy Mac, phím tắt thêm dấu $ trong Google Trang tính là Fn+F4."
+    },
+    "errors": [
+      {
+        "problem": "Trả về sai loại mà không báo lỗi",
+        "fix": "Cột đầu chưa được sắp xếp tăng dần."
+      },
+      {
+        "problem": "#N/A",
+        "fix": "Giá trị cần tra nhỏ hơn mốc đầu tiên trong bảng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/look-up-values-with-vlookup-index-or-match",
+      "https://support.google.com/docs/answer/3093318",
+      "https://support.microsoft.com/vi-vn/excel/functions/vlookup-function",
+      "https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f",
+      "https://support.google.com/docs/answer/181110"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "vlookup-tim-theo-mot-phan-ten",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tìm khi chỉ nhớ một phần tên bằng VLOOKUP và dấu *",
+    "summary": "Dùng ký tự đại diện * để tìm dòng đầu tiên có chứa một đoạn chữ.",
+    "keywords": [
+      "vlookup ký tự đại diện",
+      "wildcard",
+      "tìm gần giống",
+      "tìm theo từ khóa",
+      "dấu sao"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên hàng",
+          "Giá"
+        ],
+        [
+          "Bút bi Thiên Long",
+          5000
+        ],
+        [
+          "Vở ô ly 96 trang",
+          12000
+        ],
+        [
+          "Thước nhựa 20cm",
+          7000
+        ]
+      ],
+      "target": "D2",
+      "formula": "=VLOOKUP(\"*ô ly*\",A2:B4,2,FALSE)",
+      "result": 12000
+    },
+    "win": {
+      "steps": [
+        "Để cột tên hàng nằm đầu tiên trong vùng tra cứu.",
+        "Bấm vào ô D2, gõ =VLOOKUP(\"*ô ly*\",A2:B4,2,FALSE) rồi nhấn Enter.",
+        "Dấu * thay cho chuỗi ký tự bất kỳ, còn dấu ? thay cho đúng một ký tự.",
+        "Tham số cuối phải là FALSE thì ký tự đại diện mới có tác dụng như mong muốn."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Để cột tên hàng nằm đầu tiên trong vùng tra cứu.",
+        "Bấm vào ô D2, gõ =VLOOKUP(\"*ô ly*\",A2:B4,2,FALSE) rồi nhấn Return.",
+        "Dấu * thay cho chuỗi ký tự bất kỳ, còn dấu ? thay cho đúng một ký tự.",
+        "Tham số cuối phải là FALSE thì ký tự đại diện mới có tác dụng như mong muốn."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Để cột tên hàng nằm đầu tiên trong vùng tra cứu.",
+        "Bấm vào ô D2, gõ =VLOOKUP(\"*ô ly*\",A2:B4,2,FALSE) rồi nhấn Enter.",
+        "Dấu * thay cho chuỗi ký tự bất kỳ, còn dấu ? thay cho đúng một ký tự.",
+        "Tham số cuối phải là FALSE thì ký tự đại diện mới có tác dụng như mong muốn."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Không có dòng nào chứa đoạn chữ đó."
+      },
+      {
+        "problem": "Lấy nhầm dòng",
+        "fix": "Hàm chỉ trả về dòng khớp đầu tiên; hãy gõ đoạn chữ cụ thể hơn."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/look-up-values-with-vlookup-index-or-match",
+      "https://support.google.com/docs/answer/3093318",
+      "https://support.microsoft.com/vi-vn/excel/functions/vlookup-function"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hlookup-tra-theo-hang-ngang",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra cứu theo hàng ngang bằng HLOOKUP",
+    "summary": "Tìm một giá trị ở hàng đầu tiên rồi lấy dữ liệu cùng cột ở hàng phía dưới.",
+    "keywords": [
+      "hlookup",
+      "dò tìm ngang",
+      "tra cứu theo hàng",
+      "horizontal lookup"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tháng",
+          "T1",
+          "T2",
+          "T3"
+        ],
+        [
+          "Doanh thu",
+          120,
+          150,
+          180
+        ],
+        [
+          "Chi phí",
+          80,
+          90,
+          100
+        ]
+      ],
+      "target": "B5",
+      "formula": "=HLOOKUP(\"T2\",B1:D3,2,FALSE)",
+      "result": 150
+    },
+    "win": {
+      "steps": [
+        "Kiểm tra rằng tiêu đề cần tìm nằm ở hàng đầu tiên của vùng tra cứu.",
+        "Bấm vào ô B5, gõ =HLOOKUP(\"T2\",B1:D3,2,FALSE) rồi nhấn Enter.",
+        "Số 2 nghĩa là lấy hàng thứ hai của vùng; FALSE là khớp chính xác."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Kiểm tra rằng tiêu đề cần tìm nằm ở hàng đầu tiên của vùng tra cứu.",
+        "Bấm vào ô B5, gõ =HLOOKUP(\"T2\",B1:D3,2,FALSE) rồi nhấn Return.",
+        "Số 2 nghĩa là lấy hàng thứ hai của vùng; FALSE là khớp chính xác."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Kiểm tra rằng tiêu đề cần tìm nằm ở hàng đầu tiên của vùng tra cứu.",
+        "Bấm vào ô B5, gõ =HLOOKUP(\"T2\",B1:D3,2,FALSE) rồi nhấn Enter.",
+        "Số 2 nghĩa là lấy hàng thứ hai của vùng; FALSE là khớp chính xác."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Tiêu đề không có ở hàng đầu của vùng tra cứu."
+      },
+      {
+        "problem": "Kết quả sai cột",
+        "fix": "Thiếu FALSE nên hàm tự tìm gần đúng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/hlookup-function",
+      "https://support.google.com/docs/answer/3093375"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "xlookup-tra-cuu-co-ban",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra cứu linh hoạt bằng XLOOKUP",
+    "summary": "Chọn riêng cột để tìm và cột để lấy kết quả, có sẵn thông báo khi không tìm thấy.",
+    "keywords": [
+      "xlookup",
+      "tra cứu thay vlookup",
+      "dò tìm mới",
+      "tìm theo mã"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Mã",
+          "Tên",
+          "Giá"
+        ],
+        [
+          "A01",
+          "Bút bi",
+          5000
+        ],
+        [
+          "A02",
+          "Vở",
+          12000
+        ],
+        [
+          "A03",
+          "Thước kẻ",
+          7000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=XLOOKUP(\"A03\",A2:A4,B2:B4,\"Không có mã\")",
+      "result": "Thước kẻ"
+    },
+    "win": {
+      "steps": [
+        "Xác định cột chứa mã cần tìm và cột chứa kết quả, hai cột phải dài bằng nhau.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"A03\",A2:A4,B2:B4,\"Không có mã\") rồi nhấn Enter.",
+        "Tham số thứ tư là nội dung hiện ra khi không tìm thấy mã. Mặc định hàm chỉ nhận kết quả khớp chính xác."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Xác định cột chứa mã cần tìm và cột chứa kết quả, hai cột phải dài bằng nhau.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"A03\",A2:A4,B2:B4,\"Không có mã\") rồi nhấn Return.",
+        "Tham số thứ tư là nội dung hiện ra khi không tìm thấy mã. Mặc định hàm chỉ nhận kết quả khớp chính xác."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Xác định cột chứa mã cần tìm và cột chứa kết quả, hai cột phải dài bằng nhau.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"A03\",A2:A4,B2:B4,\"Không có mã\") rồi nhấn Enter.",
+        "Tham số thứ tư là nội dung hiện ra khi không tìm thấy mã. Mặc định hàm chỉ nhận kết quả khớp chính xác."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel quá cũ, không có XLOOKUP."
+      },
+      {
+        "problem": "#VALUE! (Excel)",
+        "fix": "Cột tìm kiếm và cột kết quả không cùng kích thước."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/excel/functions/xlookup-function",
+      "https://support.google.com/docs/answer/12405947"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "xlookup-tra-muc-thuong-theo-doanh-so",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra mức thưởng theo khoảng doanh số bằng XLOOKUP",
+    "summary": "Nếu không có giá trị khớp đúng thì lấy mốc nhỏ hơn gần nhất.",
+    "keywords": [
+      "xlookup gần đúng",
+      "match_mode -1",
+      "tra theo khoảng",
+      "bảng thưởng",
+      "chiết khấu theo bậc"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Doanh số từ",
+          "Thưởng",
+          "",
+          "Doanh số"
+        ],
+        [
+          0,
+          0,
+          "",
+          35000000
+        ],
+        [
+          10000000,
+          500000
+        ],
+        [
+          20000000,
+          1200000
+        ],
+        [
+          50000000,
+          4000000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=XLOOKUP(D2,A2:A5,B2:B5,0,-1)",
+      "result": 1200000
+    },
+    "win": {
+      "steps": [
+        "Lập bảng gồm cột mốc doanh số bắt đầu và cột tiền thưởng.",
+        "Bấm vào ô E2, gõ =XLOOKUP(D2,A2:A5,B2:B5,0,-1) rồi nhấn Enter.",
+        "Số -1 ở cuối yêu cầu lấy mốc khớp đúng hoặc mốc nhỏ hơn liền kề; 35.000.000 thuộc mốc 20.000.000."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Lập bảng gồm cột mốc doanh số bắt đầu và cột tiền thưởng.",
+        "Bấm vào ô E2, gõ =XLOOKUP(D2,A2:A5,B2:B5,0,-1) rồi nhấn Return.",
+        "Số -1 ở cuối yêu cầu lấy mốc khớp đúng hoặc mốc nhỏ hơn liền kề; 35.000.000 thuộc mốc 20.000.000."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Lập bảng gồm cột mốc doanh số bắt đầu và cột tiền thưởng.",
+        "Bấm vào ô E2, gõ =XLOOKUP(D2,A2:A5,B2:B5,0,-1) rồi nhấn Enter.",
+        "Số -1 ở cuối yêu cầu lấy mốc khớp đúng hoặc mốc nhỏ hơn liền kề; 35.000.000 thuộc mốc 20.000.000."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Lấy nhầm mốc cao hơn",
+        "fix": "Dùng nhầm 1 thay vì -1 ở tham số match_mode."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel quá cũ, không có XLOOKUP."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/excel/functions/xlookup-function",
+      "https://support.google.com/docs/answer/12405947"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "xlookup-lay-lan-xuat-hien-cuoi",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Lấy đơn hàng gần nhất của khách bằng XLOOKUP dò từ dưới lên",
+    "summary": "Tìm lần xuất hiện cuối cùng thay vì lần đầu tiên.",
+    "keywords": [
+      "xlookup tìm cuối cùng",
+      "dò từ dưới lên",
+      "lần mua gần nhất",
+      "search_mode -1",
+      "last match"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Đơn",
+          "Khách",
+          "Tiền"
+        ],
+        [
+          "DH01",
+          "An",
+          100
+        ],
+        [
+          "DH02",
+          "Bình",
+          200
+        ],
+        [
+          "DH03",
+          "An",
+          350
+        ],
+        [
+          "DH04",
+          "Chi",
+          150
+        ]
+      ],
+      "target": "E2",
+      "formula": "=XLOOKUP(\"An\",B2:B5,C2:C5,\"Không có\",0,-1)",
+      "result": 350
+    },
+    "win": {
+      "steps": [
+        "Sắp dữ liệu theo thứ tự thời gian, đơn mới nằm ở dưới.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"An\",B2:B5,C2:C5,\"Không có\",0,-1) rồi nhấn Enter.",
+        "Số 0 là khớp chính xác; số -1 cuối cùng bảo hàm dò từ dòng cuối ngược lên."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Sắp dữ liệu theo thứ tự thời gian, đơn mới nằm ở dưới.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"An\",B2:B5,C2:C5,\"Không có\",0,-1) rồi nhấn Return.",
+        "Số 0 là khớp chính xác; số -1 cuối cùng bảo hàm dò từ dòng cuối ngược lên."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Sắp dữ liệu theo thứ tự thời gian, đơn mới nằm ở dưới.",
+        "Bấm vào ô E2, gõ =XLOOKUP(\"An\",B2:B5,C2:C5,\"Không có\",0,-1) rồi nhấn Enter.",
+        "Số 0 là khớp chính xác; số -1 cuối cùng bảo hàm dò từ dòng cuối ngược lên."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Vẫn ra đơn đầu tiên",
+        "fix": "Thiếu tham số -1 cuối cùng hoặc đặt nhầm vị trí."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel quá cũ, không có XLOOKUP."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/excel/functions/xlookup-function",
+      "https://support.google.com/docs/answer/12405947"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "index-match-tra-nguoc-sang-trai",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra ngược sang trái bằng INDEX và MATCH",
+    "summary": "Lấy dữ liệu ở cột đứng trước cột tìm kiếm, điều mà VLOOKUP không làm được.",
+    "keywords": [
+      "index match",
+      "tra cứu ngược",
+      "dò tìm sang trái",
+      "left lookup"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Phòng",
+          "Mã NV"
+        ],
+        [
+          "Lan",
+          "Kế toán",
+          "NV01"
+        ],
+        [
+          "Minh",
+          "Kinh doanh",
+          "NV02"
+        ],
+        [
+          "Hoa",
+          "Nhân sự",
+          "NV03"
+        ]
+      ],
+      "target": "E2",
+      "formula": "=INDEX(A2:A4,MATCH(\"NV02\",C2:C4,0))",
+      "result": "Minh"
+    },
+    "win": {
+      "steps": [
+        "Chọn cột chứa kết quả (A) và cột chứa mã cần tìm (C), hai cột có cùng số dòng.",
+        "Bấm vào ô E2, gõ =INDEX(A2:A4,MATCH(\"NV02\",C2:C4,0)) rồi nhấn Enter.",
+        "MATCH tìm ra vị trí của mã, INDEX lấy giá trị ở đúng vị trí đó.",
+        "Số 0 trong MATCH nghĩa là khớp chính xác."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Chọn cột chứa kết quả (A) và cột chứa mã cần tìm (C), hai cột có cùng số dòng.",
+        "Bấm vào ô E2, gõ =INDEX(A2:A4,MATCH(\"NV02\",C2:C4,0)) rồi nhấn Return.",
+        "MATCH tìm ra vị trí của mã, INDEX lấy giá trị ở đúng vị trí đó.",
+        "Số 0 trong MATCH nghĩa là khớp chính xác."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Chọn cột chứa kết quả (A) và cột chứa mã cần tìm (C), hai cột có cùng số dòng.",
+        "Bấm vào ô E2, gõ =INDEX(A2:A4,MATCH(\"NV02\",C2:C4,0)) rồi nhấn Enter.",
+        "MATCH tìm ra vị trí của mã, INDEX lấy giá trị ở đúng vị trí đó.",
+        "Số 0 trong MATCH nghĩa là khớp chính xác."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "MATCH không tìm thấy mã."
+      },
+      {
+        "problem": "Ra sai người",
+        "fix": "Thiếu số 0 trong MATCH hoặc hai vùng bị lệch dòng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/look-up-values-with-vlookup-index-or-match",
+      "https://support.google.com/docs/answer/3098242",
+      "https://support.google.com/docs/answer/3093378",
+      "https://support.microsoft.com/en-us/excel/functions/index-function",
+      "https://support.microsoft.com/vi-vn/excel/functions/match-function"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "index-match-tra-cuu-hai-chieu",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra cứu hai chiều theo cả dòng và cột",
+    "summary": "Lấy giá trị tại giao điểm của một sản phẩm và một tháng.",
+    "keywords": [
+      "tra cứu hai chiều",
+      "two way lookup",
+      "index match match",
+      "dò theo hàng và cột",
+      "ma trận"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Sản phẩm",
+          "T1",
+          "T2",
+          "T3"
+        ],
+        [
+          "Bút",
+          10,
+          15,
+          12
+        ],
+        [
+          "Vở",
+          20,
+          25,
+          30
+        ],
+        [
+          "Thước",
+          5,
+          8,
+          9
+        ]
+      ],
+      "target": "F2",
+      "formula": "=INDEX(B2:D4,MATCH(\"Vở\",A2:A4,0),MATCH(\"T3\",B1:D1,0))",
+      "result": 30
+    },
+    "win": {
+      "steps": [
+        "Xác định vùng số liệu (B2:D4), cột tên sản phẩm và hàng tên tháng.",
+        "Bấm vào ô F2, gõ =INDEX(B2:D4,MATCH(\"Vở\",A2:A4,0),MATCH(\"T3\",B1:D1,0)) rồi nhấn Enter.",
+        "MATCH thứ nhất tìm số thứ tự dòng, MATCH thứ hai tìm số thứ tự cột.",
+        "Nếu có XLOOKUP, bạn có thể viết =XLOOKUP(\"T3\",B1:D1,XLOOKUP(\"Vở\",A2:A4,B2:D4)) để ra cùng kết quả."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Xác định vùng số liệu (B2:D4), cột tên sản phẩm và hàng tên tháng.",
+        "Bấm vào ô F2, gõ =INDEX(B2:D4,MATCH(\"Vở\",A2:A4,0),MATCH(\"T3\",B1:D1,0)) rồi nhấn Return.",
+        "MATCH thứ nhất tìm số thứ tự dòng, MATCH thứ hai tìm số thứ tự cột.",
+        "Nếu có XLOOKUP, bạn có thể viết =XLOOKUP(\"T3\",B1:D1,XLOOKUP(\"Vở\",A2:A4,B2:D4)) để ra cùng kết quả."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Xác định vùng số liệu (B2:D4), cột tên sản phẩm và hàng tên tháng.",
+        "Bấm vào ô F2, gõ =INDEX(B2:D4,MATCH(\"Vở\",A2:A4,0),MATCH(\"T3\",B1:D1,0)) rồi nhấn Enter.",
+        "MATCH thứ nhất tìm số thứ tự dòng, MATCH thứ hai tìm số thứ tự cột.",
+        "Nếu có XLOOKUP, bạn có thể viết =XLOOKUP(\"T3\",B1:D1,XLOOKUP(\"Vở\",A2:A4,B2:D4)) để ra cùng kết quả."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Tên sản phẩm hoặc tên tháng không khớp."
+      },
+      {
+        "problem": "Lấy nhầm ô",
+        "fix": "Vùng của MATCH không khớp với số dòng, số cột của vùng trong INDEX."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/index-function",
+      "https://support.google.com/docs/answer/3098242",
+      "https://support.google.com/docs/answer/3093378",
+      "https://support.microsoft.com/vi-vn/excel/functions/match-function",
+      "https://support.microsoft.com/excel/functions/xlookup-function",
+      "https://support.google.com/docs/answer/12405947"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "xlookup-nhieu-dieu-kien",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra cứu theo nhiều điều kiện bằng XLOOKUP",
+    "summary": "Tìm dòng thỏa đồng thời hai điều kiện, ví dụ đúng sản phẩm và đúng màu.",
+    "keywords": [
+      "xlookup nhiều điều kiện",
+      "dò tìm 2 điều kiện",
+      "multiple criteria",
+      "tra theo tên và màu"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Sản phẩm",
+          "Màu",
+          "Giá"
+        ],
+        [
+          "Bút",
+          "Xanh",
+          5000
+        ],
+        [
+          "Bút",
+          "Đỏ",
+          5500
+        ],
+        [
+          "Vở",
+          "Xanh",
+          12000
+        ],
+        [
+          "Vở",
+          "Đỏ",
+          13000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=XLOOKUP(1,(A2:A5=\"Vở\")*(B2:B5=\"Đỏ\"),C2:C5,\"Không có\")",
+      "result": 13000
+    },
+    "win": {
+      "steps": [
+        "Xác định từng cột điều kiện và cột kết quả, tất cả có cùng số dòng.",
+        "Bấm vào ô E2, gõ =XLOOKUP(1,(A2:A5=\"Vở\")*(B2:B5=\"Đỏ\"),C2:C5,\"Không có\") rồi nhấn Enter.",
+        "Phép nhân hai điều kiện cho ra 1 ở dòng thỏa cả hai, XLOOKUP tìm số 1 đó."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Xác định từng cột điều kiện và cột kết quả, tất cả có cùng số dòng.",
+        "Bấm vào ô E2, gõ =XLOOKUP(1,(A2:A5=\"Vở\")*(B2:B5=\"Đỏ\"),C2:C5,\"Không có\") rồi nhấn Return.",
+        "Phép nhân hai điều kiện cho ra 1 ở dòng thỏa cả hai, XLOOKUP tìm số 1 đó."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Xác định từng cột điều kiện và cột kết quả, tất cả có cùng số dòng.",
+        "Bấm vào ô E2, gõ =ARRAYFORMULA(XLOOKUP(1,(A2:A5=\"Vở\")*(B2:B5=\"Đỏ\"),C2:C5,\"Không có\")) rồi nhấn Enter.",
+        "Phép nhân hai điều kiện cho ra 1 ở dòng thỏa cả hai, XLOOKUP tìm số 1 đó."
+      ],
+      "note": "Google Trang tính cần bọc ARRAYFORMULA để tính cả vùng điều kiện.",
+      "formula": "=ARRAYFORMULA(XLOOKUP(1,(A2:A5=\"Vở\")*(B2:B5=\"Đỏ\"),C2:C5,\"Không có\"))"
+    },
+    "errors": [
+      {
+        "problem": "#VALUE! (Excel)",
+        "fix": "Các vùng điều kiện và vùng kết quả không cùng số dòng."
+      },
+      {
+        "problem": "Không có",
+        "fix": "Không dòng nào thỏa đủ điều kiện; kiểm tra chính tả và dấu tiếng Việt."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/excel/functions/xlookup-function",
+      "https://support.google.com/docs/answer/12405947",
+      "https://support.google.com/docs/answer/3093275"
+    ]
+  },
+  {
+    "id": "index-match-nhieu-dieu-kien",
+    "app": "sheet",
+    "category": "Tra cứu",
+    "title": "Tra cứu nhiều điều kiện bằng INDEX và MATCH (cả Excel cũ)",
+    "summary": "Cách làm không cần XLOOKUP để tìm dòng thỏa đồng thời nhiều điều kiện.",
+    "keywords": [
+      "index match nhiều điều kiện",
+      "dò tìm 2 điều kiện excel cũ",
+      "multiple criteria",
+      "không có xlookup"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Sản phẩm",
+          "Màu",
+          "Giá"
+        ],
+        [
+          "Bút",
+          "Xanh",
+          5000
+        ],
+        [
+          "Bút",
+          "Đỏ",
+          5500
+        ],
+        [
+          "Vở",
+          "Xanh",
+          12000
+        ],
+        [
+          "Vở",
+          "Đỏ",
+          13000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=INDEX(C2:C5,MATCH(1,INDEX((A2:A5=\"Bút\")*(B2:B5=\"Đỏ\"),0),0))",
+      "result": 5500
+    },
+    "win": {
+      "steps": [
+        "Xác định cột giá và hai cột điều kiện có cùng số dòng.",
+        "Bấm vào ô E2, gõ =INDEX(C2:C5,MATCH(1,INDEX((A2:A5=\"Bút\")*(B2:B5=\"Đỏ\"),0),0)) rồi nhấn Enter.",
+        "Phần INDEX(...,0) ở bên trong giúp Excel tính cả vùng mà không cần nhập công thức mảng.",
+        "MATCH tìm dòng đầu tiên có giá trị 1, tức là dòng đúng cả hai điều kiện."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Xác định cột giá và hai cột điều kiện có cùng số dòng.",
+        "Bấm vào ô E2, gõ =INDEX(C2:C5,MATCH(1,INDEX((A2:A5=\"Bút\")*(B2:B5=\"Đỏ\"),0),0)) rồi nhấn Return.",
+        "Phần INDEX(...,0) ở bên trong giúp Excel tính cả vùng mà không cần nhập công thức mảng.",
+        "MATCH tìm dòng đầu tiên có giá trị 1, tức là dòng đúng cả hai điều kiện."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Xác định cột giá và hai cột điều kiện có cùng số dòng.",
+        "Bấm vào ô E2, gõ =ARRAYFORMULA(INDEX(C2:C5,MATCH(1,(A2:A5=\"Bút\")*(B2:B5=\"Đỏ\"),0))) rồi nhấn Enter.",
+        "ARRAYFORMULA bọc ngoài giúp Google Trang tính tính từng cặp ô trong hai vùng điều kiện.",
+        "MATCH tìm dòng đầu tiên có giá trị 1, tức là dòng đúng cả hai điều kiện."
+      ],
+      "note": "Google Trang tính dùng ARRAYFORMULA để tính cả vùng điều kiện.",
+      "formula": "=ARRAYFORMULA(INDEX(C2:C5,MATCH(1,(A2:A5=\"Bút\")*(B2:B5=\"Đỏ\"),0)))"
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Không dòng nào thỏa đủ điều kiện."
+      },
+      {
+        "problem": "Kết quả lệch dòng",
+        "fix": "Ba vùng không bắt đầu và kết thúc ở cùng một dòng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/index-function",
+      "https://support.google.com/docs/answer/3098242",
+      "https://support.google.com/docs/answer/3093378",
+      "https://support.microsoft.com/vi-vn/excel/functions/match-function",
+      "https://support.google.com/docs/answer/3093275"
+    ]
+  },
+  {
+    "id": "if-dat-hoac-khong-dat",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Phân loại Đạt hoặc Không đạt bằng IF",
+    "summary": "Trả về một trong hai kết quả tùy điều kiện đúng hay sai.",
+    "keywords": [
+      "hàm if",
+      "nếu thì",
+      "đạt không đạt",
+      "điều kiện đơn"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "An",
+          4.5
+        ]
+      ],
+      "target": "C2",
+      "formula": "=IF(B2>=5,\"Đạt\",\"Không đạt\")",
+      "result": "Không đạt"
+    },
+    "win": {
+      "steps": [
+        "Nhập điểm vào cột B.",
+        "Bấm vào ô C2, gõ =IF(B2>=5,\"Đạt\",\"Không đạt\") rồi nhấn Enter.",
+        "Thứ tự trong hàm là: điều kiện, kết quả khi đúng, kết quả khi sai. Chữ phải đặt trong dấu ngoặc kép."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Nhập điểm vào cột B.",
+        "Bấm vào ô C2, gõ =IF(B2>=5,\"Đạt\",\"Không đạt\") rồi nhấn Return.",
+        "Thứ tự trong hàm là: điều kiện, kết quả khi đúng, kết quả khi sai. Chữ phải đặt trong dấu ngoặc kép."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Nhập điểm vào cột B.",
+        "Bấm vào ô C2, gõ =IF(B2>=5,\"Đạt\",\"Không đạt\") rồi nhấn Enter.",
+        "Thứ tự trong hàm là: điều kiện, kết quả khi đúng, kết quả khi sai. Chữ phải đặt trong dấu ngoặc kép."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#NAME?",
+        "fix": "Chữ trong công thức chưa được đặt trong dấu ngoặc kép."
+      },
+      {
+        "problem": "Kết quả bị ngược",
+        "fix": "Đổi chỗ kết quả đúng và kết quả sai."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/if-function-nested-formulas-and-avoiding-pitfalls",
+      "https://support.google.com/docs/answer/3093364"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "if-long-nhau-xep-loai",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Xếp loại nhiều mức bằng IF lồng nhau",
+    "summary": "Đặt IF bên trong IF để chia thành nhiều mức, dùng được cả trên Excel cũ.",
+    "keywords": [
+      "if lồng nhau",
+      "nested if",
+      "xếp loại học lực",
+      "nhiều điều kiện if"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "Bình",
+          7
+        ]
+      ],
+      "target": "C2",
+      "formula": "=IF(B2>=8,\"Giỏi\",IF(B2>=6.5,\"Khá\",IF(B2>=5,\"Trung bình\",\"Yếu\")))",
+      "result": "Khá"
+    },
+    "win": {
+      "steps": [
+        "Ghi ra các mốc theo thứ tự từ cao xuống thấp: 8, 6.5, 5.",
+        "Bấm vào ô C2, gõ =IF(B2>=8,\"Giỏi\",IF(B2>=6.5,\"Khá\",IF(B2>=5,\"Trung bình\",\"Yếu\"))) rồi nhấn Enter.",
+        "Hàm kiểm tra lần lượt và dừng ở điều kiện đúng đầu tiên.",
+        "Mỗi IF mở ra cần một dấu ngoặc đóng ở cuối."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Ghi ra các mốc theo thứ tự từ cao xuống thấp: 8, 6.5, 5.",
+        "Bấm vào ô C2, gõ =IF(B2>=8,\"Giỏi\",IF(B2>=6.5,\"Khá\",IF(B2>=5,\"Trung bình\",\"Yếu\"))) rồi nhấn Return.",
+        "Hàm kiểm tra lần lượt và dừng ở điều kiện đúng đầu tiên.",
+        "Mỗi IF mở ra cần một dấu ngoặc đóng ở cuối."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Ghi ra các mốc theo thứ tự từ cao xuống thấp: 8, 6.5, 5.",
+        "Bấm vào ô C2, gõ =IF(B2>=8,\"Giỏi\",IF(B2>=6.5,\"Khá\",IF(B2>=5,\"Trung bình\",\"Yếu\"))) rồi nhấn Enter.",
+        "Hàm kiểm tra lần lượt và dừng ở điều kiện đúng đầu tiên.",
+        "Mỗi IF mở ra cần một dấu ngoặc đóng ở cuối."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Điểm cao vẫn ra loại thấp",
+        "fix": "Các mốc đang xếp sai thứ tự."
+      },
+      {
+        "problem": "Excel báo lỗi công thức",
+        "fix": "Thiếu hoặc thừa dấu ngoặc đơn."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/if-function-nested-formulas-and-avoiding-pitfalls",
+      "https://support.google.com/docs/answer/3093364"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ifs-xep-loai-nhieu-muc",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Xếp loại nhiều mức gọn hơn bằng IFS",
+    "summary": "Liệt kê từng cặp điều kiện và kết quả, không phải lồng nhiều IF.",
+    "keywords": [
+      "hàm ifs",
+      "nhiều điều kiện",
+      "thay if lồng nhau",
+      "xếp loại"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "Chi",
+          5.5
+        ]
+      ],
+      "target": "C2",
+      "formula": "=IFS(B2>=8,\"Giỏi\",B2>=6.5,\"Khá\",B2>=5,\"Trung bình\",TRUE,\"Yếu\")",
+      "result": "Trung bình"
+    },
+    "win": {
+      "steps": [
+        "Sắp các điều kiện từ mốc cao xuống mốc thấp.",
+        "Bấm vào ô C2, gõ =IFS(B2>=8,\"Giỏi\",B2>=6.5,\"Khá\",B2>=5,\"Trung bình\",TRUE,\"Yếu\") rồi nhấn Enter.",
+        "Cặp TRUE,\"Yếu\" ở cuối dùng cho mọi trường hợp còn lại."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2019 trở lên."
+    },
+    "mac": {
+      "steps": [
+        "Sắp các điều kiện từ mốc cao xuống mốc thấp.",
+        "Bấm vào ô C2, gõ =IFS(B2>=8,\"Giỏi\",B2>=6.5,\"Khá\",B2>=5,\"Trung bình\",TRUE,\"Yếu\") rồi nhấn Return.",
+        "Cặp TRUE,\"Yếu\" ở cuối dùng cho mọi trường hợp còn lại."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2019 trở lên."
+    },
+    "google": {
+      "steps": [
+        "Sắp các điều kiện từ mốc cao xuống mốc thấp.",
+        "Bấm vào ô C2, gõ =IFS(B2>=8,\"Giỏi\",B2>=6.5,\"Khá\",B2>=5,\"Trung bình\",TRUE,\"Yếu\") rồi nhấn Enter.",
+        "Cặp TRUE,\"Yếu\" ở cuối dùng cho mọi trường hợp còn lại."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Không điều kiện nào đúng; thêm cặp TRUE ở cuối."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel không có IFS."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/ifs-function",
+      "https://support.google.com/docs/answer/7014145"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "if-ket-hop-and",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Xét thưởng khi đạt đủ mọi điều kiện bằng IF và AND",
+    "summary": "AND chỉ đúng khi tất cả điều kiện đều đúng.",
+    "keywords": [
+      "if and",
+      "hàm and",
+      "và",
+      "đồng thời nhiều điều kiện",
+      "xét thưởng"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Nhân viên",
+          "Doanh số",
+          "Ngày công"
+        ],
+        [
+          "Lan",
+          60,
+          24
+        ]
+      ],
+      "target": "D2",
+      "formula": "=IF(AND(B2>=50,C2>=22),\"Thưởng\",\"Không\")",
+      "result": "Thưởng"
+    },
+    "win": {
+      "steps": [
+        "Nhập doanh số và số ngày công của nhân viên.",
+        "Bấm vào ô D2, gõ =IF(AND(B2>=50,C2>=22),\"Thưởng\",\"Không\") rồi nhấn Enter.",
+        "Chỉ khi doanh số từ 50 và ngày công từ 22 thì kết quả mới là \"Thưởng\"."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Nhập doanh số và số ngày công của nhân viên.",
+        "Bấm vào ô D2, gõ =IF(AND(B2>=50,C2>=22),\"Thưởng\",\"Không\") rồi nhấn Return.",
+        "Chỉ khi doanh số từ 50 và ngày công từ 22 thì kết quả mới là \"Thưởng\"."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Nhập doanh số và số ngày công của nhân viên.",
+        "Bấm vào ô D2, gõ =IF(AND(B2>=50,C2>=22),\"Thưởng\",\"Không\") rồi nhấn Enter.",
+        "Chỉ khi doanh số từ 50 và ngày công từ 22 thì kết quả mới là \"Thưởng\"."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Kết quả không đúng mong đợi",
+        "fix": "Kiểm tra mốc và dấu so sánh; ô số đang lưu dạng chữ cũng làm phép so sánh sai."
+      },
+      {
+        "problem": "Excel báo lỗi công thức",
+        "fix": "AND phải đóng ngoặc trước khi ghi hai kết quả của IF."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/logical-functions-reference",
+      "https://support.google.com/docs/answer/3093301",
+      "https://support.microsoft.com/en-us/excel/using-if-with-and-or-and-not-functions-in-excel",
+      "https://support.google.com/docs/answer/3093364"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "if-ket-hop-or",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Chỉ cần đạt một điều kiện bằng IF và OR",
+    "summary": "OR đúng khi có ít nhất một điều kiện đúng.",
+    "keywords": [
+      "if or",
+      "hàm or",
+      "hoặc",
+      "một trong các điều kiện",
+      "miễn phí ship"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Khách",
+          "Tổng tiền",
+          "Thẻ VIP"
+        ],
+        [
+          "Minh",
+          300000,
+          "Có"
+        ]
+      ],
+      "target": "D2",
+      "formula": "=IF(OR(B2>=500000,C2=\"Có\"),\"Miễn phí ship\",\"Tính phí ship\")",
+      "result": "Miễn phí ship"
+    },
+    "win": {
+      "steps": [
+        "Nhập tổng tiền và cột cho biết khách có thẻ VIP hay không.",
+        "Bấm vào ô D2, gõ =IF(OR(B2>=500000,C2=\"Có\"),\"Miễn phí ship\",\"Tính phí ship\") rồi nhấn Enter.",
+        "Khách được miễn phí nếu mua từ 500.000 hoặc có thẻ VIP."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Nhập tổng tiền và cột cho biết khách có thẻ VIP hay không.",
+        "Bấm vào ô D2, gõ =IF(OR(B2>=500000,C2=\"Có\"),\"Miễn phí ship\",\"Tính phí ship\") rồi nhấn Return.",
+        "Khách được miễn phí nếu mua từ 500.000 hoặc có thẻ VIP."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Nhập tổng tiền và cột cho biết khách có thẻ VIP hay không.",
+        "Bấm vào ô D2, gõ =IF(OR(B2>=500000,C2=\"Có\"),\"Miễn phí ship\",\"Tính phí ship\") rồi nhấn Enter.",
+        "Khách được miễn phí nếu mua từ 500.000 hoặc có thẻ VIP."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Điều kiện chữ không khớp",
+        "fix": "Ô có khoảng trắng thừa hoặc viết khác với chữ trong công thức."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Chữ so sánh chưa đặt trong dấu ngoặc kép."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/logical-functions-reference",
+      "https://support.google.com/docs/answer/3093306",
+      "https://support.microsoft.com/en-us/excel/using-if-with-and-or-and-not-functions-in-excel",
+      "https://support.google.com/docs/answer/3093364"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "if-ket-hop-not-phu-dinh",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Đảo ngược điều kiện bằng NOT",
+    "summary": "NOT biến đúng thành sai và ngược lại, dùng khi muốn lọc các trường hợp \"không phải\".",
+    "keywords": [
+      "hàm not",
+      "phủ định",
+      "khác với",
+      "if not"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Đơn",
+          "Trạng thái"
+        ],
+        [
+          "DH01",
+          "Đang giao"
+        ]
+      ],
+      "target": "C2",
+      "formula": "=IF(NOT(B2=\"Đã thanh toán\"),\"Cần nhắc\",\"Xong\")",
+      "result": "Cần nhắc"
+    },
+    "win": {
+      "steps": [
+        "Nhập trạng thái đơn hàng vào cột B.",
+        "Bấm vào ô C2, gõ =IF(NOT(B2=\"Đã thanh toán\"),\"Cần nhắc\",\"Xong\") rồi nhấn Enter.",
+        "Mọi trạng thái không phải \"Đã thanh toán\" đều được đánh dấu \"Cần nhắc\".",
+        "Cách viết B2<>\"Đã thanh toán\" cho cùng kết quả."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Nhập trạng thái đơn hàng vào cột B.",
+        "Bấm vào ô C2, gõ =IF(NOT(B2=\"Đã thanh toán\"),\"Cần nhắc\",\"Xong\") rồi nhấn Return.",
+        "Mọi trạng thái không phải \"Đã thanh toán\" đều được đánh dấu \"Cần nhắc\".",
+        "Cách viết B2<>\"Đã thanh toán\" cho cùng kết quả."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Nhập trạng thái đơn hàng vào cột B.",
+        "Bấm vào ô C2, gõ =IF(NOT(B2=\"Đã thanh toán\"),\"Cần nhắc\",\"Xong\") rồi nhấn Enter.",
+        "Mọi trạng thái không phải \"Đã thanh toán\" đều được đánh dấu \"Cần nhắc\".",
+        "Cách viết B2<>\"Đã thanh toán\" cho cùng kết quả."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Đơn đã trả tiền vẫn bị nhắc",
+        "fix": "Trạng thái trong ô có khoảng trắng thừa hoặc viết khác."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Chữ so sánh chưa đặt trong dấu ngoặc kép."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/logical-functions-reference",
+      "https://support.microsoft.com/en-us/excel/using-if-with-and-or-and-not-functions-in-excel",
+      "https://support.google.com/docs/answer/3093364",
+      "https://support.google.com/docs/answer/3093305"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "if-kiem-tra-o-trong",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Kiểm tra ô trống bằng IF",
+    "summary": "Hiện trạng thái khác nhau khi ô đã có hoặc chưa có dữ liệu.",
+    "keywords": [
+      "if ô trống",
+      "kiểm tra rỗng",
+      "chưa nhập",
+      "blank cell"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Ngày nộp"
+        ],
+        [
+          "An",
+          ""
+        ]
+      ],
+      "target": "C2",
+      "formula": "=IF(B2=\"\",\"Chưa nộp\",\"Đã nộp\")",
+      "result": "Chưa nộp"
+    },
+    "win": {
+      "steps": [
+        "Để trống cột B với những người chưa nộp.",
+        "Bấm vào ô C2, gõ =IF(B2=\"\",\"Chưa nộp\",\"Đã nộp\") rồi nhấn Enter.",
+        "Hai dấu ngoặc kép liền nhau \"\" nghĩa là rỗng."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Để trống cột B với những người chưa nộp.",
+        "Bấm vào ô C2, gõ =IF(B2=\"\",\"Chưa nộp\",\"Đã nộp\") rồi nhấn Return.",
+        "Hai dấu ngoặc kép liền nhau \"\" nghĩa là rỗng."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Để trống cột B với những người chưa nộp.",
+        "Bấm vào ô C2, gõ =IF(B2=\"\",\"Chưa nộp\",\"Đã nộp\") rồi nhấn Enter.",
+        "Hai dấu ngoặc kép liền nhau \"\" nghĩa là rỗng."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Ô nhìn trống nhưng ra \"Đã nộp\"",
+        "fix": "Ô đang chứa khoảng trắng; xóa nội dung ô."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/using-if-to-check-if-a-cell-is-blank",
+      "https://support.google.com/docs/answer/3093364"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "iferror-thay-loi-chia-cho-0",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Thay thông báo lỗi bằng nội dung dễ đọc với IFERROR",
+    "summary": "Khi công thức gặp lỗi, hiện một nội dung do bạn chọn thay vì mã lỗi.",
+    "keywords": [
+      "iferror",
+      "ẩn lỗi",
+      "div/0",
+      "bẫy lỗi",
+      "chia cho 0"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Sản phẩm",
+          "Doanh thu",
+          "Số lượng"
+        ],
+        [
+          "Bút",
+          50000,
+          0
+        ]
+      ],
+      "target": "D2",
+      "formula": "=IFERROR(B2/C2,\"Chưa bán\")",
+      "result": "Chưa bán"
+    },
+    "win": {
+      "steps": [
+        "Viết và kiểm tra phép tính gốc trước, ví dụ =B2/C2.",
+        "Bấm vào ô D2, gõ =IFERROR(B2/C2,\"Chưa bán\") rồi nhấn Enter.",
+        "Vế đầu của IFERROR là phép tính, vế sau là nội dung thay thế khi có lỗi."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Viết và kiểm tra phép tính gốc trước, ví dụ =B2/C2.",
+        "Bấm vào ô D2, gõ =IFERROR(B2/C2,\"Chưa bán\") rồi nhấn Return.",
+        "Vế đầu của IFERROR là phép tính, vế sau là nội dung thay thế khi có lỗi."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Viết và kiểm tra phép tính gốc trước, ví dụ =B2/C2.",
+        "Bấm vào ô D2, gõ =IFERROR(B2/C2,\"Chưa bán\") rồi nhấn Enter.",
+        "Vế đầu của IFERROR là phép tính, vế sau là nội dung thay thế khi có lỗi."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Lỗi gõ sai bị che mất",
+        "fix": "IFERROR bắt mọi loại lỗi; chỉ bọc nó sau khi công thức gốc đã đúng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/iferror-function",
+      "https://support.google.com/docs/answer/3093304"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ifna-khi-khong-tim-thay",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Báo \"Chưa có mã\" khi tra cứu không thấy bằng IFNA",
+    "summary": "Chỉ thay lỗi #N/A, các lỗi khác vẫn hiện ra để bạn sửa.",
+    "keywords": [
+      "ifna",
+      "lỗi n/a",
+      "vlookup không tìm thấy",
+      "ẩn na"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Mã",
+          "Giá"
+        ],
+        [
+          "A01",
+          5000
+        ],
+        [
+          "A02",
+          12000
+        ]
+      ],
+      "target": "D2",
+      "formula": "=IFNA(VLOOKUP(\"A09\",A2:B3,2,FALSE),\"Chưa có mã\")",
+      "result": "Chưa có mã"
+    },
+    "win": {
+      "steps": [
+        "Viết công thức tra cứu và chạy thử với một mã có thật.",
+        "Bấm vào ô D2, gõ =IFNA(VLOOKUP(\"A09\",A2:B3,2,FALSE),\"Chưa có mã\") rồi nhấn Enter.",
+        "Bọc công thức tra cứu trong IFNA và ghi nội dung thay thế ở vế sau."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Viết công thức tra cứu và chạy thử với một mã có thật.",
+        "Bấm vào ô D2, gõ =IFNA(VLOOKUP(\"A09\",A2:B3,2,FALSE),\"Chưa có mã\") rồi nhấn Return.",
+        "Bọc công thức tra cứu trong IFNA và ghi nội dung thay thế ở vế sau."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Viết công thức tra cứu và chạy thử với một mã có thật.",
+        "Bấm vào ô D2, gõ =IFNA(VLOOKUP(\"A09\",A2:B3,2,FALSE),\"Chưa có mã\") rồi nhấn Enter.",
+        "Bọc công thức tra cứu trong IFNA và ghi nội dung thay thế ở vế sau."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "Vẫn hiện lỗi khác như #REF!",
+        "fix": "IFNA chỉ xử lý #N/A; hãy sửa công thức tra cứu bên trong."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/ifna-function",
+      "https://support.google.com/docs/answer/9365944"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "switch-doi-ma-thanh-ten",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Đổi mã viết tắt thành tên đầy đủ bằng SWITCH",
+    "summary": "So một ô với danh sách giá trị và trả về kết quả tương ứng.",
+    "keywords": [
+      "hàm switch",
+      "đổi mã thành tên",
+      "nhiều trường hợp",
+      "thay if lồng nhau"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Mã phòng"
+        ],
+        [
+          "KD"
+        ]
+      ],
+      "target": "B2",
+      "formula": "=SWITCH(A2,\"KT\",\"Kế toán\",\"KD\",\"Kinh doanh\",\"NS\",\"Nhân sự\",\"Khác\")",
+      "result": "Kinh doanh"
+    },
+    "win": {
+      "steps": [
+        "Liệt kê các mã và tên tương ứng cần đổi.",
+        "Bấm vào ô B2, gõ =SWITCH(A2,\"KT\",\"Kế toán\",\"KD\",\"Kinh doanh\",\"NS\",\"Nhân sự\",\"Khác\") rồi nhấn Enter.",
+        "Sau ô cần xét là từng cặp mã và tên; giá trị lẻ cuối cùng là kết quả mặc định."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2019 trở lên."
+    },
+    "mac": {
+      "steps": [
+        "Liệt kê các mã và tên tương ứng cần đổi.",
+        "Bấm vào ô B2, gõ =SWITCH(A2,\"KT\",\"Kế toán\",\"KD\",\"Kinh doanh\",\"NS\",\"Nhân sự\",\"Khác\") rồi nhấn Return.",
+        "Sau ô cần xét là từng cặp mã và tên; giá trị lẻ cuối cùng là kết quả mặc định."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2019 trở lên."
+    },
+    "google": {
+      "steps": [
+        "Liệt kê các mã và tên tương ứng cần đổi.",
+        "Bấm vào ô B2, gõ =SWITCH(A2,\"KT\",\"Kế toán\",\"KD\",\"Kinh doanh\",\"NS\",\"Nhân sự\",\"Khác\") rồi nhấn Enter.",
+        "Sau ô cần xét là từng cặp mã và tên; giá trị lẻ cuối cùng là kết quả mặc định."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#N/A",
+        "fix": "Không mã nào khớp và thiếu giá trị mặc định."
+      },
+      {
+        "problem": "#NAME?",
+        "fix": "Phiên bản Excel không có SWITCH."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/switch-function",
+      "https://support.google.com/docs/answer/7013690"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "choose-chon-gia-tri-theo-so-thu-tu",
+    "app": "sheet",
+    "category": "Logic",
+    "title": "Chọn giá trị theo số thứ tự bằng CHOOSE",
+    "summary": "Số 1 lấy mục đầu, số 2 lấy mục thứ hai, cứ thế tiếp tục.",
+    "keywords": [
+      "hàm choose",
+      "chọn theo số",
+      "đổi số thành quý",
+      "đổi số thành chữ"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Đợt",
+          "Số quý"
+        ],
+        [
+          "Báo cáo",
+          3
+        ]
+      ],
+      "target": "C2",
+      "formula": "=CHOOSE(B2,\"Quý I\",\"Quý II\",\"Quý III\",\"Quý IV\")",
+      "result": "Quý III"
+    },
+    "win": {
+      "steps": [
+        "Nhập số thứ tự vào ô B2.",
+        "Bấm vào ô C2, gõ =CHOOSE(B2,\"Quý I\",\"Quý II\",\"Quý III\",\"Quý IV\") rồi nhấn Enter.",
+        "Tham số đầu là số thứ tự, các tham số sau là danh sách lựa chọn theo đúng thứ tự."
+      ]
+    },
+    "mac": {
+      "steps": [
+        "Nhập số thứ tự vào ô B2.",
+        "Bấm vào ô C2, gõ =CHOOSE(B2,\"Quý I\",\"Quý II\",\"Quý III\",\"Quý IV\") rồi nhấn Return.",
+        "Tham số đầu là số thứ tự, các tham số sau là danh sách lựa chọn theo đúng thứ tự."
+      ]
+    },
+    "google": {
+      "steps": [
+        "Nhập số thứ tự vào ô B2.",
+        "Bấm vào ô C2, gõ =CHOOSE(B2,\"Quý I\",\"Quý II\",\"Quý III\",\"Quý IV\") rồi nhấn Enter.",
+        "Tham số đầu là số thứ tự, các tham số sau là danh sách lựa chọn theo đúng thứ tự."
+      ]
+    },
+    "errors": [
+      {
+        "problem": "#VALUE! (Excel) hoặc #NUM! (Google Trang tính)",
+        "fix": "Số thứ tự nhỏ hơn 1 hoặc lớn hơn số mục trong danh sách."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/choose-function",
+      "https://support.google.com/docs/answer/3093371"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "filter-loc-dong-theo-phong-ban",
+    "app": "sheet",
+    "category": "Lọc và sắp xếp",
+    "title": "Lọc danh sách theo điều kiện bằng FILTER",
+    "summary": "Tạo danh sách con tự cập nhật, chỉ gồm các dòng thỏa điều kiện.",
+    "keywords": [
+      "hàm filter",
+      "lọc bằng công thức",
+      "lọc theo phòng ban",
+      "trích danh sách"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Phòng",
+          "Lương"
+        ],
+        [
+          "Lan",
+          "KT",
+          12000000
+        ],
+        [
+          "Minh",
+          "KD",
+          15000000
+        ],
+        [
+          "Hoa",
+          "KT",
+          11000000
+        ],
+        [
+          "Nam",
+          "KD",
+          9000000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=FILTER(A2:C5,B2:B5=\"KD\",\"Không có\")",
+      "result": "Minh"
+    },
+    "win": {
+      "steps": [
+        "Chừa đủ ô trống ở bên phải và bên dưới ô đặt công thức.",
+        "Bấm vào ô E2, gõ =FILTER(A2:C5,B2:B5=\"KD\",\"Không có\") rồi nhấn Enter.",
+        "Kết quả tự tràn ra nhiều ô: hai dòng của Minh và Nam."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Chừa đủ ô trống ở bên phải và bên dưới ô đặt công thức.",
+        "Bấm vào ô E2, gõ =FILTER(A2:C5,B2:B5=\"KD\",\"Không có\") rồi nhấn Return.",
+        "Kết quả tự tràn ra nhiều ô: hai dòng của Minh và Nam."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Chừa đủ ô trống ở bên phải và bên dưới ô đặt công thức.",
+        "Bấm vào ô E2, gõ =IFNA(FILTER(A2:C5,B2:B5=\"KD\"),\"Không có\") rồi nhấn Enter.",
+        "Kết quả tự tràn ra nhiều ô: hai dòng của Minh và Nam."
+      ],
+      "note": "FILTER của Google không có tham số cho trường hợp rỗng, nên dùng IFNA bọc ngoài. Nếu vùng tràn bị vướng dữ liệu sẽ báo #REF!.",
+      "formula": "=IFNA(FILTER(A2:C5,B2:B5=\"KD\"),\"Không có\")"
+    },
+    "errors": [
+      {
+        "problem": "#SPILL! (Excel) hoặc #REF! (Google Trang tính)",
+        "fix": "Vùng bên dưới hoặc bên phải đang có dữ liệu; hãy dọn trống cho kết quả tràn ra."
+      },
+      {
+        "problem": "#CALC! (Excel)",
+        "fix": "Không dòng nào thỏa mà chưa ghi giá trị cho trường hợp rỗng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/filter-function",
+      "https://support.google.com/docs/answer/3093197",
+      "https://support.google.com/docs/answer/9365944"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "filter-loc-nhieu-dieu-kien",
+    "app": "sheet",
+    "category": "Lọc và sắp xếp",
+    "title": "Lọc theo nhiều điều kiện cùng lúc bằng FILTER",
+    "summary": "Chỉ giữ các dòng thỏa đồng thời mọi điều kiện.",
+    "keywords": [
+      "filter nhiều điều kiện",
+      "lọc 2 điều kiện",
+      "filter and",
+      "filter or"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Phòng",
+          "Lương"
+        ],
+        [
+          "Lan",
+          "KT",
+          12000000
+        ],
+        [
+          "Minh",
+          "KD",
+          15000000
+        ],
+        [
+          "Hoa",
+          "KT",
+          11000000
+        ],
+        [
+          "Nam",
+          "KD",
+          9000000
+        ]
+      ],
+      "target": "E2",
+      "formula": "=FILTER(A2:C5,(B2:B5=\"KT\")*(C2:C5>11500000),\"Không có\")",
+      "result": "Lan"
+    },
+    "win": {
+      "steps": [
+        "Chừa đủ ô trống cho kết quả tràn ra.",
+        "Bấm vào ô E2, gõ =FILTER(A2:C5,(B2:B5=\"KT\")*(C2:C5>11500000),\"Không có\") rồi nhấn Enter.",
+        "Dấu * giữa hai điều kiện nghĩa là \"và\"; muốn \"hoặc\" thì thay bằng dấu +."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Chừa đủ ô trống cho kết quả tràn ra.",
+        "Bấm vào ô E2, gõ =FILTER(A2:C5,(B2:B5=\"KT\")*(C2:C5>11500000),\"Không có\") rồi nhấn Return.",
+        "Dấu * giữa hai điều kiện nghĩa là \"và\"; muốn \"hoặc\" thì thay bằng dấu +."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Chừa đủ ô trống cho kết quả tràn ra.",
+        "Bấm vào ô E2, gõ =FILTER(A2:C5,B2:B5=\"KT\",C2:C5>11500000) rồi nhấn Enter.",
+        "Mỗi điều kiện là một tham số, nghĩa là \"và\"; muốn \"hoặc\" thì gộp thành một điều kiện bằng dấu +, ví dụ =FILTER(A2:C5,(B2:B5=\"KT\")+(C2:C5>11500000))."
+      ],
+      "note": "Google Trang tính cho ghi mỗi điều kiện thành một tham số riêng, cách nhau bằng dấu phẩy. Không có dòng phù hợp sẽ ra #N/A.",
+      "formula": "=FILTER(A2:C5,B2:B5=\"KT\",C2:C5>11500000)"
+    },
+    "errors": [
+      {
+        "problem": "#SPILL! (Excel) hoặc #REF! (Google Trang tính)",
+        "fix": "Vùng bên dưới hoặc bên phải đang có dữ liệu; hãy dọn trống cho kết quả tràn ra."
+      },
+      {
+        "problem": "#VALUE! (Excel)",
+        "fix": "Vùng điều kiện không cùng số dòng với vùng dữ liệu."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/filter-function",
+      "https://support.google.com/docs/answer/3093197"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "unique-lay-danh-sach-khong-trung",
+    "app": "sheet",
+    "category": "Lọc và sắp xếp",
+    "title": "Lấy danh sách không trùng lặp bằng UNIQUE",
+    "summary": "Rút ra mỗi giá trị một lần, giữ nguyên dữ liệu gốc.",
+    "keywords": [
+      "hàm unique",
+      "loại trùng",
+      "danh sách duy nhất",
+      "remove duplicates bằng công thức"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tỉnh"
+        ],
+        [
+          "Hà Nội"
+        ],
+        [
+          "Đà Nẵng"
+        ],
+        [
+          "Hà Nội"
+        ],
+        [
+          "Cần Thơ"
+        ],
+        [
+          "Đà Nẵng"
+        ]
+      ],
+      "target": "C2",
+      "formula": "=UNIQUE(A2:A6)",
+      "result": "Hà Nội"
+    },
+    "win": {
+      "steps": [
+        "Chừa trống các ô bên dưới ô đặt công thức.",
+        "Bấm vào ô C2, gõ =UNIQUE(A2:A6) rồi nhấn Enter.",
+        "Kết quả tràn xuống ba dòng: Hà Nội, Đà Nẵng, Cần Thơ."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Chừa trống các ô bên dưới ô đặt công thức.",
+        "Bấm vào ô C2, gõ =UNIQUE(A2:A6) rồi nhấn Return.",
+        "Kết quả tràn xuống ba dòng: Hà Nội, Đà Nẵng, Cần Thơ."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Chừa trống các ô bên dưới ô đặt công thức.",
+        "Bấm vào ô C2, gõ =UNIQUE(A2:A6) rồi nhấn Enter.",
+        "Kết quả tràn xuống ba dòng: Hà Nội, Đà Nẵng, Cần Thơ."
+      ],
+      "note": "Nếu vùng tràn bị vướng dữ liệu, Google Trang tính báo #REF!."
+    },
+    "errors": [
+      {
+        "problem": "#SPILL! (Excel) hoặc #REF! (Google Trang tính)",
+        "fix": "Vùng bên dưới hoặc bên phải đang có dữ liệu; hãy dọn trống cho kết quả tràn ra."
+      },
+      {
+        "problem": "Vẫn còn giá trị giống nhau",
+        "fix": "Các ô khác nhau ở khoảng trắng thừa; làm sạch bằng TRIM trước."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-gb/office/unique-function-c5ab87fd-30a3-4ce9-9d1a-40204fb85e1e",
+      "https://support.google.com/docs/answer/10522653"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sort-sap-xep-giam-dan-bang-cong-thuc",
+    "app": "sheet",
+    "category": "Lọc và sắp xếp",
+    "title": "Sắp xếp bảng bằng công thức SORT",
+    "summary": "Tạo bản sao đã sắp xếp, tự cập nhật khi dữ liệu gốc thay đổi.",
+    "keywords": [
+      "hàm sort",
+      "sắp xếp bằng công thức",
+      "xếp hạng điểm cao xuống thấp",
+      "giảm dần"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "An",
+          7
+        ],
+        [
+          "Bình",
+          9
+        ],
+        [
+          "Chi",
+          6
+        ],
+        [
+          "Dũng",
+          8
+        ]
+      ],
+      "target": "D2",
+      "formula": "=SORT(A2:B5,2,-1)",
+      "result": "Bình"
+    },
+    "win": {
+      "steps": [
+        "Chừa trống vùng bên phải bảng cho kết quả.",
+        "Bấm vào ô D2, gõ =SORT(A2:B5,2,-1) rồi nhấn Enter.",
+        "Số 2 là cột dùng để sắp xếp, -1 là giảm dần (1 là tăng dần). Dòng đầu kết quả là Bình."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Chừa trống vùng bên phải bảng cho kết quả.",
+        "Bấm vào ô D2, gõ =SORT(A2:B5,2,-1) rồi nhấn Return.",
+        "Số 2 là cột dùng để sắp xếp, -1 là giảm dần (1 là tăng dần). Dòng đầu kết quả là Bình."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Chừa trống vùng bên phải bảng cho kết quả.",
+        "Bấm vào ô D2, gõ =SORT(A2:B5,2,FALSE) rồi nhấn Enter.",
+        "Số 2 là cột dùng để sắp xếp, FALSE là giảm dần (TRUE là tăng dần). Dòng đầu kết quả là Bình."
+      ],
+      "note": "Google dùng TRUE cho tăng dần và FALSE cho giảm dần.",
+      "formula": "=SORT(A2:B5,2,FALSE)"
+    },
+    "errors": [
+      {
+        "problem": "#SPILL! (Excel) hoặc #REF! (Google Trang tính)",
+        "fix": "Vùng bên dưới hoặc bên phải đang có dữ liệu; hãy dọn trống cho kết quả tràn ra."
+      },
+      {
+        "problem": "#VALUE! (Excel)",
+        "fix": "Số cột sắp xếp lớn hơn số cột của vùng."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/sort-function",
+      "https://support.google.com/docs/answer/3093150"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sortby-sap-xep-theo-cot-khac",
+    "app": "sheet",
+    "category": "Lọc và sắp xếp",
+    "title": "Sắp xếp một cột theo giá trị của cột khác bằng SORTBY",
+    "summary": "Ví dụ xếp tên theo điểm mà kết quả chỉ hiện cột tên.",
+    "keywords": [
+      "hàm sortby",
+      "sắp xếp theo cột khác",
+      "xếp tên theo điểm",
+      "sort by"
+    ],
+    "example": {
+      "cells": [
+        [
+          "Tên",
+          "Điểm"
+        ],
+        [
+          "An",
+          7
+        ],
+        [
+          "Bình",
+          9
+        ],
+        [
+          "Chi",
+          6
+        ],
+        [
+          "Dũng",
+          8
+        ]
+      ],
+      "target": "D2",
+      "formula": "=SORTBY(A2:A5,B2:B5,1)",
+      "result": "Chi"
+    },
+    "win": {
+      "steps": [
+        "Xác định cột cần hiện và cột dùng làm tiêu chí, hai cột cùng số dòng.",
+        "Bấm vào ô D2, gõ =SORTBY(A2:A5,B2:B5,1) rồi nhấn Enter.",
+        "Số 1 là tăng dần, -1 là giảm dần. Người điểm thấp nhất (Chi) đứng đầu."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "mac": {
+      "steps": [
+        "Xác định cột cần hiện và cột dùng làm tiêu chí, hai cột cùng số dòng.",
+        "Bấm vào ô D2, gõ =SORTBY(A2:A5,B2:B5,1) rồi nhấn Return.",
+        "Số 1 là tăng dần, -1 là giảm dần. Người điểm thấp nhất (Chi) đứng đầu."
+      ],
+      "note": "Cần Microsoft 365 hoặc Excel 2021 trở lên; Excel 2016 và 2019 không có hàm này."
+    },
+    "google": {
+      "steps": [
+        "Xác định cột cần hiện và cột dùng làm tiêu chí, hai cột cùng số dòng.",
+        "Bấm vào ô D2, gõ =SORT(A2:A5,B2:B5,TRUE) rồi nhấn Enter.",
+        "TRUE là tăng dần, FALSE là giảm dần. Người điểm thấp nhất (Chi) đứng đầu."
+      ],
+      "note": "Google Trang tính không có SORTBY; dùng SORT và đưa thẳng cột điểm vào làm tiêu chí.",
+      "formula": "=SORT(A2:A5,B2:B5,TRUE)"
+    },
+    "errors": [
+      {
+        "problem": "#SPILL! (Excel) hoặc #REF! (Google Trang tính)",
+        "fix": "Vùng bên dưới hoặc bên phải đang có dữ liệu; hãy dọn trống cho kết quả tràn ra."
+      },
+      {
+        "problem": "#VALUE! (Excel)",
+        "fix": "Hai cột không cùng số dòng hoặc thứ tự sắp xếp khác 1 và -1."
+      }
+    ],
+    "sources": [
+      "https://support.microsoft.com/en-us/excel/functions/sortby-function",
+      "https://support.google.com/docs/answer/3093150",
+      "https://support.google.com/docs/table/25273"
+    ],
+    "checked": "2026-12-30"
+  }
+]

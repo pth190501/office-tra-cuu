@@ -1,0 +1,1815 @@
+[
+ {
+  "id": "lay-ky-tu-ben-trai-left",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Lấy ký tự đầu chuỗi bằng LEFT",
+  "summary": "Cắt một số ký tự tính từ bên trái, ví dụ lấy mã vùng ở đầu mã hàng.",
+  "keywords": [
+   "left",
+   "lấy ký tự đầu",
+   "cắt chuỗi bên trái",
+   "tách mã"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Mã hàng"
+    ],
+    [
+     "HN-2026-001"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=LEFT(A2,2)",
+   "result": "HN"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =LEFT(A2,2) rồi nhấn Enter.",
+    "Đổi số 2 thành số ký tự bạn cần lấy."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =LEFT(A2,2) rồi nhấn Return.",
+    "Đổi số 2 thành số ký tự bạn cần lấy."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =LEFT(A2,2) rồi nhấn Enter (Mac: Return).",
+    "Đổi số 2 thành số ký tự bạn cần lấy."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "errors": [
+   {
+    "problem": "Kết quả là chữ nên không tính toán được",
+    "fix": "LEFT luôn trả về văn bản; bọc thêm VALUE nếu cần số."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/left-function",
+   "https://support.google.com/docs/answer/3094079"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "lay-ky-tu-ben-phai-right",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Lấy ký tự cuối chuỗi bằng RIGHT",
+  "summary": "Cắt một số ký tự tính từ bên phải, ví dụ lấy số thứ tự ở cuối mã.",
+  "keywords": [
+   "right",
+   "lấy ký tự cuối",
+   "cắt chuỗi bên phải",
+   "lấy 3 số cuối"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Mã hàng"
+    ],
+    [
+     "HN-2026-001"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=RIGHT(A2,3)",
+   "result": "001"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =RIGHT(A2,3) rồi nhấn Enter.",
+    "Đổi số 3 thành số ký tự bạn cần lấy."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =RIGHT(A2,3) rồi nhấn Return.",
+    "Đổi số 3 thành số ký tự bạn cần lấy."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2, nơi muốn hiện phần cắt ra.",
+    "Gõ =RIGHT(A2,3) rồi nhấn Enter (Mac: Return).",
+    "Đổi số 3 thành số ký tự bạn cần lấy."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Lấy thiếu ký tự cuối",
+    "fix": "Ô nguồn có khoảng trắng thừa ở cuối; dùng =RIGHT(TRIM(A2),3)."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/right-function",
+   "https://support.google.com/docs/answer/3094087"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "lay-ky-tu-o-giua-mid",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Lấy ký tự ở giữa chuỗi bằng MID",
+  "summary": "Lấy một đoạn bắt đầu từ vị trí bất kỳ trong chuỗi.",
+  "keywords": [
+   "mid",
+   "cắt chuỗi ở giữa",
+   "lấy ký tự giữa",
+   "tách năm trong mã"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Mã hàng"
+    ],
+    [
+     "HN-2026-001"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=MID(A2,4,4)",
+   "result": "2026"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =MID(A2,4,4) rồi nhấn Enter.",
+    "Số 4 đầu là vị trí bắt đầu, số 4 sau là số ký tự cần lấy."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =MID(A2,4,4) rồi nhấn Return.",
+    "Số 4 đầu là vị trí bắt đầu, số 4 sau là số ký tự cần lấy."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =MID(A2,4,4) rồi nhấn Enter (Mac: Return).",
+    "Số 4 đầu là vị trí bắt đầu, số 4 sau là số ký tự cần lấy."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Vị trí bắt đầu phải từ 1 trở lên và số ký tự không được âm."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/mid-function",
+   "https://support.google.com/docs/answer/3094129"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "dem-so-ky-tu-len",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Đếm số ký tự trong ô bằng LEN",
+  "summary": "Đếm mọi ký tự trong ô, tính cả khoảng trắng.",
+  "keywords": [
+   "len",
+   "đếm ký tự",
+   "độ dài chuỗi",
+   "count characters"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Nội dung"
+    ],
+    [
+     "Excel 2026"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=LEN(A2)",
+   "result": 10
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LEN(A2) rồi nhấn Enter.",
+    "Kết quả tính cả khoảng trắng ở đầu, giữa và cuối."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LEN(A2) rồi nhấn Return.",
+    "Kết quả tính cả khoảng trắng ở đầu, giữa và cuối."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LEN(A2) rồi nhấn Enter (Mac: Return).",
+    "Kết quả tính cả khoảng trắng ở đầu, giữa và cuối."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Đếm nhiều hơn số chữ nhìn thấy",
+    "fix": "Có khoảng trắng thừa; dùng =LEN(TRIM(A2))."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/len-function",
+   "https://support.google.com/docs/answer/3094081"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "xoa-khoang-trang-thua-trim",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Xóa khoảng trắng thừa bằng TRIM",
+  "summary": "Bỏ khoảng trắng ở đầu, cuối và chỉ giữ một khoảng trắng giữa các từ.",
+  "keywords": [
+   "trim",
+   "xóa khoảng trắng",
+   "xóa dấu cách thừa",
+   "làm sạch dữ liệu"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Họ tên"
+    ],
+    [
+     "  Nguyễn   Văn  An  "
+    ]
+   ],
+   "target": "B2",
+   "formula": "=TRIM(A2)",
+   "result": "Nguyễn Văn An"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =TRIM(A2) rồi nhấn Enter.",
+    "Muốn thay dữ liệu gốc: sao chép cột kết quả rồi dán chỉ giá trị (Values) đè lên cột cũ."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =TRIM(A2) rồi nhấn Return.",
+    "Muốn thay dữ liệu gốc: sao chép cột kết quả rồi dán chỉ giá trị (Values) đè lên cột cũ."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =TRIM(A2) rồi nhấn Enter (Mac: Return).",
+    "Muốn thay dữ liệu gốc: sao chép cột kết quả rồi dán chỉ giá trị (Values) đè lên cột cũ."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Khoảng trắng vẫn còn",
+    "fix": "Dữ liệu copy từ web có thể chứa khoảng trắng không ngắt (mã 160); dùng =TRIM(SUBSTITUTE(A2,UNICHAR(160),\" \"))."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/trim-function",
+   "https://support.google.com/docs/answer/3094140",
+   "https://support.microsoft.com/en-us/excel/paste-options",
+   "https://support.microsoft.com/en-us/office/copy-and-paste-specific-cell-content-in-excel-for-mac-a956b1c3-cd5a-4245-852c-42e8f83ffe71",
+   "https://support.google.com/docs/answer/161768"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "viet-hoa-toan-bo-upper",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Đổi chữ thường thành CHỮ HOA bằng UPPER",
+  "summary": "Viết hoa toàn bộ chữ trong ô, giữ nguyên dấu tiếng Việt.",
+  "keywords": [
+   "upper",
+   "viết hoa",
+   "chữ in hoa",
+   "uppercase"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tiêu đề"
+    ],
+    [
+     "báo cáo tháng"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=UPPER(A2)",
+   "result": "BÁO CÁO THÁNG"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =UPPER(A2) rồi nhấn Enter.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =UPPER(A2) rồi nhấn Return.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =UPPER(A2) rồi nhấn Enter (Mac: Return).",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "errors": [],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/upper-function",
+   "https://support.google.com/docs/answer/3094219",
+   "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells",
+   "https://support.microsoft.com/en-us/excel/copy-a-formula-by-dragging-the-fill-handle-in-excel-for-mac",
+   "https://support.google.com/docs/answer/75509"
+  ]
+ },
+ {
+  "id": "viet-thuong-toan-bo-lower",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Đổi CHỮ HOA thành chữ thường bằng LOWER",
+  "summary": "Chuyển toàn bộ chữ trong ô về chữ thường, hay dùng khi chuẩn hóa email.",
+  "keywords": [
+   "lower",
+   "viết thường",
+   "chữ thường",
+   "lowercase"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Email"
+    ],
+    [
+     "NGUYEN.AN@EXAMPLE.COM"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=LOWER(A2)",
+   "result": "nguyen.an@example.com"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LOWER(A2) rồi nhấn Enter.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LOWER(A2) rồi nhấn Return.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =LOWER(A2) rồi nhấn Enter (Mac: Return).",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "errors": [],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/lower-function",
+   "https://support.google.com/docs/answer/3094083",
+   "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells",
+   "https://support.microsoft.com/en-us/excel/copy-a-formula-by-dragging-the-fill-handle-in-excel-for-mac",
+   "https://support.google.com/docs/answer/75509"
+  ]
+ },
+ {
+  "id": "viet-hoa-chu-cai-dau-proper",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Viết hoa chữ cái đầu mỗi từ bằng PROPER",
+  "summary": "Chuẩn hóa họ tên: chữ đầu mỗi từ viết hoa, các chữ còn lại viết thường.",
+  "keywords": [
+   "proper",
+   "viết hoa chữ cái đầu",
+   "chuẩn hóa họ tên",
+   "capitalize"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Họ tên"
+    ],
+    [
+     "nGUYỄN vĂN aN"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=PROPER(A2)",
+   "result": "Nguyễn Văn An"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =PROPER(A2) rồi nhấn Enter.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =PROPER(A2) rồi nhấn Return.",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =PROPER(A2) rồi nhấn Enter (Mac: Return).",
+    "Kéo ô vuông nhỏ ở góc dưới bên phải ô xuống để áp dụng cho các dòng còn lại."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Chữ viết tắt như TP hay VAT bị đổi thành Tp, Vat",
+    "fix": "PROPER viết thường mọi chữ không đứng đầu từ; sửa tay hoặc dùng SUBSTITUTE cho các từ đó."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/proper-function",
+   "https://support.google.com/docs/answer/3094133",
+   "https://support.microsoft.com/en-us/excel/fill-a-formula-down-into-adjacent-cells",
+   "https://support.microsoft.com/en-us/excel/copy-a-formula-by-dragging-the-fill-handle-in-excel-for-mac",
+   "https://support.google.com/docs/answer/75509"
+  ]
+ },
+ {
+  "id": "noi-chuoi-bang-dau-va",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Nối chữ từ nhiều ô bằng dấu &",
+  "summary": "Ghép nội dung nhiều ô thành một, tự chèn khoảng trắng hoặc ký tự ở giữa.",
+  "keywords": [
+   "&",
+   "nối chuỗi",
+   "ghép ô",
+   "ghép họ và tên",
+   "concatenate"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Họ",
+     "Tên"
+    ],
+    [
+     "Nguyễn",
+     "An"
+    ]
+   ],
+   "target": "C2",
+   "formula": "=A2&\" \"&B2",
+   "result": "Nguyễn An"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =A2&\" \"&B2 rồi nhấn Enter.",
+    "Phần \" \" là khoảng trắng chèn giữa; có thể thay bằng \"-\" hoặc \", \"."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =A2&\" \"&B2 rồi nhấn Return.",
+    "Phần \" \" là khoảng trắng chèn giữa; có thể thay bằng \"-\" hoặc \", \"."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =A2&\" \"&B2 rồi nhấn Enter (Mac: Return).",
+    "Phần \" \" là khoảng trắng chèn giữa; có thể thay bằng \"-\" hoặc \", \"."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Ngày tháng nối vào biến thành số",
+    "fix": "Dùng TEXT, ví dụ =\"Ngày \"&TEXT(A2,\"dd/mm/yyyy\")."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/concatenate-function",
+   "https://support.google.com/docs/answer/3094123",
+   "https://support.google.com/docs/answer/3093592"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "noi-chuoi-concat",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Ghép hai ô bằng CONCAT",
+  "summary": "Nối nội dung hai ô thành một, không chèn thêm ký tự nào.",
+  "keywords": [
+   "concat",
+   "nối chuỗi",
+   "ghép mã",
+   "hàm ghép ô"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Chi nhánh",
+     "Mã"
+    ],
+    [
+     "HN",
+     "A01"
+    ]
+   ],
+   "target": "C2",
+   "formula": "=CONCAT(A2,B2)",
+   "result": "HNA01"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =CONCAT(A2,B2) rồi nhấn Enter.",
+    "Muốn thêm ký tự ở giữa, hãy dùng dấu & hoặc TEXTJOIN."
+   ],
+   "note": "CONCAT cần Excel 2019 trở lên hoặc Microsoft 365; bản cũ dùng CONCATENATE. Trong Excel, CONCAT nhận được cả vùng ô."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =CONCAT(A2,B2) rồi nhấn Return.",
+    "Muốn thêm ký tự ở giữa, hãy dùng dấu & hoặc TEXTJOIN."
+   ],
+   "note": "CONCAT cần Excel 2019 trở lên hoặc Microsoft 365; bản cũ dùng CONCATENATE. Trong Excel, CONCAT nhận được cả vùng ô."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =CONCAT(A2,B2) rồi nhấn Enter (Mac: Return).",
+    "Muốn thêm ký tự ở giữa, hãy dùng dấu & hoặc TEXTJOIN."
+   ],
+   "note": "CONCAT của Google Trang tính chỉ nhận đúng 2 giá trị; từ 3 giá trị trở lên dùng CONCATENATE hoặc dấu &."
+  },
+  "errors": [
+   {
+    "problem": "#NAME?",
+    "fix": "Bản Excel cũ chưa có CONCAT; dùng CONCATENATE."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/concat-function",
+   "https://support.google.com/docs/answer/3093592"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "noi-chuoi-textjoin",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Ghép nhiều ô có dấu phân cách bằng TEXTJOIN",
+  "summary": "Nối cả vùng ô, chèn dấu phẩy giữa các phần và bỏ qua ô trống.",
+  "keywords": [
+   "textjoin",
+   "ghép địa chỉ",
+   "nối chuỗi có dấu phẩy",
+   "gộp nhiều ô"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số nhà, đường",
+     "Phường",
+     "Thành phố"
+    ],
+    [
+     "12 Lê Lợi",
+     "",
+     "Huế"
+    ]
+   ],
+   "target": "D2",
+   "formula": "=TEXTJOIN(\", \",TRUE,A2:C2)",
+   "result": "12 Lê Lợi, Huế"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =TEXTJOIN(\", \",TRUE,A2:C2) rồi nhấn Enter.",
+    "\", \" là dấu phân cách; TRUE nghĩa là bỏ qua ô trống."
+   ],
+   "note": "Cần Excel 2019 trở lên hoặc Microsoft 365. Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =TEXTJOIN(\", \",TRUE,A2:C2) rồi nhấn Return.",
+    "\", \" là dấu phân cách; TRUE nghĩa là bỏ qua ô trống."
+   ],
+   "note": "Cần Excel 2019 trở lên hoặc Microsoft 365. Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =TEXTJOIN(\", \",TRUE,A2:C2) rồi nhấn Enter (Mac: Return).",
+    "\", \" là dấu phân cách; TRUE nghĩa là bỏ qua ô trống."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "errors": [
+   {
+    "problem": "#NAME?",
+    "fix": "Bản Excel cũ chưa có TEXTJOIN; nối bằng dấu &."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/textjoin-function",
+   "https://support.google.com/docs/answer/7013992"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "thay-the-chu-substitute",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Thay hoặc xóa ký tự trong ô bằng SUBSTITUTE",
+  "summary": "Tìm đúng một đoạn chữ và thay bằng đoạn khác, ví dụ bỏ dấu chấm trong số điện thoại.",
+  "keywords": [
+   "substitute",
+   "thay thế ký tự",
+   "xóa dấu chấm",
+   "bỏ ký tự"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số điện thoại"
+    ],
+    [
+     "0912.345.678"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=SUBSTITUTE(A2,\".\",\"\")",
+   "result": "0912345678"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =SUBSTITUTE(A2,\".\",\"\") rồi nhấn Enter.",
+    "\"\" nghĩa là xóa; điền chữ vào giữa hai dấu nháy nếu muốn thay."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =SUBSTITUTE(A2,\".\",\"\") rồi nhấn Return.",
+    "\"\" nghĩa là xóa; điền chữ vào giữa hai dấu nháy nếu muốn thay."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =SUBSTITUTE(A2,\".\",\"\") rồi nhấn Enter (Mac: Return).",
+    "\"\" nghĩa là xóa; điền chữ vào giữa hai dấu nháy nếu muốn thay."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Không thay được gì",
+    "fix": "SUBSTITUTE phân biệt chữ hoa và chữ thường; gõ đúng như trong ô."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/substitute-function",
+   "https://support.google.com/docs/answer/3094215"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "thay-ky-tu-theo-vi-tri-replace",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Che hoặc thay ký tự theo vị trí bằng REPLACE",
+  "summary": "Thay một đoạn dựa vào vị trí và độ dài, ví dụ che 3 số giữa của số điện thoại.",
+  "keywords": [
+   "replace",
+   "che số điện thoại",
+   "thay theo vị trí",
+   "ẩn ký tự"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số điện thoại"
+    ],
+    [
+     "0912 345 678"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=REPLACE(A2,6,3,\"***\")",
+   "result": "0912 *** 678"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =REPLACE(A2,6,3,\"***\") rồi nhấn Enter.",
+    "Số 6 là vị trí bắt đầu, số 3 là số ký tự bị thay."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =REPLACE(A2,6,3,\"***\") rồi nhấn Return.",
+    "Số 6 là vị trí bắt đầu, số 3 là số ký tự bị thay."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =REPLACE(A2,6,3,\"***\") rồi nhấn Enter (Mac: Return).",
+    "Số 6 là vị trí bắt đầu, số 3 là số ký tự bị thay."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Mất số 0 đầu khi nhập số điện thoại",
+    "fix": "Định dạng ô thành văn bản trước khi nhập, hoặc gõ dấu ' trước số."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/replace-function",
+   "https://support.google.com/docs/answer/3098247"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tim-vi-tri-ky-tu-find-search",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Tìm vị trí ký tự bằng FIND hoặc SEARCH",
+  "summary": "Cho biết một ký tự hay từ nằm ở vị trí thứ mấy trong chuỗi.",
+  "keywords": [
+   "find",
+   "search",
+   "tìm vị trí ký tự",
+   "tìm chữ trong ô"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Email"
+    ],
+    [
+     "an.nguyen@example.com"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=FIND(\"@\",A2)",
+   "result": 10
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =FIND(\"@\",A2) rồi nhấn Enter.",
+    "Dùng SEARCH thay FIND nếu không muốn phân biệt chữ hoa, chữ thường."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =FIND(\"@\",A2) rồi nhấn Return.",
+    "Dùng SEARCH thay FIND nếu không muốn phân biệt chữ hoa, chữ thường."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =FIND(\"@\",A2) rồi nhấn Enter (Mac: Return).",
+    "Dùng SEARCH thay FIND nếu không muốn phân biệt chữ hoa, chữ thường."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Không tìm thấy ký tự; bọc =IFERROR(FIND(\"@\",A2),\"Không có\")."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/search-function",
+   "https://support.microsoft.com/en-us/excel/how-to-correct-a-value-error-in-find-findb-and-search-searchb-functions",
+   "https://support.google.com/docs/answer/3094126",
+   "https://support.google.com/docs/answer/3094154"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "doi-ngay-thanh-chu-text",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Đổi ngày, số thành chữ theo định dạng bằng TEXT",
+  "summary": "Giữ đúng kiểu hiển thị khi ghép ngày hoặc số vào câu chữ.",
+  "keywords": [
+   "text",
+   "định dạng ngày trong công thức",
+   "ghép ngày với chữ",
+   "dd/mm/yyyy"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày"
+    ],
+    [
+     "date:2026-03-05"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=\"Hạn nộp: \"&TEXT(A2,\"dd/mm/yyyy\")",
+   "result": "Hạn nộp: 05/03/2026"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =\"Hạn nộp: \"&TEXT(A2,\"dd/mm/yyyy\") rồi nhấn Enter.",
+    "Đổi mã trong dấu nháy để có kiểu khác, ví dụ \"mm/yyyy\" cho ngày; với ô là số thì dùng \"#,##0\"."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =\"Hạn nộp: \"&TEXT(A2,\"dd/mm/yyyy\") rồi nhấn Return.",
+    "Đổi mã trong dấu nháy để có kiểu khác, ví dụ \"mm/yyyy\" cho ngày; với ô là số thì dùng \"#,##0\"."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =\"Hạn nộp: \"&TEXT(A2,\"dd/mm/yyyy\") rồi nhấn Enter (Mac: Return).",
+    "Đổi mã trong dấu nháy để có kiểu khác, ví dụ \"mm/yyyy\" cho ngày; với ô là số thì dùng \"#,##0\"."
+   ],
+   "note": "Nếu công thức báo lỗi cú pháp, máy có thể đang dùng dấu ; để ngăn cách các đối số: thay , bằng ;."
+  },
+  "errors": [
+   {
+    "problem": "Kết quả không cộng trừ được",
+    "fix": "TEXT trả về văn bản; giữ ô ngày gốc để tính toán."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/text-function",
+   "https://support.google.com/docs/answer/3094139"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "doi-chu-thanh-so-value",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Đổi số dạng chữ thành số bằng VALUE",
+  "summary": "Chuyển số đang bị lưu dạng văn bản thành số thật để tính toán.",
+  "keywords": [
+   "value",
+   "chuyển text sang số",
+   "số bị lưu dạng chữ",
+   "không tính tổng được"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số dạng chữ"
+    ],
+    [
+     "1500"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=VALUE(A2)*2",
+   "result": 3000
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =VALUE(A2)*2 rồi nhấn Enter.",
+    "Phần *2 chỉ để minh họa kết quả đã tính toán được; bỏ đi nếu chỉ cần đổi kiểu."
+   ],
+   "note": "Dấu thập phân và dấu phân cách nghìn trong chuỗi phải đúng với thiết lập vùng của máy hoặc bảng tính."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =VALUE(A2)*2 rồi nhấn Return.",
+    "Phần *2 chỉ để minh họa kết quả đã tính toán được; bỏ đi nếu chỉ cần đổi kiểu."
+   ],
+   "note": "Dấu thập phân và dấu phân cách nghìn trong chuỗi phải đúng với thiết lập vùng của máy hoặc bảng tính."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =VALUE(A2)*2 rồi nhấn Enter (Mac: Return).",
+    "Phần *2 chỉ để minh họa kết quả đã tính toán được; bỏ đi nếu chỉ cần đổi kiểu."
+   ],
+   "note": "Dấu thập phân và dấu phân cách nghìn trong chuỗi phải đúng với thiết lập vùng của máy hoặc bảng tính."
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Chuỗi còn chữ hoặc ký hiệu lạ; dùng TRIM, SUBSTITUTE để làm sạch trước."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/value-function",
+   "https://support.google.com/docs/answer/3094220"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tach-ho-tu-ho-va-ten",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Tách họ từ họ và tên đầy đủ",
+  "summary": "Lấy từ đầu tiên của họ tên tiếng Việt làm họ.",
+  "keywords": [
+   "tách họ",
+   "tách họ tên",
+   "lấy họ",
+   "split name"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Họ và tên"
+    ],
+    [
+     "Nguyễn Văn An"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=LEFT(A2,FIND(\" \",A2)-1)",
+   "result": "Nguyễn"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =LEFT(A2,FIND(\" \",A2)-1) rồi nhấn Enter.",
+    "Công thức lấy phần chữ đứng trước khoảng trắng đầu tiên."
+   ],
+   "note": "Cách không cần công thức: gõ mẫu kết quả vào B2 rồi chọn Data > Flash Fill. Nếu ô có khoảng trắng thừa, thay A2 bằng TRIM(A2).",
+   "shortcut": "Ctrl+E"
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =LEFT(A2,FIND(\" \",A2)-1) rồi nhấn Return.",
+    "Công thức lấy phần chữ đứng trước khoảng trắng đầu tiên."
+   ],
+   "note": "Cách không cần công thức: gõ mẫu kết quả vào B2 rồi chọn Data > Flash Fill. Nếu ô có khoảng trắng thừa, thay A2 bằng TRIM(A2).",
+   "shortcut": "Ctrl+E"
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =LEFT(A2,FIND(\" \",A2)-1) rồi nhấn Enter (Mac: Return).",
+    "Công thức lấy phần chữ đứng trước khoảng trắng đầu tiên."
+   ],
+   "note": "Có thể chọn ô họ tên rồi dùng Data > Split text to columns, mục Separator chọn Space, để tách mỗi từ ra một cột (ghi đè các cột bên phải, nên làm trên bản sao). Nếu ô có khoảng trắng thừa, thay A2 bằng TRIM(A2)."
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Ô chỉ có một từ nên không có khoảng trắng; bọc IFERROR."
+   },
+   {
+    "problem": "Họ kép như Âu Dương chỉ ra một từ",
+    "fix": "Công thức coi từ đầu là họ; sửa tay các trường hợp họ kép."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/left-function",
+   "https://support.microsoft.com/en-us/excel/functions/search-function",
+   "https://support.google.com/docs/answer/3094079",
+   "https://support.google.com/docs/answer/3094126",
+   "https://support.microsoft.com/en-us/excel/using-flash-fill-in-excel",
+   "https://support.google.com/docs/answer/63377"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tach-ten-tu-ho-va-ten",
+  "app": "sheet",
+  "category": "Hàm văn bản",
+  "title": "Tách tên (từ cuối) từ họ và tên đầy đủ",
+  "summary": "Lấy từ cuối cùng của họ tên tiếng Việt làm tên, dùng được cho tên đệm dài ngắn bất kỳ.",
+  "keywords": [
+   "tách tên",
+   "tách họ tên",
+   "lấy tên",
+   "lấy từ cuối cùng",
+   "tách họ đệm"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Họ và tên"
+    ],
+    [
+     "Nguyễn Văn An"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100))",
+   "result": "An"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100)) rồi nhấn Enter.",
+    "Lấy họ và tên đệm: gõ =TRIM(LEFT(A2,LEN(A2)-LEN(B2))) vào ô C2."
+   ],
+   "note": "Cách không cần công thức: gõ mẫu kết quả vào B2 rồi chọn Data > Flash Fill. Microsoft 365 và Excel 2024 còn có =TEXTAFTER(A2,\" \",-1), nhưng Google Trang tính không có hàm này.",
+   "shortcut": "Ctrl+E"
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100)) rồi nhấn Return.",
+    "Lấy họ và tên đệm: gõ =TRIM(LEFT(A2,LEN(A2)-LEN(B2))) vào ô C2."
+   ],
+   "note": "Cách không cần công thức: gõ mẫu kết quả vào B2 rồi chọn Data > Flash Fill. Microsoft 365 và Excel 2024 còn có =TEXTAFTER(A2,\" \",-1), nhưng Google Trang tính không có hàm này.",
+   "shortcut": "Ctrl+E"
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2, cạnh ô chứa họ tên đầy đủ.",
+    "Gõ =TRIM(RIGHT(SUBSTITUTE(A2,\" \",REPT(\" \",100)),100)) rồi nhấn Enter (Mac: Return).",
+    "Lấy họ và tên đệm: gõ =TRIM(LEFT(A2,LEN(A2)-LEN(B2))) vào ô C2."
+   ],
+   "note": "Có thể chọn ô họ tên rồi dùng Data > Split text to columns, mục Separator chọn Space, để tách mỗi từ ra một cột (ghi đè các cột bên phải, nên làm trên bản sao). Microsoft 365 và Excel 2024 còn có =TEXTAFTER(A2,\" \",-1), nhưng Google Trang tính không có hàm này."
+  },
+  "errors": [
+   {
+    "problem": "Kết quả trống",
+    "fix": "Ô có khoảng trắng thừa ở cuối (chỉ một dấu cách cũng đủ); thay A2 bằng TRIM(A2)."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/substitute-function",
+   "https://support.microsoft.com/en-us/excel/functions/rept-function",
+   "https://support.google.com/docs/answer/3094215",
+   "https://support.google.com/docs/answer/3094134",
+   "https://support.microsoft.com/en-us/excel/using-flash-fill-in-excel",
+   "https://support.google.com/docs/answer/63377",
+   "https://support.microsoft.com/en-us/excel/functions/textafter-function",
+   "https://support.google.com/docs/table/25273"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "ngay-hom-nay-today",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Hiện ngày hôm nay bằng TODAY",
+  "summary": "Chèn ngày hiện tại và tự đổi theo ngày mở file.",
+  "keywords": [
+   "today",
+   "ngày hôm nay",
+   "ngày hiện tại",
+   "chèn ngày"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Hôm nay"
+    ]
+   ],
+   "target": "B1",
+   "formula": "=TODAY()",
+   "result": "*"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =TODAY() rồi nhấn Enter.",
+    "Ngày tự cập nhật mỗi khi bảng tính được tính lại."
+   ],
+   "shortcut": "Ctrl+;",
+   "note": "Phím tắt chèn ngày cố định, không tự đổi."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =TODAY() rồi nhấn Return.",
+    "Ngày tự cập nhật mỗi khi bảng tính được tính lại."
+   ],
+   "shortcut": "Ctrl+;",
+   "note": "Phím tắt chèn ngày cố định, không tự đổi."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =TODAY() rồi nhấn Enter (Mac: Return).",
+    "Ngày tự cập nhật mỗi khi bảng tính được tính lại."
+   ],
+   "shortcut": "Ctrl+;",
+   "note": "Phím tắt chèn ngày cố định, không tự đổi; trên Mac là Cmd+;."
+  },
+  "errors": [
+   {
+    "problem": "Hiện ra con số thay vì ngày",
+    "fix": "Đổi định dạng ô sang Date."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/today-function",
+   "https://support.microsoft.com/en-us/excel/insert-the-current-date-and-time-in-a-cell",
+   "https://support.google.com/docs/answer/3092984",
+   "https://support.google.com/docs/answer/181110"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "ngay-gio-hien-tai-now",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Hiện ngày và giờ hiện tại bằng NOW",
+  "summary": "Lấy ngày kèm giờ tại thời điểm bảng tính được tính lại.",
+  "keywords": [
+   "now",
+   "giờ hiện tại",
+   "ngày giờ",
+   "timestamp"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Bây giờ"
+    ]
+   ],
+   "target": "B1",
+   "formula": "=NOW()",
+   "result": "*"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =NOW() rồi nhấn Enter.",
+    "Giá trị cập nhật khi bảng tính được tính lại, không chạy liên tục như đồng hồ."
+   ],
+   "shortcut": "Ctrl+Shift+;",
+   "note": "Phím tắt chỉ chèn giờ cố định, không chèn ngày."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =NOW() rồi nhấn Return.",
+    "Giá trị cập nhật khi bảng tính được tính lại, không chạy liên tục như đồng hồ."
+   ],
+   "shortcut": "Cmd+;",
+   "note": "Phím tắt chỉ chèn giờ cố định, không chèn ngày."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B1.",
+    "Gõ =NOW() rồi nhấn Enter (Mac: Return).",
+    "Giá trị cập nhật khi bảng tính được tính lại, không chạy liên tục như đồng hồ."
+   ],
+   "shortcut": "Ctrl+Shift+;",
+   "note": "Phím tắt chỉ chèn giờ cố định, không chèn ngày. Trên Mac là Cmd+Shift+;."
+  },
+  "errors": [
+   {
+    "problem": "Mốc thời gian đã ghi bị thay đổi",
+    "fix": "NOW luôn cập nhật; dùng phím tắt chèn giá trị cố định nếu cần lưu mốc."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/now-function",
+   "https://support.microsoft.com/en-us/excel/insert-the-current-date-and-time-in-a-cell",
+   "https://support.google.com/docs/answer/3092981",
+   "https://support.google.com/docs/answer/181110"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "ghep-nam-thang-ngay-date",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Ghép năm, tháng, ngày thành một ngày bằng DATE",
+  "summary": "Tạo ngày hợp lệ từ ba ô riêng biệt.",
+  "keywords": [
+   "date",
+   "ghép ngày tháng năm",
+   "tạo ngày",
+   "gộp ngày"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Năm",
+     "Tháng",
+     "Ngày"
+    ],
+    [
+     2026,
+     3,
+     15
+    ]
+   ],
+   "target": "D2",
+   "formula": "=DATE(A2,B2,C2)",
+   "result": "date:2026-03-15"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =DATE(A2,B2,C2) rồi nhấn Enter.",
+    "Thứ tự đối số luôn là năm, tháng, ngày."
+   ],
+   "shortcut": "Ctrl+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =DATE(A2,B2,C2) rồi nhấn Return.",
+    "Thứ tự đối số luôn là năm, tháng, ngày."
+   ],
+   "shortcut": "Cmd+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =DATE(A2,B2,C2) rồi nhấn Enter (Mac: Return).",
+    "Thứ tự đối số luôn là năm, tháng, ngày."
+   ],
+   "note": "Nếu kết quả hiện ra con số, chọn Format > Number > Date."
+  },
+  "errors": [
+   {
+    "problem": "Ra ngày lạ, ví dụ sang tháng sau",
+    "fix": "Tháng hoặc ngày vượt giới hạn được tự cộng dồn; kiểm tra lại dữ liệu."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/date-function",
+   "https://support.google.com/docs/answer/3092969",
+   "https://support.google.com/docs/answer/56470"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tach-ngay-thang-nam-year-month-day",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Tách năm, tháng, ngày bằng YEAR, MONTH, DAY",
+  "summary": "Lấy riêng từng phần của một ngày để lọc hoặc thống kê.",
+  "keywords": [
+   "year",
+   "month",
+   "day",
+   "tách ngày tháng năm",
+   "lấy năm sinh"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày"
+    ],
+    [
+     "date:2026-03-15"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=YEAR(A2)",
+   "result": 2026
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =YEAR(A2) rồi nhấn Enter.",
+    "Dùng =MONTH(A2) để lấy tháng và =DAY(A2) để lấy ngày."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =YEAR(A2) rồi nhấn Return.",
+    "Dùng =MONTH(A2) để lấy tháng và =DAY(A2) để lấy ngày."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =YEAR(A2) rồi nhấn Enter (Mac: Return).",
+    "Dùng =MONTH(A2) để lấy tháng và =DAY(A2) để lấy ngày."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Ô ngày đang là chữ; nhập lại theo đúng kiểu ngày của máy."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/year-function",
+   "https://support.microsoft.com/en-us/excel/functions/month-function",
+   "https://support.microsoft.com/en-us/excel/functions/day-function",
+   "https://support.google.com/docs/answer/3093061",
+   "https://support.google.com/docs/answer/3093052",
+   "https://support.google.com/docs/answer/3093040"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tinh-tuoi-datedif",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Tính tuổi, thâm niên bằng DATEDIF",
+  "summary": "Đếm số năm tròn giữa ngày sinh (hoặc ngày vào làm) và một ngày khác.",
+  "keywords": [
+   "datedif",
+   "tính tuổi",
+   "tính thâm niên",
+   "số năm làm việc"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày sinh",
+     "Tính đến ngày"
+    ],
+    [
+     "date:1995-08-20",
+     "date:2026-03-15"
+    ]
+   ],
+   "target": "C2",
+   "formula": "=DATEDIF(A2,B2,\"y\")",
+   "result": 30
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =DATEDIF(A2,B2,\"y\") rồi nhấn Enter.",
+    "\"y\" là số năm tròn; tính đến hôm nay thì thay B2 bằng TODAY()."
+   ],
+   "note": "Nếu Excel không gợi ý DATEDIF khi đang gõ, hãy tự gõ đầy đủ tên hàm. Tránh dùng đơn vị \"md\" vì có thể cho kết quả sai."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =DATEDIF(A2,B2,\"y\") rồi nhấn Return.",
+    "\"y\" là số năm tròn; tính đến hôm nay thì thay B2 bằng TODAY()."
+   ],
+   "note": "Nếu Excel không gợi ý DATEDIF khi đang gõ, hãy tự gõ đầy đủ tên hàm. Tránh dùng đơn vị \"md\" vì có thể cho kết quả sai."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =DATEDIF(A2,B2,\"y\") rồi nhấn Enter (Mac: Return).",
+    "\"y\" là số năm tròn; tính đến hôm nay thì thay B2 bằng TODAY()."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#NUM!",
+    "fix": "Ngày bắt đầu lớn hơn ngày kết thúc; đổi lại thứ tự."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/datedif-function",
+   "https://support.google.com/docs/answer/6055612"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "dem-ngay-lam-viec-networkdays",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Đếm số ngày làm việc bằng NETWORKDAYS",
+  "summary": "Đếm ngày giữa hai mốc, trừ thứ Bảy, Chủ nhật và ngày lễ.",
+  "keywords": [
+   "networkdays",
+   "đếm ngày công",
+   "ngày làm việc",
+   "trừ ngày lễ"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Bắt đầu",
+     "Kết thúc",
+     "Ngày lễ"
+    ],
+    [
+     "date:2026-04-28",
+     "date:2026-05-08",
+     "date:2026-04-30"
+    ],
+    [
+     "",
+     "",
+     "date:2026-05-01"
+    ]
+   ],
+   "target": "D2",
+   "formula": "=NETWORKDAYS(A2,B2,C2:C3)",
+   "result": 7
+  },
+  "win": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =NETWORKDAYS(A2,B2,C2:C3) rồi nhấn Enter.",
+    "Cả ngày bắt đầu và ngày kết thúc đều được tính; C2:C3 là danh sách ngày lễ."
+   ],
+   "note": "Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng NETWORKDAYS.INTL với đối số cuối tuần là 11."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =NETWORKDAYS(A2,B2,C2:C3) rồi nhấn Return.",
+    "Cả ngày bắt đầu và ngày kết thúc đều được tính; C2:C3 là danh sách ngày lễ."
+   ],
+   "note": "Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng NETWORKDAYS.INTL với đối số cuối tuần là 11."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =NETWORKDAYS(A2,B2,C2:C3) rồi nhấn Enter (Mac: Return).",
+    "Cả ngày bắt đầu và ngày kết thúc đều được tính; C2:C3 là danh sách ngày lễ."
+   ],
+   "note": "Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng NETWORKDAYS.INTL với đối số cuối tuần là 11."
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Có ô ngày đang là chữ, kể cả trong danh sách ngày lễ."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/networkdays-function",
+   "https://support.google.com/docs/answer/3092979",
+   "https://support.microsoft.com/en-us/excel/functions/networkdays-intl-function",
+   "https://support.google.com/docs/answer/3295902"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "tinh-han-sau-ngay-lam-viec-workday",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Tính hạn sau N ngày làm việc bằng WORKDAY",
+  "summary": "Tìm ngày hoàn thành sau một số ngày làm việc, bỏ qua cuối tuần và ngày lễ.",
+  "keywords": [
+   "workday",
+   "tính deadline",
+   "cộng ngày làm việc",
+   "ngày đến hạn"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày bắt đầu",
+     "Số ngày làm",
+     "Ngày lễ"
+    ],
+    [
+     "date:2026-04-28",
+     5,
+     "date:2026-04-30"
+    ],
+    [
+     "",
+     "",
+     "date:2026-05-01"
+    ]
+   ],
+   "target": "D2",
+   "formula": "=WORKDAY(A2,B2,C2:C3)",
+   "result": "date:2026-05-07"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =WORKDAY(A2,B2,C2:C3) rồi nhấn Enter.",
+    "Số ngày âm sẽ tính lùi về trước; C2:C3 là danh sách ngày lễ."
+   ],
+   "shortcut": "Ctrl+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date. Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng WORKDAY.INTL với đối số cuối tuần là 11."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =WORKDAY(A2,B2,C2:C3) rồi nhấn Return.",
+    "Số ngày âm sẽ tính lùi về trước; C2:C3 là danh sách ngày lễ."
+   ],
+   "shortcut": "Cmd+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date. Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng WORKDAY.INTL với đối số cuối tuần là 11."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô D2.",
+    "Gõ =WORKDAY(A2,B2,C2:C3) rồi nhấn Enter (Mac: Return).",
+    "Số ngày âm sẽ tính lùi về trước; C2:C3 là danh sách ngày lễ."
+   ],
+   "note": "Nếu kết quả hiện ra con số, chọn Format > Number > Date. Liệt kê đủ cả ngày nghỉ bù. Nếu chỉ nghỉ Chủ nhật, dùng WORKDAY.INTL với đối số cuối tuần là 11."
+  },
+  "errors": [
+   {
+    "problem": "Kết quả là con số như 46000",
+    "fix": "Đó là số thứ tự ngày; đổi định dạng ô sang Date."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/workday-function",
+   "https://support.google.com/docs/answer/3093059",
+   "https://support.google.com/docs/answer/56470",
+   "https://support.microsoft.com/en-us/excel/functions/date-function",
+   "https://support.microsoft.com/en-us/excel/functions/workday-intl-function",
+   "https://support.google.com/docs/answer/3294972"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "ngay-cuoi-thang-eomonth",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Tìm ngày cuối tháng bằng EOMONTH",
+  "summary": "Trả về ngày cuối cùng của tháng hiện tại hoặc cách đó vài tháng.",
+  "keywords": [
+   "eomonth",
+   "ngày cuối tháng",
+   "cuối tháng",
+   "end of month"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày"
+    ],
+    [
+     "date:2026-02-10"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=EOMONTH(A2,0)",
+   "result": "date:2026-02-28"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EOMONTH(A2,0) rồi nhấn Enter.",
+    "0 là tháng đó, 1 là tháng sau, -1 là tháng trước."
+   ],
+   "shortcut": "Ctrl+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EOMONTH(A2,0) rồi nhấn Return.",
+    "0 là tháng đó, 1 là tháng sau, -1 là tháng trước."
+   ],
+   "shortcut": "Cmd+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EOMONTH(A2,0) rồi nhấn Enter (Mac: Return).",
+    "0 là tháng đó, 1 là tháng sau, -1 là tháng trước."
+   ],
+   "note": "Nếu kết quả hiện ra con số, chọn Format > Number > Date."
+  },
+  "errors": [
+   {
+    "problem": "#VALUE! hoặc #NUM!",
+    "fix": "Ô ngày đang là chữ; nhập lại đúng kiểu ngày."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/eomonth-function",
+   "https://support.google.com/docs/answer/3093044",
+   "https://support.google.com/docs/answer/56470",
+   "https://support.microsoft.com/en-us/excel/functions/date-function"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "cong-them-thang-edate",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Cộng hoặc trừ tháng cho ngày bằng EDATE",
+  "summary": "Tính ngày sau hoặc trước một số tháng, ví dụ hạn hợp đồng.",
+  "keywords": [
+   "edate",
+   "cộng tháng",
+   "hạn hợp đồng",
+   "ngày sau 1 tháng"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày ký"
+    ],
+    [
+     "date:2026-01-31"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=EDATE(A2,1)",
+   "result": "date:2026-02-28"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EDATE(A2,1) rồi nhấn Enter.",
+    "Số 1 là số tháng cộng thêm; dùng số âm để trừ. Cộng năm thì nhân 12."
+   ],
+   "shortcut": "Ctrl+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EDATE(A2,1) rồi nhấn Return.",
+    "Số 1 là số tháng cộng thêm; dùng số âm để trừ. Cộng năm thì nhân 12."
+   ],
+   "shortcut": "Cmd+1",
+   "note": "Nếu kết quả hiện ra con số, mở Format Cells bằng phím tắt trên và chọn Date."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =EDATE(A2,1) rồi nhấn Enter (Mac: Return).",
+    "Số 1 là số tháng cộng thêm; dùng số âm để trừ. Cộng năm thì nhân 12."
+   ],
+   "note": "Nếu kết quả hiện ra con số, chọn Format > Number > Date."
+  },
+  "errors": [
+   {
+    "problem": "Ngày cuối tháng bị lùi, ví dụ 31/01 thành 28/02",
+    "fix": "Tháng đích không có ngày đó nên lấy ngày cuối tháng."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/edate-function",
+   "https://support.google.com/docs/answer/3092974",
+   "https://support.google.com/docs/answer/56470",
+   "https://support.microsoft.com/en-us/excel/functions/date-function"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "xem-thu-trong-tuan-weekday",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Xem ngày là thứ mấy bằng WEEKDAY",
+  "summary": "Đổi một ngày thành Thứ 2 đến Thứ 7 hoặc Chủ nhật.",
+  "keywords": [
+   "weekday",
+   "thứ mấy",
+   "thứ trong tuần",
+   "tính thứ"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày"
+    ],
+    [
+     "date:2026-03-18"
+    ]
+   ],
+   "target": "B2",
+   "formula": "=IF(WEEKDAY(A2)=1,\"Chủ nhật\",\"Thứ \"&WEEKDAY(A2))",
+   "result": "Thứ 4"
+  },
+  "win": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =IF(WEEKDAY(A2)=1,\"Chủ nhật\",\"Thứ \"&WEEKDAY(A2)) rồi nhấn Enter.",
+    "Mặc định WEEKDAY trả 1 cho Chủ nhật, 2 cho thứ Hai, đến 7 cho thứ Bảy."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =IF(WEEKDAY(A2)=1,\"Chủ nhật\",\"Thứ \"&WEEKDAY(A2)) rồi nhấn Return.",
+    "Mặc định WEEKDAY trả 1 cho Chủ nhật, 2 cho thứ Hai, đến 7 cho thứ Bảy."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô B2.",
+    "Gõ =IF(WEEKDAY(A2)=1,\"Chủ nhật\",\"Thứ \"&WEEKDAY(A2)) rồi nhấn Enter (Mac: Return).",
+    "Mặc định WEEKDAY trả 1 cho Chủ nhật, 2 cho thứ Hai, đến 7 cho thứ Bảy."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Ô trống vẫn ra Thứ 7",
+    "fix": "Ô trống được tính là số 0; kiểm tra bằng IF(A2=\"\",\"\",...)."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/weekday-function",
+   "https://support.google.com/docs/answer/3092985"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "so-ngay-giua-hai-ngay",
+  "app": "sheet",
+  "category": "Hàm ngày tháng",
+  "title": "Tính số ngày giữa hai ngày",
+  "summary": "Lấy ngày sau trừ ngày trước, hoặc dùng hàm DAYS.",
+  "keywords": [
+   "days",
+   "khoảng cách giữa 2 ngày",
+   "trừ ngày",
+   "còn bao nhiêu ngày"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Từ ngày",
+     "Đến ngày"
+    ],
+    [
+     "date:2026-03-01",
+     "date:2026-04-15"
+    ]
+   ],
+   "target": "C2",
+   "formula": "=B2-A2",
+   "result": 45
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =B2-A2 rồi nhấn Enter.",
+    "Muốn tính cả ngày đầu thì cộng thêm 1. Cách khác: =DAYS(B2,A2)."
+   ],
+   "note": "Nếu kết quả hiện thành ngày tháng, đổi định dạng ô về số."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =B2-A2 rồi nhấn Return.",
+    "Muốn tính cả ngày đầu thì cộng thêm 1. Cách khác: =DAYS(B2,A2)."
+   ],
+   "note": "Nếu kết quả hiện thành ngày tháng, đổi định dạng ô về số."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2.",
+    "Gõ =B2-A2 rồi nhấn Enter (Mac: Return).",
+    "Muốn tính cả ngày đầu thì cộng thêm 1. Cách khác: =DAYS(B2,A2)."
+   ],
+   "note": "Nếu kết quả hiện thành ngày tháng, đổi định dạng ô về số."
+  },
+  "errors": [
+   {
+    "problem": "Kết quả âm",
+    "fix": "Đã trừ ngược; đặt ngày sau trước dấu trừ."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/days-function",
+   "https://support.google.com/docs/answer/9061296"
+  ],
+  "checked": "2026-12-30"
+ }
+]

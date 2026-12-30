@@ -1,0 +1,1997 @@
+[
+ {
+  "id": "sum-tinh-tong-mot-cot",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tổng một cột số bằng SUM",
+  "summary": "Cộng nhanh tất cả số trong một vùng, hoặc bấm AutoSum để Excel tự viết công thức.",
+  "keywords": [
+   "sum",
+   "tính tổng",
+   "cộng cột",
+   "autosum"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tháng",
+     "Doanh thu"
+    ],
+    [
+     "Tháng 1",
+     1200000
+    ],
+    [
+     "Tháng 2",
+     850000
+    ],
+    [
+     "Tháng 3",
+     950000
+    ],
+    [
+     "Tháng 4",
+     1000000
+    ]
+   ],
+   "target": "B6",
+   "formula": "=SUM(B2:B5)",
+   "result": 4000000
+  },
+  "win": {
+   "steps": [
+    "Bấm ô ngay dưới cột số (B6).",
+    "Trên tab Home, bấm AutoSum (ký hiệu Σ), hoặc nhấn Alt+=.",
+    "Kiểm tra vùng được chọn là B2:B5 rồi nhấn Enter."
+   ],
+   "menu": [
+    "Home",
+    "AutoSum"
+   ],
+   "shortcut": "Alt+="
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô ngay dưới cột số (B6).",
+    "Trên tab Home, bấm AutoSum (ký hiệu Σ), hoặc nhấn Cmd+Shift+T.",
+    "Kiểm tra vùng được chọn là B2:B5 rồi nhấn Return."
+   ],
+   "menu": [
+    "Home",
+    "AutoSum"
+   ],
+   "shortcut": "Cmd+Shift+T"
+  },
+  "google": {
+   "steps": [
+    "Bấm ô ngay dưới cột số (B6).",
+    "Gõ =SUM(B2:B5) rồi nhấn Enter.",
+    "Hoặc mở menu Insert > Function và chọn hàm SUM."
+   ],
+   "menu": [
+    "Insert",
+    "Function"
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Tổng thiếu số",
+    "fix": "Có ô số đang bị lưu dạng chữ; đổi ô đó về dạng số."
+   },
+   {
+    "problem": "Vùng cộng bị thiếu dòng mới thêm",
+    "fix": "Sửa lại vùng trong công thức cho bao đủ các dòng."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/sum-function",
+   "https://support.google.com/docs/answer/3093669",
+   "https://support.microsoft.com/en-us/excel/use-autosum-to-sum-numbers-in-excel",
+   "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+  ]
+ },
+ {
+  "id": "sumif-tong-theo-mot-dieu-kien",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tổng theo một điều kiện bằng SUMIF",
+  "summary": "Chỉ cộng những dòng thỏa một điều kiện, ví dụ tổng số lượng bút.",
+  "keywords": [
+   "sumif",
+   "tổng có điều kiện",
+   "cộng theo tên"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Mặt hàng",
+     "Số lượng"
+    ],
+    [
+     "Bút",
+     100
+    ],
+    [
+     "Vở",
+     200
+    ],
+    [
+     "Bút",
+     150
+    ],
+    [
+     "Thước",
+     50
+    ],
+    [
+     "Bút",
+     50
+    ]
+   ],
+   "target": "D2",
+   "formula": "=SUMIF(A2:A6,\"Bút\",B2:B6)",
+   "result": 300
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =SUMIF(A2:A6,\"Bút\",B2:B6) rồi nhấn Enter.",
+    "A2:A6 là vùng xét điều kiện, \"Bút\" là điều kiện, B2:B6 là vùng được cộng."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =SUMIF(A2:A6,\"Bút\",B2:B6) rồi nhấn Return.",
+    "A2:A6 là vùng xét điều kiện, \"Bút\" là điều kiện, B2:B6 là vùng được cộng."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =SUMIF(A2:A6,\"Bút\",B2:B6) rồi nhấn Enter.",
+    "A2:A6 là vùng xét điều kiện, \"Bút\" là điều kiện, B2:B6 là vùng được cộng."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Kết quả bằng 0",
+    "fix": "Điều kiện chữ phải nằm trong dấu ngoặc kép và khớp nội dung ô; kiểm tra khoảng trắng thừa."
+   },
+   {
+    "problem": "Cộng sai cột",
+    "fix": "Thứ tự là: vùng điều kiện, điều kiện, vùng cần cộng."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/sumif-function",
+   "https://support.google.com/docs/answer/3093583"
+  ]
+ },
+ {
+  "id": "sumifs-tong-theo-nhieu-dieu-kien",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tổng theo nhiều điều kiện bằng SUMIFS",
+  "summary": "Cộng các dòng thỏa đồng thời nhiều điều kiện, ví dụ bút bán ở Hà Nội.",
+  "keywords": [
+   "sumifs",
+   "tổng nhiều điều kiện",
+   "cộng theo khu vực"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Khu vực",
+     "Mặt hàng",
+     "Doanh số"
+    ],
+    [
+     "Hà Nội",
+     "Bút",
+     500
+    ],
+    [
+     "HCM",
+     "Bút",
+     400
+    ],
+    [
+     "Hà Nội",
+     "Vở",
+     300
+    ],
+    [
+     "Hà Nội",
+     "Bút",
+     200
+    ],
+    [
+     "HCM",
+     "Vở",
+     100
+    ]
+   ],
+   "target": "E2",
+   "formula": "=SUMIFS(C2:C6,A2:A6,\"Hà Nội\",B2:B6,\"Bút\")",
+   "result": 700
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMIFS(C2:C6,A2:A6,\"Hà Nội\",B2:B6,\"Bút\") rồi nhấn Enter.",
+    "Tham số đầu C2:C6 là vùng cần cộng, sau đó là từng cặp vùng điều kiện và điều kiện."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMIFS(C2:C6,A2:A6,\"Hà Nội\",B2:B6,\"Bút\") rồi nhấn Return.",
+    "Tham số đầu C2:C6 là vùng cần cộng, sau đó là từng cặp vùng điều kiện và điều kiện."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMIFS(C2:C6,A2:A6,\"Hà Nội\",B2:B6,\"Bút\") rồi nhấn Enter.",
+    "Tham số đầu C2:C6 là vùng cần cộng, sau đó là từng cặp vùng điều kiện và điều kiện."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Vùng cộng và các vùng điều kiện phải cùng kích thước."
+   },
+   {
+    "problem": "Kết quả sai khi đổi từ SUMIF",
+    "fix": "SUMIFS đặt vùng cần cộng lên đầu tiên, khác với SUMIF."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/sumifs-function",
+   "https://support.google.com/docs/answer/3238496"
+  ]
+ },
+ {
+  "id": "count-dem-o-chua-so",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Đếm ô chứa số bằng COUNT",
+  "summary": "Đếm xem trong vùng có bao nhiêu ô là số; chữ và ô trống bị bỏ qua.",
+  "keywords": [
+   "count",
+   "đếm số",
+   "đếm ô có số"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Điểm"
+    ],
+    [
+     "An",
+     8
+    ],
+    [
+     "Bình",
+     "Vắng"
+    ],
+    [
+     "Chi",
+     7
+    ],
+    [
+     "Dũng",
+     ""
+    ],
+    [
+     "Hà",
+     9
+    ]
+   ],
+   "target": "D2",
+   "formula": "=COUNT(B2:B6)",
+   "result": 3
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNT(B2:B6) rồi nhấn Enter.",
+    "Chỉ 8, 7, 9 được đếm; ô \"Vắng\" và ô trống không tính."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNT(B2:B6) rồi nhấn Return.",
+    "Chỉ 8, 7, 9 được đếm; ô \"Vắng\" và ô trống không tính."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNT(B2:B6) rồi nhấn Enter.",
+    "Chỉ 8, 7, 9 được đếm; ô \"Vắng\" và ô trống không tính."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Đếm ít hơn mong đợi",
+    "fix": "Số đang bị lưu dạng chữ; đổi ô đó về dạng số."
+   },
+   {
+    "problem": "Muốn đếm cả ô chữ",
+    "fix": "Dùng COUNTA thay cho COUNT."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/ways-to-count-values-in-a-worksheet",
+   "https://support.google.com/docs/answer/3093620"
+  ]
+ },
+ {
+  "id": "counta-dem-o-khong-trong",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Đếm ô không trống bằng COUNTA",
+  "summary": "Đếm mọi ô có nội dung, cả số lẫn chữ.",
+  "keywords": [
+   "counta",
+   "đếm ô có dữ liệu",
+   "đếm không trống"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Phản hồi"
+    ],
+    [
+     "An",
+     "Có"
+    ],
+    [
+     "Bình",
+     ""
+    ],
+    [
+     "Chi",
+     "Không"
+    ],
+    [
+     "Dũng",
+     "Có"
+    ],
+    [
+     "Hà",
+     ""
+    ]
+   ],
+   "target": "D2",
+   "formula": "=COUNTA(B2:B6)",
+   "result": 3
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTA(B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTA(B2:B6) rồi nhấn Return."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTA(B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Đếm cả ô trông như trống",
+    "fix": "Ô có khoảng trắng hoặc công thức trả về \"\" vẫn được tính; xóa nội dung ô nếu không muốn đếm."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/ways-to-count-values-in-a-worksheet",
+   "https://support.google.com/docs/answer/3093991"
+  ]
+ },
+ {
+  "id": "countblank-dem-o-trong",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Đếm ô còn trống bằng COUNTBLANK",
+  "summary": "Đếm số ô chưa nhập, ví dụ số người chưa nộp bài.",
+  "keywords": [
+   "countblank",
+   "đếm ô trống",
+   "đếm chưa nhập"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Đã nộp"
+    ],
+    [
+     "An",
+     "x"
+    ],
+    [
+     "Bình",
+     ""
+    ],
+    [
+     "Chi",
+     "x"
+    ],
+    [
+     "Dũng",
+     ""
+    ],
+    [
+     "Hà",
+     "x"
+    ]
+   ],
+   "target": "D2",
+   "formula": "=COUNTBLANK(B2:B6)",
+   "result": 2
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTBLANK(B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTBLANK(B2:B6) rồi nhấn Return."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTBLANK(B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Ô có công thức vẫn bị đếm là trống",
+    "fix": "Công thức trả về \"\" được COUNTBLANK coi là ô trống."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/countblank-function",
+   "https://support.google.com/docs/answer/3093403"
+  ]
+ },
+ {
+  "id": "countif-dem-theo-dieu-kien",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Đếm theo điều kiện bằng COUNTIF",
+  "summary": "Đếm số ô thỏa một điều kiện, ví dụ số điểm từ 5 trở lên.",
+  "keywords": [
+   "countif",
+   "đếm có điều kiện",
+   "đếm số lần xuất hiện"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Điểm"
+    ],
+    [
+     "An",
+     4
+    ],
+    [
+     "Bình",
+     7
+    ],
+    [
+     "Chi",
+     5
+    ],
+    [
+     "Dũng",
+     9
+    ],
+    [
+     "Hà",
+     3
+    ]
+   ],
+   "target": "D2",
+   "formula": "=COUNTIF(B2:B6,\">=5\")",
+   "result": 3
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTIF(B2:B6,\">=5\") rồi nhấn Enter."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTIF(B2:B6,\">=5\") rồi nhấn Return."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =COUNTIF(B2:B6,\">=5\") rồi nhấn Enter."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Kết quả bằng 0",
+    "fix": "Điều kiện có toán tử phải nằm trong ngoặc kép, ví dụ \">=5\"."
+   },
+   {
+    "problem": "So sánh với giá trị trong ô không chạy",
+    "fix": "Nối toán tử với ô: \">=\"&E1."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/get-started/use-the-countif-function-in-microsoft-excel",
+   "https://support.google.com/docs/answer/3093480"
+  ]
+ },
+ {
+  "id": "countifs-dem-nhieu-dieu-kien",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Đếm theo nhiều điều kiện bằng COUNTIFS",
+  "summary": "Đếm số dòng thỏa đồng thời nhiều điều kiện, ví dụ học sinh nữ đạt từ 8 điểm.",
+  "keywords": [
+   "countifs",
+   "đếm nhiều điều kiện",
+   "đếm theo giới tính điểm"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Giới tính",
+     "Điểm"
+    ],
+    [
+     "An",
+     "Nữ",
+     9
+    ],
+    [
+     "Bình",
+     "Nam",
+     8
+    ],
+    [
+     "Chi",
+     "Nữ",
+     7
+    ],
+    [
+     "Dũng",
+     "Nam",
+     9
+    ],
+    [
+     "Hà",
+     "Nữ",
+     8
+    ]
+   ],
+   "target": "E2",
+   "formula": "=COUNTIFS(B2:B6,\"Nữ\",C2:C6,\">=8\")",
+   "result": 2
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =COUNTIFS(B2:B6,\"Nữ\",C2:C6,\">=8\") rồi nhấn Enter.",
+    "Mỗi điều kiện đi thành một cặp: vùng, điều kiện."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =COUNTIFS(B2:B6,\"Nữ\",C2:C6,\">=8\") rồi nhấn Return.",
+    "Mỗi điều kiện đi thành một cặp: vùng, điều kiện."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =COUNTIFS(B2:B6,\"Nữ\",C2:C6,\">=8\") rồi nhấn Enter.",
+    "Mỗi điều kiện đi thành một cặp: vùng, điều kiện."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Các vùng điều kiện phải có cùng số dòng và số cột."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/countifs-function",
+   "https://support.google.com/docs/answer/3256550"
+  ]
+ },
+ {
+  "id": "average-tinh-trung-binh-cong",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tính trung bình cộng bằng AVERAGE",
+  "summary": "Lấy tổng các số chia cho số lượng số.",
+  "keywords": [
+   "average",
+   "trung bình",
+   "điểm trung bình"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Môn",
+     "Điểm"
+    ],
+    [
+     "Toán",
+     7
+    ],
+    [
+     "Văn",
+     8
+    ],
+    [
+     "Anh",
+     9
+    ],
+    [
+     "Lý",
+     6
+    ]
+   ],
+   "target": "B6",
+   "formula": "=AVERAGE(B2:B5)",
+   "result": 7.5
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả.",
+    "Trên tab Home, bấm mũi tên cạnh AutoSum rồi chọn Average.",
+    "Chọn vùng B2:B5 rồi nhấn Enter."
+   ],
+   "menu": [
+    "Home",
+    "AutoSum",
+    "Average"
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả.",
+    "Trên tab Formulas, bấm mũi tên cạnh AutoSum rồi chọn Average.",
+    "Chọn vùng B2:B5 rồi nhấn Return."
+   ],
+   "menu": [
+    "Formulas",
+    "AutoSum",
+    "Average"
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả.",
+    "Gõ =AVERAGE(B2:B5) rồi nhấn Enter.",
+    "Hoặc mở menu Insert > Function và chọn hàm AVERAGE."
+   ],
+   "menu": [
+    "Insert",
+    "Function"
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#DIV/0!",
+    "fix": "Vùng không có số nào; kiểm tra lại vùng chọn."
+   },
+   {
+    "problem": "Trung bình cao hơn dự kiến",
+    "fix": "Ô trống và ô chữ bị bỏ qua; nhập 0 nếu muốn tính là 0."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/average-function",
+   "https://support.google.com/docs/answer/3093615",
+   "https://support.microsoft.com/en-us/office/calculate-the-average-of-a-group-of-numbers-e158ef61-421c-4839-8290-34d7b1e68283",
+   "https://support.microsoft.com/en-us/excel/calculate-an-average"
+  ]
+ },
+ {
+  "id": "averageif-trung-binh-mot-dieu-kien",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tính trung bình theo một điều kiện bằng AVERAGEIF",
+  "summary": "Lấy trung bình riêng cho một nhóm, ví dụ phòng Kế toán.",
+  "keywords": [
+   "averageif",
+   "trung bình có điều kiện",
+   "trung bình theo phòng ban"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Phòng",
+     "Ngày công"
+    ],
+    [
+     "Kế toán",
+     10
+    ],
+    [
+     "Kinh doanh",
+     12
+    ],
+    [
+     "Kế toán",
+     14
+    ],
+    [
+     "IT",
+     20
+    ],
+    [
+     "Kế toán",
+     9
+    ]
+   ],
+   "target": "D2",
+   "formula": "=AVERAGEIF(A2:A6,\"Kế toán\",B2:B6)",
+   "result": 11
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =AVERAGEIF(A2:A6,\"Kế toán\",B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =AVERAGEIF(A2:A6,\"Kế toán\",B2:B6) rồi nhấn Return."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =AVERAGEIF(A2:A6,\"Kế toán\",B2:B6) rồi nhấn Enter."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#DIV/0!",
+    "fix": "Không có ô nào khớp điều kiện; kiểm tra chính tả và khoảng trắng thừa."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/averageif-function",
+   "https://support.google.com/docs/answer/3256529"
+  ]
+ },
+ {
+  "id": "averageifs-trung-binh-nhieu-dieu-kien",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tính trung bình theo nhiều điều kiện bằng AVERAGEIFS",
+  "summary": "Lấy trung bình các dòng thỏa đồng thời nhiều điều kiện.",
+  "keywords": [
+   "averageifs",
+   "trung bình nhiều điều kiện",
+   "trung bình theo lớp"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Lớp",
+     "Giới tính",
+     "Điểm"
+    ],
+    [
+     "10A",
+     "Nam",
+     8
+    ],
+    [
+     "10A",
+     "Nữ",
+     9
+    ],
+    [
+     "10B",
+     "Nam",
+     6
+    ],
+    [
+     "10A",
+     "Nam",
+     6
+    ],
+    [
+     "10B",
+     "Nữ",
+     7
+    ]
+   ],
+   "target": "E2",
+   "formula": "=AVERAGEIFS(C2:C6,A2:A6,\"10A\",B2:B6,\"Nam\")",
+   "result": 7
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =AVERAGEIFS(C2:C6,A2:A6,\"10A\",B2:B6,\"Nam\") rồi nhấn Enter.",
+    "Vùng tính trung bình C2:C6 đứng đầu, sau đó là từng cặp vùng và điều kiện."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =AVERAGEIFS(C2:C6,A2:A6,\"10A\",B2:B6,\"Nam\") rồi nhấn Return.",
+    "Vùng tính trung bình C2:C6 đứng đầu, sau đó là từng cặp vùng và điều kiện."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =AVERAGEIFS(C2:C6,A2:A6,\"10A\",B2:B6,\"Nam\") rồi nhấn Enter.",
+    "Vùng tính trung bình C2:C6 đứng đầu, sau đó là từng cặp vùng và điều kiện."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#DIV/0!",
+    "fix": "Không có dòng nào thỏa tất cả điều kiện."
+   },
+   {
+    "problem": "#VALUE!",
+    "fix": "Vùng tính trung bình và các vùng điều kiện phải cùng kích thước."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/averageifs-function",
+   "https://support.google.com/docs/answer/3256534"
+  ]
+ },
+ {
+  "id": "max-min-lon-nhat-nho-nhat",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tìm số lớn nhất, nhỏ nhất bằng MAX và MIN",
+  "summary": "MAX trả về số lớn nhất, MIN trả về số nhỏ nhất trong vùng.",
+  "keywords": [
+   "max",
+   "min",
+   "lớn nhất",
+   "nhỏ nhất",
+   "cao nhất thấp nhất"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày",
+     "Nhiệt độ"
+    ],
+    [
+     "Thứ 2",
+     28
+    ],
+    [
+     "Thứ 3",
+     33
+    ],
+    [
+     "Thứ 4",
+     25
+    ],
+    [
+     "Thứ 5",
+     31
+    ]
+   ],
+   "target": "D2",
+   "formula": "=MAX(B2:B5)",
+   "result": 33
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MAX(B2:B5) rồi nhấn Enter.",
+    "Muốn lấy số nhỏ nhất, gõ =MIN(B2:B5); ví dụ này ra 25."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MAX(B2:B5) rồi nhấn Return.",
+    "Muốn lấy số nhỏ nhất, gõ =MIN(B2:B5); ví dụ này ra 25."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MAX(B2:B5) rồi nhấn Enter.",
+    "Muốn lấy số nhỏ nhất, gõ =MIN(B2:B5); ví dụ này ra 25."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Kết quả bằng 0",
+    "fix": "Vùng không có số nào, hoặc số đang bị lưu dạng chữ."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/max-function",
+   "https://support.microsoft.com/en-us/excel/functions/min-function",
+   "https://support.google.com/docs/answer/3094017",
+   "https://support.google.com/docs/answer/3094013"
+  ]
+ },
+ {
+  "id": "maxifs-minifs-lon-nho-theo-dieu-kien",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tìm lớn nhất, nhỏ nhất theo điều kiện bằng MAXIFS, MINIFS",
+  "summary": "Lấy điểm cao nhất hoặc thấp nhất của riêng một nhóm.",
+  "keywords": [
+   "maxifs",
+   "minifs",
+   "lớn nhất theo điều kiện",
+   "cao nhất theo lớp"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Lớp",
+     "Điểm"
+    ],
+    [
+     "An",
+     "10A",
+     7.5
+    ],
+    [
+     "Bình",
+     "10B",
+     9.5
+    ],
+    [
+     "Chi",
+     "10A",
+     9
+    ],
+    [
+     "Dũng",
+     "10B",
+     6
+    ],
+    [
+     "Hà",
+     "10A",
+     8
+    ]
+   ],
+   "target": "E2",
+   "formula": "=MAXIFS(C2:C6,B2:B6,\"10A\")",
+   "result": 9
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =MAXIFS(C2:C6,B2:B6,\"10A\") rồi nhấn Enter.",
+    "Muốn lấy điểm thấp nhất, đổi MAXIFS thành MINIFS; ví dụ này ra 7.5."
+   ],
+   "note": "MAXIFS và MINIFS cần Excel 2019 trở lên hoặc Microsoft 365."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =MAXIFS(C2:C6,B2:B6,\"10A\") rồi nhấn Return.",
+    "Muốn lấy điểm thấp nhất, đổi MAXIFS thành MINIFS; ví dụ này ra 7.5."
+   ],
+   "note": "MAXIFS và MINIFS cần Excel 2019 trở lên hoặc Microsoft 365."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =MAXIFS(C2:C6,B2:B6,\"10A\") rồi nhấn Enter.",
+    "Muốn lấy điểm thấp nhất, đổi MAXIFS thành MINIFS; ví dụ này ra 7.5."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#NAME?",
+    "fix": "Phiên bản Excel quá cũ, chưa có MAXIFS/MINIFS."
+   },
+   {
+    "problem": "Kết quả bằng 0",
+    "fix": "Không có dòng nào khớp điều kiện."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/maxifs-function",
+   "https://support.microsoft.com/en-us/excel/functions/minifs-function",
+   "https://support.google.com/docs/answer/7013817",
+   "https://support.google.com/docs/answer/7014063"
+  ]
+ },
+ {
+  "id": "large-small-lon-thu-k",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tìm giá trị lớn thứ k, nhỏ thứ k bằng LARGE, SMALL",
+  "summary": "Lấy giá trị đứng thứ 2, thứ 3... tính từ trên xuống hoặc từ dưới lên.",
+  "keywords": [
+   "large",
+   "small",
+   "lớn thứ 2",
+   "nhỏ thứ 2",
+   "top 3"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Nhân viên",
+     "Doanh số"
+    ],
+    [
+     "An",
+     120
+    ],
+    [
+     "Bình",
+     450
+    ],
+    [
+     "Chi",
+     300
+    ],
+    [
+     "Dũng",
+     210
+    ],
+    [
+     "Hà",
+     390
+    ]
+   ],
+   "target": "D2",
+   "formula": "=LARGE(B2:B6,2)",
+   "result": 390
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =LARGE(B2:B6,2) rồi nhấn Enter.",
+    "Số 2 là thứ hạng cần lấy. Dùng =SMALL(B2:B6,2) để lấy số nhỏ thứ hai (210)."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =LARGE(B2:B6,2) rồi nhấn Return.",
+    "Số 2 là thứ hạng cần lấy. Dùng =SMALL(B2:B6,2) để lấy số nhỏ thứ hai (210)."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =LARGE(B2:B6,2) rồi nhấn Enter.",
+    "Số 2 là thứ hạng cần lấy. Dùng =SMALL(B2:B6,2) để lấy số nhỏ thứ hai (210)."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#NUM!",
+    "fix": "Thứ hạng k nhỏ hơn 1 hoặc lớn hơn số lượng số trong vùng."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/office/large-function-3af0af19-1190-42bb-bb8b-01672ec00a64",
+   "https://support.microsoft.com/en-us/office/small-function-17da8222-7c82-42b2-961b-14c45384df07",
+   "https://support.google.com/docs/answer/3094008",
+   "https://support.google.com/docs/answer/3094050"
+  ]
+ },
+ {
+  "id": "rank-xep-hang-diem",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Xếp hạng điểm số, doanh số bằng RANK",
+  "summary": "Cho biết một số đứng thứ mấy trong danh sách.",
+  "keywords": [
+   "rank",
+   "rank.eq",
+   "xếp hạng",
+   "xếp loại thứ tự"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Tên",
+     "Điểm"
+    ],
+    [
+     "An",
+     8
+    ],
+    [
+     "Bình",
+     9.5
+    ],
+    [
+     "Chi",
+     7
+    ],
+    [
+     "Dũng",
+     8.5
+    ],
+    [
+     "Hà",
+     6
+    ]
+   ],
+   "target": "C2",
+   "formula": "=RANK(B2,$B$2:$B$6)",
+   "result": 3
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =RANK(B2,$B$2:$B$6) rồi nhấn Enter.",
+    "Kéo nút vuông nhỏ ở góc ô xuống để xếp hạng những người còn lại.",
+    "Muốn số nhỏ nhất đứng hạng 1, thêm tham số 1: =RANK(B2,$B$2:$B$6,1)."
+   ],
+   "note": "Excel cũng có RANK.EQ cho cùng kết quả; RANK được giữ lại để tương thích."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =RANK(B2,$B$2:$B$6) rồi nhấn Return.",
+    "Kéo nút vuông nhỏ ở góc ô xuống để xếp hạng những người còn lại.",
+    "Muốn số nhỏ nhất đứng hạng 1, thêm tham số 1: =RANK(B2,$B$2:$B$6,1)."
+   ],
+   "note": "Excel cũng có RANK.EQ cho cùng kết quả; RANK được giữ lại để tương thích."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =RANK(B2,$B$2:$B$6) rồi nhấn Enter.",
+    "Kéo nút vuông nhỏ ở góc ô xuống để xếp hạng những người còn lại (hoặc chọn C2:C6 rồi nhấn Ctrl+D, trên Mac là Cmd+D).",
+    "Muốn số nhỏ nhất đứng hạng 1, thêm tham số 1: =RANK(B2,$B$2:$B$6,1)."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Hạng sai khi kéo công thức xuống",
+    "fix": "Cố định vùng so sánh bằng dấu $: $B$2:$B$6."
+   },
+   {
+    "problem": "Hai người trùng hạng",
+    "fix": "Giá trị bằng nhau nhận cùng hạng, hạng kế tiếp bị bỏ qua."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/rank-eq-function",
+   "https://support.google.com/docs/answer/3094098",
+   "https://support.microsoft.com/en-gb/office/rank-function-6a2fc49d-1831-4a03-9d8c-c279cf99f723",
+   "https://support.microsoft.com/en-us/office/fill-a-formula-down-into-adjacent-cells-041edfe2-05bc-40e6-b933-ef48c3f308c6",
+   "https://support.microsoft.com/en-us/office/copy-a-formula-by-dragging-the-fill-handle-in-excel-for-mac-dd928259-622b-473f-9a33-83aa1a63e218",
+   "https://support.google.com/docs/answer/181110"
+  ]
+ },
+ {
+  "id": "round-lam-tron-so",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Làm tròn số bằng ROUND",
+  "summary": "Làm tròn đến số chữ số thập phân mong muốn, hoặc đến hàng nghìn, hàng triệu.",
+  "keywords": [
+   "round",
+   "làm tròn",
+   "làm tròn đến hàng nghìn",
+   "làm tròn tiền"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Khoản",
+     "Số tiền"
+    ],
+    [
+     "Hóa đơn",
+     1234567
+    ]
+   ],
+   "target": "C2",
+   "formula": "=ROUND(B2,-3)",
+   "result": 1235000
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUND(B2,-3) rồi nhấn Enter.",
+    "Tham số thứ hai: 2 là giữ 2 chữ số thập phân, 0 là số nguyên, -3 là tròn đến hàng nghìn."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUND(B2,-3) rồi nhấn Return.",
+    "Tham số thứ hai: 2 là giữ 2 chữ số thập phân, 0 là số nguyên, -3 là tròn đến hàng nghìn."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUND(B2,-3) rồi nhấn Enter.",
+    "Tham số thứ hai: 2 là giữ 2 chữ số thập phân, 0 là số nguyên, -3 là tròn đến hàng nghìn."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Số hiển thị tròn nhưng tính vẫn lẻ",
+    "fix": "Định dạng ô chỉ đổi cách hiển thị; dùng ROUND để đổi giá trị thật."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/round-function",
+   "https://support.google.com/docs/answer/3093440"
+  ]
+ },
+ {
+  "id": "roundup-rounddown-lam-tron-len-xuong",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Làm tròn lên, làm tròn xuống bằng ROUNDUP, ROUNDDOWN",
+  "summary": "Luôn làm tròn lên hoặc xuống, ví dụ tính số thùng cần dùng để chứa hết hàng.",
+  "keywords": [
+   "roundup",
+   "rounddown",
+   "làm tròn lên",
+   "làm tròn xuống"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số sản phẩm",
+     "Sức chứa mỗi thùng"
+    ],
+    [
+     125,
+     12
+    ]
+   ],
+   "target": "C2",
+   "formula": "=ROUNDUP(A2/B2,0)",
+   "result": 11
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUNDUP(A2/B2,0) rồi nhấn Enter.",
+    "125/12 khoảng 10,42 nên cần 11 thùng. =ROUNDDOWN(A2/B2,0) cho 10 thùng đầy."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUNDUP(A2/B2,0) rồi nhấn Return.",
+    "125/12 khoảng 10,42 nên cần 11 thùng. =ROUNDDOWN(A2/B2,0) cho 10 thùng đầy."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =ROUNDUP(A2/B2,0) rồi nhấn Enter.",
+    "125/12 khoảng 10,42 nên cần 11 thùng. =ROUNDDOWN(A2/B2,0) cho 10 thùng đầy."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Số âm làm tròn không như ý",
+    "fix": "ROUNDUP làm tròn ra xa số 0, ROUNDDOWN làm tròn về phía số 0."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/roundup-function",
+   "https://support.microsoft.com/en-us/excel/functions/rounddown-function",
+   "https://support.google.com/docs/answer/3093443",
+   "https://support.google.com/docs/answer/3093442"
+  ]
+ },
+ {
+  "id": "int-lay-phan-nguyen",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Lấy phần nguyên bằng INT",
+  "summary": "Làm tròn xuống số nguyên gần nhất, ví dụ đổi số phút ra số giờ tròn.",
+  "keywords": [
+   "int",
+   "phần nguyên",
+   "bỏ phần thập phân",
+   "đổi phút ra giờ"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Việc",
+     "Số phút"
+    ],
+    [
+     "Họp",
+     135
+    ]
+   ],
+   "target": "C2",
+   "formula": "=INT(B2/60)",
+   "result": 2
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =INT(B2/60) rồi nhấn Enter."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =INT(B2/60) rồi nhấn Return."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =INT(B2/60) rồi nhấn Enter."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Số âm ra kết quả nhỏ hơn",
+    "fix": "INT làm tròn xuống, ví dụ -5,9 thành -6; dùng ROUNDDOWN nếu muốn ra -5."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-au/excel/functions/int-function",
+   "https://support.google.com/docs/answer/3093490"
+  ]
+ },
+ {
+  "id": "mod-lay-so-du",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Lấy số dư của phép chia bằng MOD",
+  "summary": "Tính phần còn lại sau khi chia, ví dụ số hàng lẻ không đủ một thùng.",
+  "keywords": [
+   "mod",
+   "số dư",
+   "chia lấy dư",
+   "chẵn lẻ"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Số sản phẩm",
+     "Số mỗi thùng"
+    ],
+    [
+     53,
+     12
+    ]
+   ],
+   "target": "C2",
+   "formula": "=MOD(A2,B2)",
+   "result": 5
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =MOD(A2,B2) rồi nhấn Enter.",
+    "53 chia 12 được 4 thùng, dư 5. Kiểm tra số chẵn bằng =MOD(A2,2): ra 0 là chẵn."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =MOD(A2,B2) rồi nhấn Return.",
+    "53 chia 12 được 4 thùng, dư 5. Kiểm tra số chẵn bằng =MOD(A2,2): ra 0 là chẵn."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =MOD(A2,B2) rồi nhấn Enter.",
+    "53 chia 12 được 4 thùng, dư 5. Kiểm tra số chẵn bằng =MOD(A2,2): ra 0 là chẵn."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#DIV/0!",
+    "fix": "Số chia đang bằng 0 hoặc ô chia còn trống."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/mod-function",
+   "https://support.google.com/docs/answer/3093497"
+  ]
+ },
+ {
+  "id": "subtotal-tong-dong-dang-hien",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tổng các dòng đang hiện bằng SUBTOTAL",
+  "summary": "Tổng tự thay đổi khi bạn lọc hoặc ẩn dòng.",
+  "keywords": [
+   "subtotal",
+   "tổng sau khi lọc",
+   "bỏ qua dòng ẩn",
+   "109"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Đơn",
+     "Giá trị"
+    ],
+    [
+     "D01",
+     300
+    ],
+    [
+     "D02",
+     500
+    ],
+    [
+     "D03",
+     200
+    ],
+    [
+     "D04",
+     400
+    ]
+   ],
+   "target": "B6",
+   "formula": "=SUBTOTAL(109,B2:B5)",
+   "result": 1400
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là B6).",
+    "Gõ =SUBTOTAL(109,B2:B5) rồi nhấn Enter.",
+    "109 nghĩa là SUM và bỏ qua dòng ẩn; 101 là AVERAGE, 102 là COUNT, 104 là MAX.",
+    "Lọc hoặc ẩn bớt dòng để thấy tổng thay đổi."
+   ],
+   "note": "Dòng bị bộ lọc ẩn luôn bị loại. Mã 101–111 loại thêm các dòng ẩn thủ công; mã 9 vẫn tính các dòng đó."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là B6).",
+    "Gõ =SUBTOTAL(109,B2:B5) rồi nhấn Return.",
+    "109 nghĩa là SUM và bỏ qua dòng ẩn; 101 là AVERAGE, 102 là COUNT, 104 là MAX.",
+    "Lọc hoặc ẩn bớt dòng để thấy tổng thay đổi."
+   ],
+   "note": "Dòng bị bộ lọc ẩn luôn bị loại. Mã 101–111 loại thêm các dòng ẩn thủ công; mã 9 vẫn tính các dòng đó."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là B6).",
+    "Gõ =SUBTOTAL(109,B2:B5) rồi nhấn Enter.",
+    "109 nghĩa là SUM và bỏ qua dòng ẩn; 101 là AVERAGE, 102 là COUNT, 104 là MAX.",
+    "Lọc hoặc ẩn bớt dòng để thấy tổng thay đổi."
+   ],
+   "note": "Dòng bị bộ lọc ẩn luôn bị loại. Mã 101–111 loại thêm các dòng ẩn thủ công; mã 9 vẫn tính các dòng đó."
+  },
+  "errors": [
+   {
+    "problem": "Tổng không đổi khi ẩn dòng",
+    "fix": "Dùng mã 109 thay cho 9 nếu ẩn dòng bằng tay."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/office/subtotal-function-7b027003-f060-4ade-9040-e478765b9939",
+   "https://support.google.com/docs/answer/3093649"
+  ]
+ },
+ {
+  "id": "sumproduct-nhan-roi-cong",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Nhân từng dòng rồi cộng tổng bằng SUMPRODUCT",
+  "summary": "Tính tổng tiền từ cột số lượng và cột đơn giá mà không cần cột phụ.",
+  "keywords": [
+   "sumproduct",
+   "tổng tiền số lượng nhân đơn giá",
+   "nhân rồi cộng"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Hàng",
+     "Số lượng",
+     "Đơn giá"
+    ],
+    [
+     "Sổ",
+     3,
+     15000
+    ],
+    [
+     "Bút",
+     10,
+     5000
+    ],
+    [
+     "Kéo",
+     2,
+     20000
+    ]
+   ],
+   "target": "E2",
+   "formula": "=SUMPRODUCT(B2:B4,C2:C4)",
+   "result": 135000
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMPRODUCT(B2:B4,C2:C4) rồi nhấn Enter.",
+    "Công thức tính 3×15000 + 10×5000 + 2×20000."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMPRODUCT(B2:B4,C2:C4) rồi nhấn Return.",
+    "Công thức tính 3×15000 + 10×5000 + 2×20000."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là E2).",
+    "Gõ =SUMPRODUCT(B2:B4,C2:C4) rồi nhấn Enter.",
+    "Công thức tính 3×15000 + 10×5000 + 2×20000."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "#VALUE!",
+    "fix": "Các vùng phải có cùng số dòng và số cột."
+   },
+   {
+    "problem": "Tổng thấp hơn dự kiến",
+    "fix": "Ô chữ trong vùng được tính là 0; kiểm tra số bị lưu dạng chữ."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/functions/sumproduct-function",
+   "https://support.google.com/docs/answer/3094294"
+  ]
+ },
+ {
+  "id": "median-tim-trung-vi",
+  "app": "sheet",
+  "category": "Thống kê",
+  "title": "Tìm trung vị bằng MEDIAN",
+  "summary": "Lấy giá trị đứng giữa dãy số, ít bị ảnh hưởng bởi số quá lớn hoặc quá nhỏ.",
+  "keywords": [
+   "median",
+   "trung vị",
+   "giá trị giữa"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Nhân viên",
+     "Lương (triệu)"
+    ],
+    [
+     "An",
+     9
+    ],
+    [
+     "Bình",
+     50
+    ],
+    [
+     "Chi",
+     8
+    ],
+    [
+     "Dũng",
+     11
+    ],
+    [
+     "Hà",
+     10
+    ]
+   ],
+   "target": "D2",
+   "formula": "=MEDIAN(B2:B6)",
+   "result": 10
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MEDIAN(B2:B6) rồi nhấn Enter.",
+    "Không cần sắp xếp dữ liệu trước."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MEDIAN(B2:B6) rồi nhấn Return.",
+    "Không cần sắp xếp dữ liệu trước."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =MEDIAN(B2:B6) rồi nhấn Enter.",
+    "Không cần sắp xếp dữ liệu trước."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Kết quả không có trong danh sách",
+    "fix": "Khi số lượng số là chẵn, MEDIAN lấy trung bình hai số giữa."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/calculate-the-median-of-a-group-of-numbers",
+   "https://support.microsoft.com/en-us/excel/functions/median-function",
+   "https://support.google.com/docs/answer/3094025"
+  ]
+ },
+ {
+  "id": "tinh-ty-le-phan-tram-tren-tong",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tỷ lệ phần trăm trên tổng",
+  "summary": "Xem mỗi mục chiếm bao nhiêu phần trăm tổng số.",
+  "keywords": [
+   "phần trăm trên tổng",
+   "tỷ trọng",
+   "percent of total",
+   "tính %"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Sản phẩm",
+     "Doanh thu"
+    ],
+    [
+     "Bút",
+     250
+    ],
+    [
+     "Vở",
+     450
+    ],
+    [
+     "Thước",
+     300
+    ]
+   ],
+   "target": "C2",
+   "formula": "=B2/SUM($B$2:$B$4)",
+   "result": 0.25
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =B2/SUM($B$2:$B$4) rồi nhấn Enter.",
+    "Định dạng phần trăm cho ô: Home > nút % (Percent Style). Kết quả 0,25 sẽ hiện thành 25%.",
+    "Kéo nút vuông nhỏ ở góc ô xuống cho các dòng còn lại."
+   ],
+   "menu": [
+    "Home",
+    "Percent Style"
+   ],
+   "shortcut": "Ctrl+Shift+%"
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =B2/SUM($B$2:$B$4) rồi nhấn Return.",
+    "Định dạng phần trăm cho ô: Home > nút % (Percent Style). Kết quả 0,25 sẽ hiện thành 25%.",
+    "Kéo nút vuông nhỏ ở góc ô xuống cho các dòng còn lại."
+   ],
+   "menu": [
+    "Home",
+    "Percent Style"
+   ],
+   "shortcut": "Ctrl+Shift+%"
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là C2).",
+    "Gõ =B2/SUM($B$2:$B$4) rồi nhấn Enter.",
+    "Định dạng phần trăm cho ô: Format > Number > Percent. Kết quả 0,25 sẽ hiện thành 25%.",
+    "Kéo nút vuông nhỏ ở góc ô xuống cho các dòng còn lại (hoặc chọn C2:C4 rồi nhấn Ctrl+D, trên Mac là Cmd+D)."
+   ],
+   "menu": [
+    "Format",
+    "Number",
+    "Percent"
+   ],
+   "shortcut": "Ctrl+Shift+5"
+  },
+  "errors": [
+   {
+    "problem": "Kéo xuống ra số sai hoặc #DIV/0!",
+    "fix": "Cố định vùng tổng bằng dấu $: $B$2:$B$4."
+   },
+   {
+    "problem": "Ra 2500%",
+    "fix": "Không nhân thêm 100 khi ô đã định dạng phần trăm."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/calculate-percentages",
+   "https://support.google.com/docs/answer/181110",
+   "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+   "https://support.google.com/docs/answer/3094284"
+  ]
+ },
+ {
+  "id": "tinh-phan-tram-tang-giam",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính phần trăm tăng giảm giữa hai kỳ",
+  "summary": "Lấy (số mới − số cũ) / số cũ để biết tăng hay giảm bao nhiêu phần trăm.",
+  "keywords": [
+   "phần trăm tăng giảm",
+   "percent change",
+   "tăng trưởng",
+   "so sánh tháng"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Sản phẩm",
+     "Tháng 1",
+     "Tháng 2"
+    ],
+    [
+     "Bút",
+     200,
+     250
+    ],
+    [
+     "Vở",
+     400,
+     300
+    ]
+   ],
+   "target": "D2",
+   "formula": "=(C2-B2)/B2",
+   "result": 0.25
+  },
+  "win": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =(C2-B2)/B2 rồi nhấn Enter.",
+    "Định dạng phần trăm cho ô: Home > nút % (Percent Style). Kết quả 0,25 sẽ hiện thành 25%."
+   ],
+   "menu": [
+    "Home",
+    "Percent Style"
+   ],
+   "shortcut": "Ctrl+Shift+%"
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =(C2-B2)/B2 rồi nhấn Return.",
+    "Định dạng phần trăm cho ô: Home > nút % (Percent Style). Kết quả 0,25 sẽ hiện thành 25%."
+   ],
+   "menu": [
+    "Home",
+    "Percent Style"
+   ],
+   "shortcut": "Ctrl+Shift+%"
+  },
+  "google": {
+   "steps": [
+    "Bấm ô muốn hiện kết quả (trong ví dụ là D2).",
+    "Gõ =(C2-B2)/B2 rồi nhấn Enter.",
+    "Định dạng phần trăm cho ô: Format > Number > Percent. Kết quả 0,25 sẽ hiện thành 25%."
+   ],
+   "menu": [
+    "Format",
+    "Number",
+    "Percent"
+   ],
+   "shortcut": "Ctrl+Shift+5"
+  },
+  "errors": [
+   {
+    "problem": "#DIV/0!",
+    "fix": "Số cũ bằng 0 hoặc trống nên không tính được tỷ lệ."
+   },
+   {
+    "problem": "Kết quả âm",
+    "fix": "Số âm nghĩa là giảm so với kỳ trước."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/excel/calculate-percentages",
+   "https://support.google.com/docs/answer/181110",
+   "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+   "https://support.google.com/docs/answer/3094284"
+  ]
+ },
+ {
+  "id": "tinh-tong-luy-ke-cong-don",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Tính tổng lũy kế (cộng dồn) theo từng dòng",
+  "summary": "Mỗi dòng cho biết tổng từ đầu danh sách đến dòng đó.",
+  "keywords": [
+   "lũy kế",
+   "cộng dồn",
+   "running total"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Ngày",
+     "Thu",
+     "Lũy kế"
+    ],
+    [
+     "Thứ 2",
+     100
+    ],
+    [
+     "Thứ 3",
+     250
+    ],
+    [
+     "Thứ 4",
+     150
+    ],
+    [
+     "Thứ 5",
+     300
+    ]
+   ],
+   "target": "C4",
+   "formula": "=SUM($B$2:B4)",
+   "result": 500
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2, gõ =SUM($B$2:B2) rồi nhấn Enter.",
+    "Bấm lại C2, kéo nút vuông nhỏ ở góc ô xuống đến C5.",
+    "Kiểm tra ô C4: công thức là =SUM($B$2:B4) và hiện 500."
+   ]
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2, gõ =SUM($B$2:B2) rồi nhấn Return.",
+    "Bấm lại C2, kéo nút vuông nhỏ ở góc ô xuống đến C5.",
+    "Kiểm tra ô C4: công thức là =SUM($B$2:B4) và hiện 500."
+   ]
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2, gõ =SUM($B$2:B2) rồi nhấn Enter.",
+    "Bấm lại C2, kéo nút vuông nhỏ ở góc ô xuống đến C5 (hoặc chọn C2:C5 rồi nhấn Ctrl+D, trên Mac là Cmd+D).",
+    "Kiểm tra ô C4: công thức là =SUM($B$2:B4) và hiện 500."
+   ]
+  },
+  "errors": [
+   {
+    "problem": "Các dòng ra số giống nhau hoặc sai",
+    "fix": "Chỉ cố định ô đầu ($B$2), để ô cuối (B2) tự thay đổi."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/office/calculate-a-running-total-in-excel-1359bf89-180b-4771-b5b4-c6f6558549c5",
+   "https://support.google.com/docs/answer/3093669"
+  ]
+ },
+ {
+  "id": "co-dinh-o-tham-chieu-tuyet-doi",
+  "app": "sheet",
+  "category": "Toán học",
+  "title": "Cố định ô trong công thức bằng dấu $ (tham chiếu tuyệt đối)",
+  "summary": "Giữ nguyên một ô (tỷ giá, thuế suất...) khi sao chép công thức xuống.",
+  "keywords": [
+   "tham chiếu tuyệt đối",
+   "cố định ô",
+   "dấu đô la",
+   "absolute reference",
+   "f4"
+  ],
+  "example": {
+   "cells": [
+    [
+     "Sản phẩm",
+     "Giá (USD)",
+     "Giá (VND)",
+     "Tỷ giá",
+     25000
+    ],
+    [
+     "Chuột",
+     10
+    ],
+    [
+     "Bàn phím",
+     20
+    ]
+   ],
+   "target": "C3",
+   "formula": "=B3*$E$1",
+   "result": 500000
+  },
+  "win": {
+   "steps": [
+    "Bấm ô C2 và gõ =B2*E1 (chưa nhấn Enter).",
+    "Đặt con trỏ vào E1 trong công thức rồi nhấn F4 để thành $E$1.",
+    "Nhấn Enter, sau đó kéo công thức xuống C3.",
+    "Ô C3 sẽ là =B3*$E$1: B đổi theo dòng, E1 giữ nguyên."
+   ],
+   "shortcut": "F4",
+   "note": "$E$1 khóa cả cột lẫn dòng; E$1 chỉ khóa dòng; $E1 chỉ khóa cột."
+  },
+  "mac": {
+   "steps": [
+    "Bấm ô C2 và gõ =B2*E1 (chưa nhấn Return).",
+    "Đặt con trỏ vào E1 trong công thức rồi nhấn Cmd+T (hoặc F4) để thành $E$1.",
+    "Nhấn Return, sau đó kéo công thức xuống C3.",
+    "Ô C3 sẽ là =B3*$E$1: B đổi theo dòng, E1 giữ nguyên."
+   ],
+   "shortcut": "Cmd+T",
+   "note": "$E$1 khóa cả cột lẫn dòng; E$1 chỉ khóa dòng; $E1 chỉ khóa cột."
+  },
+  "google": {
+   "steps": [
+    "Bấm ô C2 và gõ =B2*E1 (chưa nhấn Enter).",
+    "Đặt con trỏ vào E1 trong công thức rồi nhấn F4 (trên Mac là Fn+F4) để thành $E$1.",
+    "Nhấn Enter, sau đó kéo công thức xuống C3.",
+    "Ô C3 sẽ là =B3*$E$1: B đổi theo dòng, E1 giữ nguyên."
+   ],
+   "shortcut": "F4",
+   "note": "$E$1 khóa cả cột lẫn dòng; E$1 chỉ khóa dòng; $E1 chỉ khóa cột."
+  },
+  "errors": [
+   {
+    "problem": "Kéo xuống ra 0",
+    "fix": "Ô cố định chưa có dấu $ nên bị trượt xuống ô trống."
+   },
+   {
+    "problem": "F4 trên laptop hoặc Mac không chạy",
+    "fix": "Nhấn thêm phím Fn, hoặc tự gõ dấu $."
+   }
+  ],
+  "sources": [
+   "https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+   "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel",
+   "https://support.google.com/docs/answer/181110"
+  ]
+ }
+]

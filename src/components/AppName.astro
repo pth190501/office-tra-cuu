@@ -1,0 +1,5 @@
+---
+import { APPS } from '../lib/data.js';
+const { app } = Astro.props;
+---
+<span data-only="win mac">{APPS[app].office}</span><span data-only="google">{APPS[app].google}</span>

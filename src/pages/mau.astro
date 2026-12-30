@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import AppName from '../components/AppName.astro';
+import templates from '../data/templates.json';
+import { url } from '../lib/data.js';
+---
+<Base title="File mẫu · Tra cứu Office">
+  <h1>File mẫu</h1>
+  <p>Tải về rồi mở bằng Office. Với Google: tải file lên Google Drive rồi mở bằng Trang tính, Tài liệu hoặc Trang trình bày.</p>
+  <ul class="cards">
+    {templates.map((t) => (
+      <li>
+        <a href={url(`templates/${t.file}`)} download>
+          <small><AppName app={t.app} /></small>
+          <strong>{t.title}</strong>
+          <span>{t.summary}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>
