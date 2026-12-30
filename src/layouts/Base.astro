@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Search from '../components/Search.astro';
 import { SUITES, url } from '../lib/data.js';
 
 const { title, description = 'Tra cứu nhanh công thức và cách làm trong Excel, Word, PowerPoint và Google.' } = Astro.props;
@@ -39,10 +40,13 @@ const accents = { green: 'Xanh lá', blue: 'Xanh dương', violet: 'Tím', orang
         ))}
       </div>
     </header>
-    <div class="suites" role="group" aria-label="Chọn bộ office đang dùng">
-      {Object.entries(SUITES).map(([key, name]) => (
-        <button type="button" data-set-suite={key}>{name}</button>
-      ))}
+    <div class="bar">
+      <Search />
+      <div class="suites" role="group" aria-label="Chọn bộ office đang dùng">
+        {Object.entries(SUITES).map(([key, name]) => (
+          <button type="button" data-set-suite={key}>{name}</button>
+        ))}
+      </div>
     </div>
     <span class="sr" id="live" aria-live="polite"></span>
     <main id="main"><slot /></main>
